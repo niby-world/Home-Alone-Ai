@@ -1,0 +1,2 @@
+18mm: Very wide. Makes KID small and rooms huge. Keep faces out of the corners.
+Used in: 01-020, 04-010, 11-020

@@ -1,0 +1,12 @@
+SHOT: 01-030
+STAGE: takes log
+
+v1 to v4  REJECTED
+  Problem: MOTHER looked straight at camera in every take.
+
+v5  KEPT
+  Fix: Wrote her eyeline as an object: the wall calendar.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

@@ -1,0 +1,23 @@
+SHOT: 08-030
+STAGE: image
+VERSION: v11
+
+PROMPT
+Close-up of a small hand shaking a large bandaged one, candles out of focus behind.
+85mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+@ref(prompts/characters/neighbor/base.txt)
+
+SETTING
+@ref(prompts/environments/church.txt)
+@ref(reference/lighting/candlelight.txt)
+@ref(reference/color/deep_gold.txt)
+
+CAMERA
+@ref(prompts/camera/85mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

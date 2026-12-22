@@ -1,0 +1,17 @@
+SHOT: 01-010
+STAGE: video (image to video, start frame = image_v9_locked)
+LENGTH: 6 seconds at 24 fps (144 frames)
+
+MOTION
+Slow push toward the front door, snow drifting left to right, one upstairs light flicks
+on at second 4.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: none, opens the sequence
+  next:     01-020
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

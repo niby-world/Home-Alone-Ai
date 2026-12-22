@@ -1,0 +1,16 @@
+SHOT: 02-020
+STAGE: video (image to video, start frame = image_v3_final_for_real)
+LENGTH: 4 seconds at 24 fps (96 frames)
+
+MOTION
+High-speed look, spill travels right to left, stops at the edge of a ticket.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 02-010
+  next:     02-030
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

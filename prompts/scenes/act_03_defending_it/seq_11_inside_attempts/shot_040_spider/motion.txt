@@ -1,0 +1,16 @@
+SHOT: 11-040
+STAGE: video (image to video, start frame = image_v10_FINAL_use_this)
+LENGTH: 4 seconds at 24 fps (96 frames)
+
+MOTION
+Nobody moves for two seconds, then the yell.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 11-030
+  next:     11-050
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

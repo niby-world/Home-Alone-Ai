@@ -1,0 +1,9 @@
+SHOT: 12-020
+STAGE: sound
+
+LAYERS
+  1. small bell
+  2. fire
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

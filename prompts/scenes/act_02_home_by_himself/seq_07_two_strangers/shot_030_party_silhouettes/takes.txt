@@ -1,0 +1,12 @@
+SHOT: 07-030
+STAGE: takes log
+
+v1 to v9  REJECTED
+  Problem: Silhouettes became real dancers.
+
+v10  KEPT
+  Fix: Said flat cardboard, hard edges, repeating movement.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

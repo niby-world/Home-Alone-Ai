@@ -1,0 +1,17 @@
+========================================================================
+SEQ 05: Living like a king
+========================================================================
+
+LOCATION   prompts/environments/living_room.txt
+LIGHT      reference/lighting/television_glow.txt
+PALETTE    reference/color/amber_night.txt
+RUNTIME    19 seconds before trimming
+
+INTENT
+The fun stretch. Only sequence where the light is allowed to come from below.
+
+SHOTS
+  shot_010   4s  35mm  ice_cream_mountain
+  shot_020   6s  50mm  gangster_movie
+  shot_030   4s  50mm  aftershave
+  shot_040   5s  21mm  basement_furnace

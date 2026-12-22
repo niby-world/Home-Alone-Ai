@@ -1,0 +1,19 @@
+========================================================================
+SEQ 11: Getting through
+========================================================================
+
+LOCATION   prompts/environments/staircase.txt
+LIGHT      reference/lighting/mixed_warm_cold.txt
+PALETTE    reference/color/amber_night.txt
+RUNTIME    23 seconds before trimming
+
+INTENT
+Most expensive sequence in the project. 030 alone has its own folder of regrets in
+prompts/_deprecated/.
+
+SHOTS
+  shot_010   4s  28mm  ornament_floor
+  shot_020   4s  18mm  toy_car_slide
+  shot_030   5s  24mm  paint_can_swing
+  shot_040   4s  50mm  spider
+  shot_050   6s  21mm  zip_line

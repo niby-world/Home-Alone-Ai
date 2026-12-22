@@ -1,0 +1,12 @@
+SHOT: 06-010
+STAGE: takes log
+
+v1 to v6  REJECTED
+  Problem: Labels turned to soup.
+
+v7  KEPT
+  Fix: Shallow focus so the shelves are only color.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

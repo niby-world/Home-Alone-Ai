@@ -1,0 +1,52 @@
+========================================================================
+TIMELINE
+========================================================================
+47 shots, 234 seconds untrimmed
+
+01-010   6s  house_exterior_dusk
+01-020   7s  staircase_traffic
+01-030   5s  suitcase_question
+01-040   5s  pizza_arrival
+02-010   5s  crowded_table
+02-020   4s  milk_spill
+02-030   5s  everyone_stares
+02-040   6s  attic_stairs
+03-010   4s  power_line_down
+03-020   3s  clock_blinking
+03-030   5s  headcount
+03-040   6s  terminal_sprint
+04-010   6s  quiet_foyer
+04-020   4s  garage_check
+04-030   6s  realization
+04-040   5s  sledding_stairs
+05-010   4s  ice_cream_mountain
+05-020   6s  gangster_movie
+05-030   4s  aftershave
+05-040   5s  basement_furnace
+06-010   4s  cart_too_big
+06-020   6s  checkout_interview
+06-030   4s  bags_break
+07-010   6s  van_crawl
+07-020   5s  dashboard_list
+07-030   7s  party_silhouettes
+07-040   5s  strings_and_pulleys
+08-010   6s  choir_wide
+08-020   6s  neighbor_sits
+08-030   4s  handshake
+09-010   5s  crayon_map
+09-020   3s  montage_ornaments
+09-030   3s  montage_paint_cans
+09-040   5s  clock_nine
+10-010   4s  icy_steps
+10-020   4s  hot_doorknob
+10-030   5s  tar_stairs
+10-040   5s  feathers
+11-010   4s  ornament_floor
+11-020   4s  toy_car_slide
+11-030   5s  paint_can_swing
+11-040   4s  spider
+11-050   6s  zip_line
+12-010   4s  police_lights
+12-020   5s  clean_house
+12-030   8s  mother_returns
+12-040   6s  window_wave

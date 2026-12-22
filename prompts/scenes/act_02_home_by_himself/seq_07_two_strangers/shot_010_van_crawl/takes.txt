@@ -1,0 +1,12 @@
+SHOT: 07-010
+STAGE: takes log
+
+v1 to v9  REJECTED
+  Problem: Van had writing on the side in every take.
+
+v10  KEPT
+  Fix: Asked for plain matte panels with rust.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

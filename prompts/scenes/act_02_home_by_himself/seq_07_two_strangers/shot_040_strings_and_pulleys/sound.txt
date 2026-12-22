@@ -1,0 +1,9 @@
+SHOT: 07-040
+STAGE: sound
+
+LAYERS
+  1. music now loud
+  2. pulleys squeaking
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

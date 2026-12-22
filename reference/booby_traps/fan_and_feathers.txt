@@ -1,0 +1,10 @@
+========================================================================
+FAN_AND_FEATHERS
+========================================================================
+
+PLANTED   seq_09 plan sheet
+PAYOFF    seq_10 shot_040
+PROPS     one pillow, one desk fan
+GAG       long silence after
+
+Tone: reference/booby_traps/tone_rules.txt

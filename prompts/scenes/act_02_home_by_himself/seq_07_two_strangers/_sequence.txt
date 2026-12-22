@@ -1,0 +1,18 @@
+========================================================================
+SEQ 07: The van on the street
+========================================================================
+
+LOCATION   prompts/environments/street_night.txt
+LIGHT      reference/lighting/blue_moonlight.txt
+PALETTE    reference/color/amber_night.txt
+RUNTIME    23 seconds before trimming
+
+INTENT
+Two sides of the same window. 030 and 040 must match on music and on the position of the
+mannequin.
+
+SHOTS
+  shot_010   6s  35mm  van_crawl
+  shot_020   5s  40mm  dashboard_list
+  shot_030   7s  24mm  party_silhouettes
+  shot_040   5s  28mm  strings_and_pulleys

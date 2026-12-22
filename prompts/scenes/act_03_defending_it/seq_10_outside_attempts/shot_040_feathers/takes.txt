@@ -1,0 +1,12 @@
+SHOT: 10-040
+STAGE: takes log
+
+v1 to v6  REJECTED
+  Problem: Feathers became snow.
+
+v7  KEPT
+  Fix: Named the pillow they came from and gave them curl.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

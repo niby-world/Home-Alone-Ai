@@ -1,0 +1,16 @@
+SHOT: 07-010
+STAGE: video (image to video, start frame = image_v10_final_final)
+LENGTH: 6 seconds at 24 fps (144 frames)
+
+MOTION
+Car moves left to right, reflections of holiday lights slide over the glass.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: none, opens the sequence
+  next:     07-020
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

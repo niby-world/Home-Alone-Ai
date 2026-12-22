@@ -1,0 +1,10 @@
+SHOT: 03-040
+STAGE: sound
+
+LAYERS
+  1. dozens of footsteps
+  2. rolling bags
+  3. public address chime
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

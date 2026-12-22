@@ -1,0 +1,24 @@
+SHOT: 02-020
+STAGE: image
+VERSION: v3
+
+PROMPT
+Milk glass tips, a white sheet of milk runs across the table toward the tickets,
+everyone rocks back in their chairs.
+40mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+@ref(prompts/characters/family/base.txt)
+
+SETTING
+@ref(prompts/environments/kitchen.txt)
+@ref(reference/lighting/tungsten_evening.txt)
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/40mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

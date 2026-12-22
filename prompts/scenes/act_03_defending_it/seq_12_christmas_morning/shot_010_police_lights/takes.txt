@@ -1,0 +1,12 @@
+SHOT: 12-010
+STAGE: takes log
+
+v1 to v3  REJECTED
+  Problem: Lights strobed too fast.
+
+v4  KEPT
+  Fix: Slowed to one sweep per second, also kinder on the eyes.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

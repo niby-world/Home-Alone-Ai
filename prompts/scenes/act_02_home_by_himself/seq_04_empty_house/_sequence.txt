@@ -1,0 +1,17 @@
+========================================================================
+SEQ 04: Nobody is here
+========================================================================
+
+LOCATION   prompts/environments/foyer.txt
+LIGHT      reference/lighting/overcast_daylight.txt
+PALETTE    reference/color/warm_red_green.txt
+RUNTIME    21 seconds before trimming
+
+INTENT
+Mirror of seq_01. Same lens, same height, same marks, no people.
+
+SHOTS
+  shot_010   6s  18mm  quiet_foyer
+  shot_020   4s  28mm  garage_check
+  shot_030   6s  50mm  realization
+  shot_040   5s  24mm  sledding_stairs

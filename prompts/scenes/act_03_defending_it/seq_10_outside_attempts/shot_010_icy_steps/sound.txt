@@ -1,0 +1,10 @@
+SHOT: 10-010
+STAGE: sound
+
+LAYERS
+  1. slip
+  2. thump
+  3. hat landing a beat later
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

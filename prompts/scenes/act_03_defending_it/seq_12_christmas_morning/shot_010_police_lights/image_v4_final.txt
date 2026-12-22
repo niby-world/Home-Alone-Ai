@@ -1,0 +1,24 @@
+SHOT: 12-010
+STAGE: image
+VERSION: v4
+
+PROMPT
+TALL and SHORT, covered in feathers and goo, sit in the back of a police car, red and
+blue light sliding over them.
+35mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/tall_burglar/base.txt)
+@ref(prompts/characters/short_burglar/base.txt)
+
+SETTING
+@ref(prompts/environments/foyer.txt)
+@ref(reference/lighting/soft_snow_morning.txt)
+@ref(reference/color/deep_gold.txt)
+
+CAMERA
+@ref(prompts/camera/35mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

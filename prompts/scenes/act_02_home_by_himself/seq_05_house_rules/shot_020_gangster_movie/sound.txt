@@ -1,0 +1,9 @@
+SHOT: 05-020
+STAGE: sound
+
+LAYERS
+  1. crackly film audio
+  2. no intelligible lines
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

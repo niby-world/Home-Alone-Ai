@@ -1,0 +1,8 @@
+========================================================================
+NEIGHBOR: wardrobe
+========================================================================
+
+- street: long dark coat, rubber boots, snow shovel
+- church: same coat open, clean shirt buttoned to the top
+
+Copy the matching line word for word. Paraphrasing it changes the clothes.

@@ -1,0 +1,10 @@
+SHOT: 07-020
+STAGE: sound
+
+LAYERS
+  1. paper
+  2. heater fan
+  3. muttering
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

@@ -1,0 +1,10 @@
+SHOT: 03-030
+STAGE: sound
+
+LAYERS
+  1. engine idling
+  2. breath
+  3. counting too fast to follow
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

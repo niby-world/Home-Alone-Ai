@@ -1,0 +1,16 @@
+SHOT: 03-010
+STAGE: video (image to video, start frame = image_v5_final_for_real)
+LENGTH: 4 seconds at 24 fps (96 frames)
+
+MOTION
+Static wide, darkness travels away from camera.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: none, opens the sequence
+  next:     03-020
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

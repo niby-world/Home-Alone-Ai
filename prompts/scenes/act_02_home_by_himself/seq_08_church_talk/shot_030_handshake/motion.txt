@@ -1,0 +1,16 @@
+SHOT: 08-030
+STAGE: video (image to video, start frame = image_v11_final_final)
+LENGTH: 4 seconds at 24 fps (96 frames)
+
+MOTION
+One shake, both hands let go.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 08-020
+  next:     none, closes the sequence
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

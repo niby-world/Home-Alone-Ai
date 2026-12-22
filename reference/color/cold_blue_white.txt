@@ -1,0 +1,2 @@
+Palette: #DDE6EC paper white, #8CA3B5 grey blue, #46586A slate, #D9B23C counting-hat yellow.
+Rule: One warm object per frame, no more.

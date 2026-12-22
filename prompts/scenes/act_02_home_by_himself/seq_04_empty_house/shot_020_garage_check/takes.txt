@@ -1,0 +1,12 @@
+SHOT: 04-020
+STAGE: takes log
+
+v1 to v6  REJECTED
+  Problem: Garage came back as a parking structure.
+
+v7  KEPT
+  Fix: Said two-car garage with shelves and a snow shovel.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

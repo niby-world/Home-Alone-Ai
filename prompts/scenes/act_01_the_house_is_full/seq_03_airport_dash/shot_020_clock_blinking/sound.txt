@@ -1,0 +1,8 @@
+SHOT: 03-020
+STAGE: sound
+
+LAYERS
+  1. faint hum
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

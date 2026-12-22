@@ -1,0 +1,12 @@
+SHOT: 11-040
+STAGE: takes log
+
+v1 to v9  REJECTED
+  Problem: Spider had eleven legs.
+
+v10  KEPT
+  Fix: Used a side view so half the legs are hidden.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

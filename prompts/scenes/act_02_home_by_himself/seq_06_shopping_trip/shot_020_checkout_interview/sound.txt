@@ -1,0 +1,9 @@
+SHOT: 06-020
+STAGE: sound
+
+LAYERS
+  1. scanner beeps
+  2. belt
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

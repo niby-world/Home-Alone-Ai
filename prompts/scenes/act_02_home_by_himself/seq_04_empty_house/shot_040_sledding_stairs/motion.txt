@@ -1,0 +1,16 @@
+SHOT: 04-040
+STAGE: video (image to video, start frame = image_v3_final_final)
+LENGTH: 5 seconds at 24 fps (120 frames)
+
+MOTION
+Camera at floor height, sled passes within inches, daylight flares.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 04-030
+  next:     none, closes the sequence
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

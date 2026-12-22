@@ -1,0 +1,18 @@
+========================================================================
+SEQ 01: The night before the flight
+========================================================================
+
+LOCATION   prompts/environments/foyer.txt
+LIGHT      reference/lighting/tungsten_evening.txt
+PALETTE    reference/color/warm_red_green.txt
+RUNTIME    23 seconds before trimming
+
+INTENT
+The house has to feel too loud. Everything later depends on the contrast, so every frame
+here has at least three light sources and something crossing the foreground.
+
+SHOTS
+  shot_010   6s  24mm  house_exterior_dusk
+  shot_020   7s  18mm  staircase_traffic
+  shot_030   5s  35mm  suitcase_question
+  shot_040   5s  28mm  pizza_arrival

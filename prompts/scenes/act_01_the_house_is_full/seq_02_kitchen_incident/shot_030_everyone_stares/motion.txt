@@ -1,0 +1,16 @@
+SHOT: 02-030
+STAGE: video (image to video, start frame = image_v10_final)
+LENGTH: 5 seconds at 24 fps (120 frames)
+
+MOTION
+Slow push to KID, relatives stay soft.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 02-020
+  next:     02-040
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

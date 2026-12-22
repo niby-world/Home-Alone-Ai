@@ -1,0 +1,10 @@
+========================================================================
+ORNAMENT_FLOOR
+========================================================================
+
+PLANTED   seq_09 shot_020
+PAYOFF    seq_11 shot_010
+PROPS     round glass ornaments in a grid
+GAG       play it on the face
+
+Tone: reference/booby_traps/tone_rules.txt

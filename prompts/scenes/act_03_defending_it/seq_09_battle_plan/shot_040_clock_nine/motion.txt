@@ -1,0 +1,16 @@
+SHOT: 09-040
+STAGE: video (image to video, start frame = image_v9_final_final)
+LENGTH: 5 seconds at 24 fps (120 frames)
+
+MOTION
+Locked, candle flickers at second 4.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 09-030
+  next:     none, closes the sequence
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

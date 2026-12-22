@@ -1,0 +1,9 @@
+SHOT: 12-010
+STAGE: sound
+
+LAYERS
+  1. radio murmur
+  2. snow
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

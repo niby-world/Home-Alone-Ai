@@ -1,0 +1,23 @@
+SHOT: 01-040
+STAGE: image
+VERSION: v5
+
+PROMPT
+A stack of ten plain white pizza boxes comes through the front door at chest height,
+delivery driver hidden behind it.
+28mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/family/base.txt)
+
+SETTING
+@ref(prompts/environments/foyer.txt)
+@ref(reference/lighting/tungsten_evening.txt)
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/28mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

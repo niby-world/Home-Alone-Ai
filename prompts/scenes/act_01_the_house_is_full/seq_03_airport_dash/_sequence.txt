@@ -1,0 +1,18 @@
+========================================================================
+SEQ 03: Late for the plane
+========================================================================
+
+LOCATION   prompts/environments/airport.txt
+LIGHT      reference/lighting/fluorescent_morning.txt
+PALETTE    reference/color/cold_blue_white.txt
+RUNTIME    18 seconds before trimming
+
+INTENT
+Fast and cold. First time the palette leaves red and green, which quietly says that home
+is behind them.
+
+SHOTS
+  shot_010   4s  35mm  power_line_down
+  shot_020   3s  85mm  clock_blinking
+  shot_030   5s  28mm  headcount
+  shot_040   6s  24mm  terminal_sprint

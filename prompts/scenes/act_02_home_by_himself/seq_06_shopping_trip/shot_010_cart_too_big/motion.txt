@@ -1,0 +1,16 @@
+SHOT: 06-010
+STAGE: video (image to video, start frame = image_v7_FINAL_use_this)
+LENGTH: 4 seconds at 24 fps (96 frames)
+
+MOTION
+Camera leads the cart backward, one wheel wobbles.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: none, opens the sequence
+  next:     06-020
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

@@ -1,0 +1,9 @@
+SHOT: 04-010
+STAGE: sound
+
+LAYERS
+  1. clock ticking
+  2. a floorboard
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

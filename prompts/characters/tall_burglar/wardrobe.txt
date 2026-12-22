@@ -1,0 +1,9 @@
+========================================================================
+TALL: wardrobe
+========================================================================
+
+- base: olive work jacket, striped scarf, fingerless gloves, brown boots
+- after seq_10 shot_030: no boots, grey socks, goo to the knee
+- seq_12: everything above plus feathers
+
+Copy the matching line word for word. Paraphrasing it changes the clothes.

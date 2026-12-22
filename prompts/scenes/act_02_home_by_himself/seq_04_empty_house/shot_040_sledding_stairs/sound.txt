@@ -1,0 +1,10 @@
+SHOT: 04-040
+STAGE: sound
+
+LAYERS
+  1. runners on carpet
+  2. whoop
+  3. soft snow landing
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

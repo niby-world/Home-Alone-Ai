@@ -1,0 +1,3 @@
+START HERE
+
+The index is in docs/INDEX.txt.

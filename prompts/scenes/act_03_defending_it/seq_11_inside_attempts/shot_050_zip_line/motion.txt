@@ -1,0 +1,16 @@
+SHOT: 11-050
+STAGE: video (image to video, start frame = image_v10_final_for_real)
+LENGTH: 6 seconds at 24 fps (144 frames)
+
+MOTION
+Camera travels alongside, breath trails behind.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 11-040
+  next:     none, closes the sequence
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

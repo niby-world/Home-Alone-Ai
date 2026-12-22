@@ -1,0 +1,12 @@
+SHOT: 05-010
+STAGE: takes log
+
+v1 to v7  REJECTED
+  Problem: Bowl grew every second.
+
+v8  KEPT
+  Fix: Fixed scoop count at nine.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

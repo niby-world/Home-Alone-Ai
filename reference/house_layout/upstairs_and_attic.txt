@@ -1,0 +1,8 @@
+========================================================================
+UPSTAIRS AND ATTIC
+========================================================================
+
+- Front stairs: fourteen steps to a landing, open side toward the hall.
+- Back stairs carry on up to the attic. This is the route in 02-040.
+- Attic window faces the treehouse. The cable in 11-050 runs from it, downhill.
+- Two floors plus attic. If a render shows a third floor, bin it.

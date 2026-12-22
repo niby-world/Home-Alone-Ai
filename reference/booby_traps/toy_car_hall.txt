@@ -1,0 +1,10 @@
+========================================================================
+TOY_CAR_HALL
+========================================================================
+
+PLANTED   seq_09 plan sheet
+PAYOFF    seq_11 shot_020
+PROPS     palm-sized plastic cars
+GAG       exit frame in opposite directions
+
+Tone: reference/booby_traps/tone_rules.txt

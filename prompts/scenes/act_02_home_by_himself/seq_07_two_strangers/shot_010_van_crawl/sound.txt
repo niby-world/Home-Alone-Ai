@@ -1,0 +1,9 @@
+SHOT: 07-010
+STAGE: sound
+
+LAYERS
+  1. tires on packed snow
+  2. engine tick
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

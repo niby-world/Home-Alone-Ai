@@ -1,0 +1,11 @@
+SHOT: 03-010
+STAGE: sound
+
+LAYERS
+  1. wind gust
+  2. crack
+  3. electrical pop
+  4. silence
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

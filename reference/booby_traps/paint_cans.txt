@@ -1,0 +1,10 @@
+========================================================================
+PAINT_CANS
+========================================================================
+
+PLANTED   seq_09 shot_030
+PAYOFF    seq_11 shot_030
+PROPS     two cans, two ropes
+GAG       they duck the first; cut before the second arrives
+
+Tone: reference/booby_traps/tone_rules.txt

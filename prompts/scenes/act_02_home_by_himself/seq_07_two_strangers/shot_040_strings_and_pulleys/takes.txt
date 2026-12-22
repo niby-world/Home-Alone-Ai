@@ -1,0 +1,12 @@
+SHOT: 07-040
+STAGE: takes log
+
+v1 to v4  REJECTED
+  Problem: Strings connected to nothing.
+
+v5  KEPT
+  Fix: Drew a string diagram first and used it as the reference image.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

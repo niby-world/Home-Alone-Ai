@@ -1,0 +1,18 @@
+========================================================================
+SEQ 02: Milk everywhere
+========================================================================
+
+LOCATION   prompts/environments/kitchen.txt
+LIGHT      reference/lighting/tungsten_evening.txt
+PALETTE    reference/color/warm_red_green.txt
+RUNTIME    20 seconds before trimming
+
+INTENT
+One continuous mistake. The spill is the hinge, so 020 was generated first and the other
+three were matched to its table layout.
+
+SHOTS
+  shot_010   5s  28mm  crowded_table
+  shot_020   4s  40mm  milk_spill
+  shot_030   5s  50mm  everyone_stares
+  shot_040   6s  24mm  attic_stairs

@@ -1,0 +1,11 @@
+========================================================================
+MASTER CONTINUITY
+========================================================================
+
+OBJECT            STARTS              CHANGES             MUST BE TRUE LATER
+TALL's boots      on until 10-030     both lost           socks only from 11-010
+SHORT's glove     both until 10-020   right one gone      missing in 11-020, 11-030
+MOTHER's scarf    seen in travel kit  lost off screen     gone in 12-030
+Neighbor bandage  08-020              removed off screen  gone in 12-040
+Tree              living room left    never moves         still left in 12-020
+Foyer camera      01-020              never moves         04-010 matches

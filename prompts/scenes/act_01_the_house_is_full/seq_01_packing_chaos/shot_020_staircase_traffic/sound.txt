@@ -1,0 +1,10 @@
+SHOT: 01-020
+STAGE: sound
+
+LAYERS
+  1. suitcase wheels
+  2. overlapping chatter with no clear words
+  3. a phone ringing
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

@@ -1,0 +1,12 @@
+SHOT: 09-010
+STAGE: takes log
+
+v1 to v3  REJECTED
+  Problem: Floor plan never matched the house.
+
+v4  KEPT
+  Fix: Drew it by hand and only animated the crayon.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

@@ -1,0 +1,9 @@
+SHOT: 08-020
+STAGE: sound
+
+LAYERS
+  1. wood creak
+  2. choir far away
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

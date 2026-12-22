@@ -1,0 +1,5 @@
+INDEX OF INDEXES
+
+  docs/INDEX.txt                          (points here)
+  prompts/_index/REAL_INDEX.txt           (the real one)
+  reference/_index/index_of_indexes.txt   (you are here)

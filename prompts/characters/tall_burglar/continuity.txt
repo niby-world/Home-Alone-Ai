@@ -1,0 +1,20 @@
+========================================================================
+TALL: continuity
+========================================================================
+
+- Loses boots in seq_10. He must NOT have boots in seq_11.
+- Carries the flashlight. SHORT never does.
+
+KNOWN PROBLEM
+Tended to turn handsome. Added the word lanky and a runny nose.
+
+APPEARS IN
+  07-010  van_crawl
+  07-020  dashboard_list
+  10-010  icy_steps
+  10-030  tar_stairs
+  11-010  ornament_floor
+  11-020  toy_car_slide
+  11-030  paint_can_swing
+  11-040  spider
+  12-010  police_lights

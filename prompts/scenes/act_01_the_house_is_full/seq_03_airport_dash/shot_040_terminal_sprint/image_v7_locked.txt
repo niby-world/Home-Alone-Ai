@@ -1,0 +1,23 @@
+SHOT: 03-040
+STAGE: image
+VERSION: v7
+
+PROMPT
+A family in winter coats sprints down a long airport corridor toward camera, coats
+flying, bags bouncing.
+24mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/family/base.txt)
+
+SETTING
+@ref(prompts/environments/airport.txt)
+@ref(reference/lighting/fluorescent_morning.txt)
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/24mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

@@ -1,0 +1,24 @@
+SHOT: 12-030
+STAGE: image
+VERSION: v9
+
+PROMPT
+MOTHER stands in the open front door, snow behind her, KID at the far side of the foyer,
+a long pause before he runs.
+50mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+@ref(prompts/characters/mother/base.txt)
+
+SETTING
+@ref(prompts/environments/foyer.txt)
+@ref(reference/lighting/soft_snow_morning.txt)
+@ref(reference/color/deep_gold.txt)
+
+CAMERA
+@ref(prompts/camera/50mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

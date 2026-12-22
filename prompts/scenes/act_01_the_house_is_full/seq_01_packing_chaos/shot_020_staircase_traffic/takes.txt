@@ -1,0 +1,12 @@
+SHOT: 01-020
+STAGE: takes log
+
+v1 to v4  REJECTED
+  Problem: Suitcases merged into coats.
+
+v5  KEPT
+  Fix: Cut the crowd from fourteen people to seven and gave each suitcase its own color.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

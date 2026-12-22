@@ -1,0 +1,8 @@
+========================================================================
+KID: expressions
+========================================================================
+
+- calculating: chin down, eyes up, mouth closed
+- delighted: eyebrows first, smile second
+- alarmed: whole body stops, eyes wide, hands visible
+- brave: shoulders up, slightly too much jaw

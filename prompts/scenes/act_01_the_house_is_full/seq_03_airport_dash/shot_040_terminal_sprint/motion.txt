@@ -1,0 +1,16 @@
+SHOT: 03-040
+STAGE: video (image to video, start frame = image_v7_locked)
+LENGTH: 6 seconds at 24 fps (144 frames)
+
+MOTION
+Camera retreats at running speed, feet leave the ground.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 03-030
+  next:     none, closes the sequence
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

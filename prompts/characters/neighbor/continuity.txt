@@ -1,0 +1,14 @@
+========================================================================
+NEIGHBOR: continuity
+========================================================================
+
+- Right hand is bandaged until seq_12.
+- Lit from behind outdoors, from the front in church.
+
+KNOWN PROBLEM
+Read as a villain until the key light moved to eye level.
+
+APPEARS IN
+  08-020  neighbor_sits
+  08-030  handshake
+  12-040  window_wave

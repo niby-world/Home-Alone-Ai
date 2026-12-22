@@ -1,0 +1,10 @@
+========================================================================
+ICED_STEPS
+========================================================================
+
+PLANTED   seq_09 plan sheet
+PAYOFF    seq_10 shot_010
+PROPS     steps, water, a cold night
+GAG       feet leave first, hat lands last
+
+Tone: reference/booby_traps/tone_rules.txt

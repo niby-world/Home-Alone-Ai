@@ -1,0 +1,16 @@
+========================================================================
+SEQ 06: One small grocery order
+========================================================================
+
+LOCATION   prompts/environments/grocery_store.txt
+LIGHT      reference/lighting/fluorescent_morning.txt
+PALETTE    reference/color/cold_blue_white.txt
+RUNTIME    14 seconds before trimming
+
+INTENT
+Shot straight and quiet. Joke is that he is good at this.
+
+SHOTS
+  shot_010   4s  28mm  cart_too_big
+  shot_020   6s  50mm  checkout_interview
+  shot_030   4s  35mm  bags_break

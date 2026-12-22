@@ -1,0 +1,12 @@
+SHOT: 03-030
+STAGE: takes log
+
+v1 to v9  REJECTED
+  Problem: Head count changed mid-clip.
+
+v10  KEPT
+  Fix: Hid half the group behind the van and counted hats.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

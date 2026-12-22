@@ -1,0 +1,12 @@
+SHOT: 11-020
+STAGE: takes log
+
+v1 to v5  REJECTED
+  Problem: Toy cars became real cars.
+
+v6  KEPT
+  Fix: Said palm-sized plastic toys twice.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

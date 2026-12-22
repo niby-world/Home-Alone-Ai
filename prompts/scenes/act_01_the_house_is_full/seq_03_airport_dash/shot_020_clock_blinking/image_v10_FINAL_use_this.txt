@@ -1,0 +1,23 @@
+SHOT: 03-020
+STAGE: image
+VERSION: v10
+
+PROMPT
+Extreme close-up of a bedside digital clock, red digits blinking, frost on the window
+behind it.
+85mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+(nobody on screen)
+
+SETTING
+@ref(prompts/environments/airport.txt)
+@ref(reference/lighting/fluorescent_morning.txt)
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/85mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/text_and_logos.txt)

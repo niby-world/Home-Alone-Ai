@@ -1,0 +1,8 @@
+========================================================================
+MOTHER: wardrobe
+========================================================================
+
+- travel: long camel coat, cream scarf, brown leather gloves
+- seq_12: same coat, creased, scarf gone
+
+Copy the matching line word for word. Paraphrasing it changes the clothes.

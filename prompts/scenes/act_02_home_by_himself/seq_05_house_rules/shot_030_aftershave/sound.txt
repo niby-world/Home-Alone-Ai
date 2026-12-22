@@ -1,0 +1,10 @@
+SHOT: 05-030
+STAGE: sound
+
+LAYERS
+  1. two pats
+  2. silence
+  3. yell
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

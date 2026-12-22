@@ -1,0 +1,10 @@
+SHOT: 12-030
+STAGE: sound
+
+LAYERS
+  1. clock from seq_04
+  2. footsteps
+  3. held breath
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

@@ -1,0 +1,10 @@
+========================================================================
+TROUBLESHOOTING
+========================================================================
+
+FACE CHANGES BETWEEN SHOTS   Start from the same still. Do not rewrite base.txt.
+CLIP MORPHS AFTER 5 SECONDS  Make two shorter clips and cut on a movement or a sound.
+HANDS                        Give them something to hold. Then try a mitten.
+TEXT IN FRAME                Generate it blank, add the text in the edit.
+PHYSICS LOOKS WRONG          Use a rough 3D or phone-shot motion reference.
+CANNOT FIND A FILE           Yes.

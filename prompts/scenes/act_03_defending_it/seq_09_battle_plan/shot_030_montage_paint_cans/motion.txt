@@ -1,0 +1,16 @@
+SHOT: 09-030
+STAGE: video (image to video, start frame = image_v11_final_final)
+LENGTH: 3 seconds at 24 fps (72 frames)
+
+MOTION
+Tilt from knot to staircase.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 09-020
+  next:     09-040
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

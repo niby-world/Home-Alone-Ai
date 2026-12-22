@@ -1,0 +1,12 @@
+SHOT: 10-020
+STAGE: takes log
+
+v1 to v3  REJECTED
+  Problem: Knob glowed like a lava lamp.
+
+v4  KEPT
+  Fix: Dull ember orange at the center only.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

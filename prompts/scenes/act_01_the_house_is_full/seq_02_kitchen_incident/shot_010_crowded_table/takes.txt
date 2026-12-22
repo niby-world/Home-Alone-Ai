@@ -1,0 +1,12 @@
+SHOT: 02-010
+STAGE: takes log
+
+v1 to v4  REJECTED
+  Problem: Hands had between four and nine fingers.
+
+v5  KEPT
+  Fix: Framed most hands as fists or holding something and let motion blur take the rest.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

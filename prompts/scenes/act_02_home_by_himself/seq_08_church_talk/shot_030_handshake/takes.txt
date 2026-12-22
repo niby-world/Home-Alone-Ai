@@ -1,0 +1,12 @@
+SHOT: 08-030
+STAGE: takes log
+
+v1 to v10  REJECTED
+  Problem: Eleven fingers total.
+
+v11  KEPT
+  Fix: Gave up on fingers and used a mitten.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

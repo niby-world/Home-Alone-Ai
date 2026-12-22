@@ -1,0 +1,41 @@
+========================================================================
+KID: continuity
+========================================================================
+
+- Left elbow patch is on HIS left.
+- Height is 4 stair rails when standing at the foot of the stairs.
+- Always fully dressed for the weather; always unhurt.
+
+KNOWN PROBLEM
+Grew two years older in every fourth clip. Cured by stating the age in the first line
+and height against the stair rail.
+
+APPEARS IN
+  01-020  staircase_traffic
+  01-030  suitcase_question
+  02-020  milk_spill
+  02-030  everyone_stares
+  02-040  attic_stairs
+  04-010  quiet_foyer
+  04-020  garage_check
+  04-030  realization
+  04-040  sledding_stairs
+  05-010  ice_cream_mountain
+  05-030  aftershave
+  05-040  basement_furnace
+  06-010  cart_too_big
+  06-020  checkout_interview
+  06-030  bags_break
+  07-030  party_silhouettes
+  07-040  strings_and_pulleys
+  08-020  neighbor_sits
+  08-030  handshake
+  09-010  crayon_map
+  09-020  montage_ornaments
+  09-030  montage_paint_cans
+  09-040  clock_nine
+  11-040  spider
+  11-050  zip_line
+  12-020  clean_house
+  12-030  mother_returns
+  12-040  window_wave

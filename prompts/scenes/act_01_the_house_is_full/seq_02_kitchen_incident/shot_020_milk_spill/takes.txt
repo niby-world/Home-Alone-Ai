@@ -1,0 +1,12 @@
+SHOT: 02-020
+STAGE: takes log
+
+v1 to v2  REJECTED
+  Problem: Milk behaved like paint.
+
+v3  KEPT
+  Fix: Asked for thin, watery and fast rather than for milk.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

@@ -1,0 +1,8 @@
+SHOT: 09-020
+STAGE: sound
+
+LAYERS
+  1. glass taps on wood
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

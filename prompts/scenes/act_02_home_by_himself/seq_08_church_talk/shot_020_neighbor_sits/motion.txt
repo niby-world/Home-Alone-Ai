@@ -1,0 +1,16 @@
+SHOT: 08-020
+STAGE: video (image to video, start frame = image_v11_final_final)
+LENGTH: 6 seconds at 24 fps (144 frames)
+
+MOTION
+Locked two-shot, both look forward.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 08-010
+  next:     08-030
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

@@ -1,0 +1,10 @@
+SHOT: 02-020
+STAGE: sound
+
+LAYERS
+  1. glass thud
+  2. liquid
+  3. collective gasp
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

@@ -1,0 +1,16 @@
+SHOT: 07-040
+STAGE: video (image to video, start frame = image_v5_final_for_real)
+LENGTH: 5 seconds at 24 fps (120 frames)
+
+MOTION
+Camera cranes up from his hands to the cutouts.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 07-030
+  next:     none, closes the sequence
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

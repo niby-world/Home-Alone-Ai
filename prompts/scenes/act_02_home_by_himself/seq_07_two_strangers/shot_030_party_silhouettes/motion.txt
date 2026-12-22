@@ -1,0 +1,16 @@
+SHOT: 07-030
+STAGE: video (image to video, start frame = image_v10_final_final)
+LENGTH: 7 seconds at 24 fps (168 frames)
+
+MOTION
+Silhouettes repeat a loop, one is clearly on a toy train.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 07-020
+  next:     07-040
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

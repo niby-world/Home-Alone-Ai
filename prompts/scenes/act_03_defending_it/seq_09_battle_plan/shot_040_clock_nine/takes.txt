@@ -1,0 +1,12 @@
+SHOT: 09-040
+STAGE: takes log
+
+v1 to v8  REJECTED
+  Problem: He never stopped chewing.
+
+v9  KEPT
+  Fix: Ended the prompt with a still mouth and a turned head.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

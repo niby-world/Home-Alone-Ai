@@ -1,0 +1,12 @@
+SHOT: 08-020
+STAGE: takes log
+
+v1 to v10  REJECTED
+  Problem: NEIGHBOR looked menacing.
+
+v11  KEPT
+  Fix: Softened the brow, warmed the key light, opened his hands on his knees.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

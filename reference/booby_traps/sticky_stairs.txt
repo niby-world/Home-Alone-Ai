@@ -1,0 +1,10 @@
+========================================================================
+STICKY_STAIRS
+========================================================================
+
+PLANTED   seq_09 plan sheet
+PAYOFF    seq_10 shot_030
+PROPS     black goo with a slow stretch
+GAG       boots stay, person continues
+
+Tone: reference/booby_traps/tone_rules.txt

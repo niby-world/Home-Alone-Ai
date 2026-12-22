@@ -1,0 +1,8 @@
+SHOT: 07-030
+STAGE: sound
+
+LAYERS
+  1. muffled party music through glass
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

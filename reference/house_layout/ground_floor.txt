@@ -1,0 +1,16 @@
+========================================================================
+GROUND FLOOR
+========================================================================
+
+                    back garden / back steps
+        +-------------------+----------------------+
+        |      KITCHEN      |     DINING ROOM      |
+        |  back stairs ^    |                      |
+        +--------   --------+---------   ----------+
+        |      GARAGE       |   FOYER  | LIVING RM |
+        |                   | stairs ^ | tree   [window]
+        +-------------------+---[door]-+-----------+
+                             front lawn / street
+
+- Two staircases: front (foyer) and back (kitchen). Mixing them up breaks seq_02.
+- The living room window faces the street. The party in seq_07 depends on it.

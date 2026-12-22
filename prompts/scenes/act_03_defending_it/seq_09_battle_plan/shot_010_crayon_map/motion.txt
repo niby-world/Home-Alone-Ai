@@ -1,0 +1,16 @@
+SHOT: 09-010
+STAGE: video (image to video, start frame = image_v4_final_final)
+LENGTH: 5 seconds at 24 fps (120 frames)
+
+MOTION
+Hand draws one stroke, camera rises.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: none, opens the sequence
+  next:     09-020
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

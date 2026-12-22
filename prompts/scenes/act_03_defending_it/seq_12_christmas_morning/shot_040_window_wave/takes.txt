@@ -1,0 +1,12 @@
+SHOT: 12-040
+STAGE: takes log
+
+v1 to v10  REJECTED
+  Problem: Reflection faced the wrong way.
+
+v11  KEPT
+  Fix: Added the reflection as a flipped overlay at 20 percent.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

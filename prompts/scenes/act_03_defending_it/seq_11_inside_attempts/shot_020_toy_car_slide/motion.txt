@@ -1,0 +1,16 @@
+SHOT: 11-020
+STAGE: video (image to video, start frame = image_v6_FINAL_use_this)
+LENGTH: 4 seconds at 24 fps (96 frames)
+
+MOTION
+Floor-level locked camera, cars scatter toward lens.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 11-010
+  next:     11-030
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

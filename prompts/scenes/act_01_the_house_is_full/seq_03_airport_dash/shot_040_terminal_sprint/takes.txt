@@ -1,0 +1,12 @@
+SHOT: 03-040
+STAGE: takes log
+
+v1 to v6  REJECTED
+  Problem: Everyone ran in perfect sync.
+
+v7  KEPT
+  Fix: Asked for staggered strides, someone always mid-stumble.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

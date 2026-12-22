@@ -1,0 +1,10 @@
+========================================================================
+WARM_DOORKNOB
+========================================================================
+
+PLANTED   seq_09 plan sheet
+PAYOFF    seq_10 shot_020
+PROPS     doorknob with a dull orange center
+GAG       the hand never closes on it on screen
+
+Tone: reference/booby_traps/tone_rules.txt

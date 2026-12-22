@@ -1,0 +1,18 @@
+========================================================================
+SEQ 09: The plan
+========================================================================
+
+LOCATION   prompts/environments/living_room.txt
+LIGHT      reference/lighting/tungsten_evening.txt
+PALETTE    reference/color/warm_red_green.txt
+RUNTIME    16 seconds before trimming
+
+INTENT
+Every setup planted here has a payoff in seq_10 or seq_11. The list is in
+reference/booby_traps/.
+
+SHOTS
+  shot_010   5s  50mm  crayon_map
+  shot_020   3s  35mm  montage_ornaments
+  shot_030   3s  24mm  montage_paint_cans
+  shot_040   5s  40mm  clock_nine

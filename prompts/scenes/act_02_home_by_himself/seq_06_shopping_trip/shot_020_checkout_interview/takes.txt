@@ -1,0 +1,12 @@
+SHOT: 06-020
+STAGE: takes log
+
+v1 to v10  REJECTED
+  Problem: Belt ran in two directions.
+
+v11  KEPT
+  Fix: Stated the direction of travel twice.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

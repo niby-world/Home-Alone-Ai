@@ -1,0 +1,4 @@
+KID v0: a cute boy at Christmas.
+
+Retired. Four words of description gave a different boy in every shot.
+Use prompts/characters/kid/base.txt.

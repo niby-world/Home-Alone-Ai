@@ -1,0 +1,16 @@
+SHOT: 04-030
+STAGE: video (image to video, start frame = image_v11_FINAL_use_this)
+LENGTH: 6 seconds at 24 fps (144 frames)
+
+MOTION
+Imperceptible push, eyes move before the smile does.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 04-020
+  next:     04-040
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

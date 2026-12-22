@@ -1,0 +1,12 @@
+SHOT: 06-030
+STAGE: takes log
+
+v1 to v5  REJECTED
+  Problem: Only one bag ever broke.
+
+v6  KEPT
+  Fix: Generated one bag, mirrored it, joined at the center line.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

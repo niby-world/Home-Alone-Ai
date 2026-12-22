@@ -1,0 +1,9 @@
+SHOT: 08-010
+STAGE: sound
+
+LAYERS
+  1. choir on an open vowel
+  2. room reverb
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

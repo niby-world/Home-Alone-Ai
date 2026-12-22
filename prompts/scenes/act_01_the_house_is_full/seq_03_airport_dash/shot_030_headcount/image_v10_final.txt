@@ -1,0 +1,23 @@
+SHOT: 03-030
+STAGE: image
+VERSION: v10
+
+PROMPT
+Morning driveway, a teenager counts heads beside two vans, a neighbor's child rummages
+in the luggage with his back to camera.
+28mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/family/base.txt)
+
+SETTING
+@ref(prompts/environments/airport.txt)
+@ref(reference/lighting/fluorescent_morning.txt)
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/28mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

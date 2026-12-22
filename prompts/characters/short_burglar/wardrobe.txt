@@ -1,0 +1,9 @@
+========================================================================
+SHORT: wardrobe
+========================================================================
+
+- base: long black coat, dark flat cap, leather gloves
+- after seq_10 shot_020: right glove missing, hand wrapped in a scarf
+- after seq_10 shot_040: feathers, diminishing by scene
+
+Copy the matching line word for word. Paraphrasing it changes the clothes.

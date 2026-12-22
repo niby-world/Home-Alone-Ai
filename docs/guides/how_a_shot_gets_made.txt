@@ -1,0 +1,14 @@
+========================================================================
+HOW A SHOT GETS MADE
+========================================================================
+
+1. Read the _sequence.txt file. It says what the scene is for.
+2. Compose the image prompt:      python src/compose.py 04-010
+3. Make stills until one matches the character sheet AND the house plan.
+4. Use that still as the first frame, with motion.txt as the video prompt.
+5. Build the sound from sound.txt.
+6. Write what went wrong in takes.txt. Future you will not remember.
+
+WHY THE PROMPTS ARE IN PIECES
+KID's description lives in one file. Change it there and every shot follows.
+The @ref(...) lines are swapped for the real text by src/compose.py.

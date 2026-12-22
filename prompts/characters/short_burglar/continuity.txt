@@ -1,0 +1,18 @@
+========================================================================
+SHORT: continuity
+========================================================================
+
+- Gold tooth is upper right, HIS right.
+- Always a head shorter than TALL, even when TALL is falling.
+
+KNOWN PROBLEM
+Gold tooth traveled around his mouth. Now only prompted in close-ups.
+
+APPEARS IN
+  07-010  van_crawl
+  07-020  dashboard_list
+  10-020  hot_doorknob
+  10-040  feathers
+  11-020  toy_car_slide
+  11-030  paint_can_swing
+  12-010  police_lights

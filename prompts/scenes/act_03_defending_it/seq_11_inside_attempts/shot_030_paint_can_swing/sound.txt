@@ -1,0 +1,11 @@
+SHOT: 11-030
+STAGE: sound
+
+LAYERS
+  1. rope creak
+  2. whoosh
+  3. whoosh
+  4. clang off-screen
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

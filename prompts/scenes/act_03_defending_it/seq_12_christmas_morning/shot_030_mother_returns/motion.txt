@@ -1,0 +1,16 @@
+SHOT: 12-030
+STAGE: video (image to video, start frame = image_v9_final_for_real)
+LENGTH: 8 seconds at 24 fps (192 frames)
+
+MOTION
+Nothing for three seconds, then the run, camera lets it happen.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 12-020
+  next:     12-040
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

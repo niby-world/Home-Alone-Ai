@@ -1,0 +1,10 @@
+SHOT: 10-030
+STAGE: sound
+
+LAYERS
+  1. sticky peel
+  2. peel
+  3. plop
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

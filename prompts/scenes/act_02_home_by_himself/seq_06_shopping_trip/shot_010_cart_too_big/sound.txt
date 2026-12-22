@@ -1,0 +1,9 @@
+SHOT: 06-010
+STAGE: sound
+
+LAYERS
+  1. squeaky wheel
+  2. store music
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

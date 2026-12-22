@@ -1,0 +1,2 @@
+Palette: #8E2A22 brick red, #2F5D43 pine, #E2B66B lamp amber, #3B2A20 dark wood.
+Rule: Something red and something green in every frame, never side by side.

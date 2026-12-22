@@ -1,0 +1,16 @@
+SHOT: 11-030
+STAGE: video (image to video, start frame = image_v3_final)
+LENGTH: 5 seconds at 24 fps (120 frames)
+
+MOTION
+Rope arc must be a true pendulum, cut before contact.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 11-020
+  next:     11-040
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

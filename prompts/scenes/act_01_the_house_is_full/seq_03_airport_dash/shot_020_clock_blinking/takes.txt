@@ -1,0 +1,12 @@
+SHOT: 03-020
+STAGE: takes log
+
+v1 to v9  REJECTED
+  Problem: Digits were not numbers.
+
+v10  KEPT
+  Fix: Generated a blank display and added the digits in the edit.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

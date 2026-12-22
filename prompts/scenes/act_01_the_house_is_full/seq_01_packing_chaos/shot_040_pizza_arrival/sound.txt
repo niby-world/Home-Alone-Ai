@@ -1,0 +1,10 @@
+SHOT: 01-040
+STAGE: sound
+
+LAYERS
+  1. doorbell
+  2. cardboard creak
+  3. cheering
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

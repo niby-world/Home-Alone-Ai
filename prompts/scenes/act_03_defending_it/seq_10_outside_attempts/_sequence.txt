@@ -1,0 +1,18 @@
+========================================================================
+SEQ 10: Getting in
+========================================================================
+
+LOCATION   prompts/environments/back_steps.txt
+LIGHT      reference/lighting/blue_moonlight.txt
+PALETTE    reference/color/amber_night.txt
+RUNTIME    18 seconds before trimming
+
+INTENT
+Cartoon physics. Nobody bleeds, nobody stays down, every hit ends on a funny pose. See
+reference/booby_traps/tone_rules.txt.
+
+SHOTS
+  shot_010   4s  24mm  icy_steps
+  shot_020   4s  50mm  hot_doorknob
+  shot_030   5s  35mm  tar_stairs
+  shot_040   5s  40mm  feathers

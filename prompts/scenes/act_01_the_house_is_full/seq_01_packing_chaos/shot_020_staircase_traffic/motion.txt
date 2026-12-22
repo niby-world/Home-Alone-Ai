@@ -1,0 +1,16 @@
+SHOT: 01-020
+STAGE: video (image to video, start frame = image_v5_final_final)
+LENGTH: 7 seconds at 24 fps (168 frames)
+
+MOTION
+Locked camera, crossing bodies wipe the frame three times, KID never moves his feet.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 01-010
+  next:     01-030
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

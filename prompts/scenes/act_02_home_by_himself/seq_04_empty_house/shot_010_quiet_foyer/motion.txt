@@ -1,0 +1,16 @@
+SHOT: 04-010
+STAGE: video (image to video, start frame = image_v5_FINAL_use_this)
+LENGTH: 6 seconds at 24 fps (144 frames)
+
+MOTION
+Locked, dust in window light, KID takes one step down.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: none, opens the sequence
+  next:     04-020
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

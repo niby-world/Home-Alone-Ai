@@ -1,0 +1,24 @@
+SHOT: 11-030
+STAGE: image
+VERSION: v3
+
+PROMPT
+View from the top of the stairs, a paint can swings away from camera on a rope toward
+two men who duck, and then a second one comes.
+24mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/tall_burglar/base.txt)
+@ref(prompts/characters/short_burglar/base.txt)
+
+SETTING
+@ref(prompts/environments/staircase.txt)
+@ref(reference/lighting/mixed_warm_cold.txt)
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/24mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

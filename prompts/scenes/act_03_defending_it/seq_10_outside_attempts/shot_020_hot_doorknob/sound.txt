@@ -1,0 +1,10 @@
+SHOT: 10-020
+STAGE: sound
+
+LAYERS
+  1. low hum
+  2. hiss
+  3. yelp
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

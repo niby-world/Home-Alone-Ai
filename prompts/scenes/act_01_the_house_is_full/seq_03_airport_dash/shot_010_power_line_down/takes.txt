@@ -1,0 +1,12 @@
+SHOT: 03-010
+STAGE: takes log
+
+v1 to v4  REJECTED
+  Problem: Whole sky lit up like lightning.
+
+v5  KEPT
+  Fix: Limited the flash to one pole and gave it a radius.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

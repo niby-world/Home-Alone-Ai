@@ -1,0 +1,10 @@
+SHOT: 02-010
+STAGE: sound
+
+LAYERS
+  1. paper plates
+  2. chewing
+  3. chairs scraping
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

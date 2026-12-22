@@ -1,0 +1,10 @@
+SHOT: 10-040
+STAGE: sound
+
+LAYERS
+  1. fan
+  2. soft whump
+  3. long silence
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

@@ -1,0 +1,23 @@
+SHOT: 11-010
+STAGE: image
+VERSION: v9
+
+PROMPT
+TALL climbs through a window in socks and stops, eyes wide, one foot already down among
+the ornaments.
+28mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/tall_burglar/base.txt)
+
+SETTING
+@ref(prompts/environments/staircase.txt)
+@ref(reference/lighting/mixed_warm_cold.txt)
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/28mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

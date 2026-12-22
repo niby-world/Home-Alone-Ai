@@ -1,0 +1,9 @@
+SHOT: 04-020
+STAGE: sound
+
+LAYERS
+  1. door hinge
+  2. cold room tone
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

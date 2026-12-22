@@ -1,0 +1,8 @@
+SHOT: 09-010
+STAGE: sound
+
+LAYERS
+  1. crayon on paper
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

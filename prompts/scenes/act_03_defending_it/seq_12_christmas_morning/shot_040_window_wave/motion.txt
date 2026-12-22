@@ -1,0 +1,16 @@
+SHOT: 12-040
+STAGE: video (image to video, start frame = image_v11_final_for_real)
+LENGTH: 6 seconds at 24 fps (144 frames)
+
+MOTION
+Rack focus from frost to street to KID's reflection.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 12-030
+  next:     none, closes the sequence
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

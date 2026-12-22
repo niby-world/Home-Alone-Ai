@@ -1,0 +1,18 @@
+========================================================================
+FAMILY: continuity
+========================================================================
+
+- Never more than seven on screen.
+- Yellow hat is always third from the left.
+
+KNOWN PROBLEM
+Crowds of clones. Fixed by describing ages, never the word crowd.
+
+APPEARS IN
+  01-020  staircase_traffic
+  01-040  pizza_arrival
+  02-010  crowded_table
+  02-020  milk_spill
+  02-030  everyone_stares
+  03-030  headcount
+  03-040  terminal_sprint

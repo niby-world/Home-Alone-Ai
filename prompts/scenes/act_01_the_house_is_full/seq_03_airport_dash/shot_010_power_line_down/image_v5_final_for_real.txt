@@ -1,0 +1,23 @@
+SHOT: 03-010
+STAGE: image
+VERSION: v5
+
+PROMPT
+Snowy street at night, a branch falls across a power line, one blue-white flash, houses
+go dark in a row.
+35mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+(nobody on screen)
+
+SETTING
+@ref(prompts/environments/airport.txt)
+@ref(reference/lighting/fluorescent_morning.txt)
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/35mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/text_and_logos.txt)

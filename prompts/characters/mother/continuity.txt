@@ -1,0 +1,14 @@
+========================================================================
+MOTHER: continuity
+========================================================================
+
+- Scarf is lost between seq_03 and seq_12.
+- She does not look at KID directly until seq_12 shot_030.
+
+KNOWN PROBLEM
+Kept smiling. Banned smiling everywhere but the final scene.
+
+APPEARS IN
+  01-030  suitcase_question
+  02-040  attic_stairs
+  12-030  mother_returns

@@ -1,0 +1,8 @@
+SHOT: 12-040
+STAGE: sound
+
+LAYERS
+  1. music only
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

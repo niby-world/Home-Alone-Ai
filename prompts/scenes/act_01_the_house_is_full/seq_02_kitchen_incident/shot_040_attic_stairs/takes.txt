@@ -1,0 +1,12 @@
+SHOT: 02-040
+STAGE: takes log
+
+v1 to v2  REJECTED
+  Problem: Door closed with the light still on.
+
+v3  KEPT
+  Fix: Split into two clips and cut on the latch.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

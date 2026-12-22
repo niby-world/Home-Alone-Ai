@@ -1,0 +1,10 @@
+SHOT: 11-050
+STAGE: sound
+
+LAYERS
+  1. cable whirr
+  2. wind
+  3. landing on boards
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

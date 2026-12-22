@@ -1,0 +1,8 @@
+========================================================================
+FAMILY: wardrobe
+========================================================================
+
+- seq_01 and seq_02: sweaters in clashing reds and greens
+- seq_03: winter coats, one bright yellow hat for counting
+
+Copy the matching line word for word. Paraphrasing it changes the clothes.

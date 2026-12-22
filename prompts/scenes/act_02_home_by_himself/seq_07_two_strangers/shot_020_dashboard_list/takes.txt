@@ -1,0 +1,12 @@
+SHOT: 07-020
+STAGE: takes log
+
+v1 to v4  REJECTED
+  Problem: They swapped hats between takes.
+
+v5  KEPT
+  Fix: Attached both wardrobe sheets to every prompt with them in it.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

@@ -1,0 +1,64 @@
+========================================================================
+INDEX v3
+========================================================================
+You made it. This one is accurate.
+
+EVERY SHOT
+  01-010  prompts/scenes/act_01_the_house_is_full/seq_01_packing_chaos/shot_010_house_exterior_dusk/
+  01-020  prompts/scenes/act_01_the_house_is_full/seq_01_packing_chaos/shot_020_staircase_traffic/
+  01-030  prompts/scenes/act_01_the_house_is_full/seq_01_packing_chaos/shot_030_suitcase_question/
+  01-040  prompts/scenes/act_01_the_house_is_full/seq_01_packing_chaos/shot_040_pizza_arrival/
+  02-010  prompts/scenes/act_01_the_house_is_full/seq_02_kitchen_incident/shot_010_crowded_table/
+  02-020  prompts/scenes/act_01_the_house_is_full/seq_02_kitchen_incident/shot_020_milk_spill/
+  02-030  prompts/scenes/act_01_the_house_is_full/seq_02_kitchen_incident/shot_030_everyone_stares/
+  02-040  prompts/scenes/act_01_the_house_is_full/seq_02_kitchen_incident/shot_040_attic_stairs/
+  03-010  prompts/scenes/act_01_the_house_is_full/seq_03_airport_dash/shot_010_power_line_down/
+  03-020  prompts/scenes/act_01_the_house_is_full/seq_03_airport_dash/shot_020_clock_blinking/
+  03-030  prompts/scenes/act_01_the_house_is_full/seq_03_airport_dash/shot_030_headcount/
+  03-040  prompts/scenes/act_01_the_house_is_full/seq_03_airport_dash/shot_040_terminal_sprint/
+  04-010  prompts/scenes/act_02_home_by_himself/seq_04_empty_house/shot_010_quiet_foyer/
+  04-020  prompts/scenes/act_02_home_by_himself/seq_04_empty_house/shot_020_garage_check/
+  04-030  prompts/scenes/act_02_home_by_himself/seq_04_empty_house/shot_030_realization/
+  04-040  prompts/scenes/act_02_home_by_himself/seq_04_empty_house/shot_040_sledding_stairs/
+  05-010  prompts/scenes/act_02_home_by_himself/seq_05_house_rules/shot_010_ice_cream_mountain/
+  05-020  prompts/scenes/act_02_home_by_himself/seq_05_house_rules/shot_020_gangster_movie/
+  05-030  prompts/scenes/act_02_home_by_himself/seq_05_house_rules/shot_030_aftershave/
+  05-040  prompts/scenes/act_02_home_by_himself/seq_05_house_rules/shot_040_basement_furnace/
+  06-010  prompts/scenes/act_02_home_by_himself/seq_06_shopping_trip/shot_010_cart_too_big/
+  06-020  prompts/scenes/act_02_home_by_himself/seq_06_shopping_trip/shot_020_checkout_interview/
+  06-030  prompts/scenes/act_02_home_by_himself/seq_06_shopping_trip/shot_030_bags_break/
+  07-010  prompts/scenes/act_02_home_by_himself/seq_07_two_strangers/shot_010_van_crawl/
+  07-020  prompts/scenes/act_02_home_by_himself/seq_07_two_strangers/shot_020_dashboard_list/
+  07-030  prompts/scenes/act_02_home_by_himself/seq_07_two_strangers/shot_030_party_silhouettes/
+  07-040  prompts/scenes/act_02_home_by_himself/seq_07_two_strangers/shot_040_strings_and_pulleys/
+  08-010  prompts/scenes/act_02_home_by_himself/seq_08_church_talk/shot_010_choir_wide/
+  08-020  prompts/scenes/act_02_home_by_himself/seq_08_church_talk/shot_020_neighbor_sits/
+  08-030  prompts/scenes/act_02_home_by_himself/seq_08_church_talk/shot_030_handshake/
+  09-010  prompts/scenes/act_03_defending_it/seq_09_battle_plan/shot_010_crayon_map/
+  09-020  prompts/scenes/act_03_defending_it/seq_09_battle_plan/shot_020_montage_ornaments/
+  09-030  prompts/scenes/act_03_defending_it/seq_09_battle_plan/shot_030_montage_paint_cans/
+  09-040  prompts/scenes/act_03_defending_it/seq_09_battle_plan/shot_040_clock_nine/
+  10-010  prompts/scenes/act_03_defending_it/seq_10_outside_attempts/shot_010_icy_steps/
+  10-020  prompts/scenes/act_03_defending_it/seq_10_outside_attempts/shot_020_hot_doorknob/
+  10-030  prompts/scenes/act_03_defending_it/seq_10_outside_attempts/shot_030_tar_stairs/
+  10-040  prompts/scenes/act_03_defending_it/seq_10_outside_attempts/shot_040_feathers/
+  11-010  prompts/scenes/act_03_defending_it/seq_11_inside_attempts/shot_010_ornament_floor/
+  11-020  prompts/scenes/act_03_defending_it/seq_11_inside_attempts/shot_020_toy_car_slide/
+  11-030  prompts/scenes/act_03_defending_it/seq_11_inside_attempts/shot_030_paint_can_swing/
+  11-040  prompts/scenes/act_03_defending_it/seq_11_inside_attempts/shot_040_spider/
+  11-050  prompts/scenes/act_03_defending_it/seq_11_inside_attempts/shot_050_zip_line/
+  12-010  prompts/scenes/act_03_defending_it/seq_12_christmas_morning/shot_010_police_lights/
+  12-020  prompts/scenes/act_03_defending_it/seq_12_christmas_morning/shot_020_clean_house/
+  12-030  prompts/scenes/act_03_defending_it/seq_12_christmas_morning/shot_030_mother_returns/
+  12-040  prompts/scenes/act_03_defending_it/seq_12_christmas_morning/shot_040_window_wave/
+
+EVERYTHING ELSE
+  prompts/characters/     six folders, base.txt is the part that goes in the prompt
+  prompts/environments/   sets
+  prompts/camera/         one file per lens
+  prompts/negative/       what to leave out
+  reference/              light, color, house plan, traps, sound, continuity
+  src/                    scripts that read all of the above
+
+SHORTCUT
+  python src/whereis.py paint

@@ -1,0 +1,24 @@
+SHOT: 08-020
+STAGE: image
+VERSION: v11
+
+PROMPT
+NEIGHBOR, an old man with a white beard and heavy coat, lowers himself into the pew
+beside KID, leaving a polite gap.
+50mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+@ref(prompts/characters/neighbor/base.txt)
+
+SETTING
+@ref(prompts/environments/church.txt)
+@ref(reference/lighting/candlelight.txt)
+@ref(reference/color/deep_gold.txt)
+
+CAMERA
+@ref(prompts/camera/50mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

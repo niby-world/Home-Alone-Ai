@@ -1,0 +1,12 @@
+SHOT: 04-040
+STAGE: takes log
+
+v1 to v2  REJECTED
+  Problem: Sled hovered above the stairs.
+
+v3  KEPT
+  Fix: Asked for a bump on every step and carpet compressing under the runners.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

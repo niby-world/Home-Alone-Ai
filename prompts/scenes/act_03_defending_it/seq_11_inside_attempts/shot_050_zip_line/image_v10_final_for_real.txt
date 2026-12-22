@@ -1,0 +1,23 @@
+SHOT: 11-050
+STAGE: image
+VERSION: v10
+
+PROMPT
+KID rides a bicycle handlebar down a cable from the attic window to a treehouse, snow
+below, house lit behind him.
+21mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+
+SETTING
+@ref(prompts/environments/staircase.txt)
+@ref(reference/lighting/mixed_warm_cold.txt)
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/21mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

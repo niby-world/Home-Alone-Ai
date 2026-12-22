@@ -1,0 +1,23 @@
+SHOT: 07-030
+STAGE: image
+VERSION: v10
+
+PROMPT
+From the street, a house window full of dancing silhouettes made of cardboard cutouts
+and a mannequin on a turntable.
+24mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+
+SETTING
+@ref(prompts/environments/street_night.txt)
+@ref(reference/lighting/blue_moonlight.txt)
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/24mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

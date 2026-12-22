@@ -1,0 +1,16 @@
+========================================================================
+SEQ 08: The neighbor
+========================================================================
+
+LOCATION   prompts/environments/church.txt
+LIGHT      reference/lighting/candlelight.txt
+PALETTE    reference/color/deep_gold.txt
+RUNTIME    16 seconds before trimming
+
+INTENT
+The heart of it. No jokes, no fast motion, nothing below 4 seconds.
+
+SHOTS
+  shot_010   6s  24mm  choir_wide
+  shot_020   6s  50mm  neighbor_sits
+  shot_030   4s  85mm  handshake

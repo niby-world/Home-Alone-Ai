@@ -1,0 +1,9 @@
+========================================================================
+KID: wardrobe
+========================================================================
+
+- house: rust-red wool sweater with a darned left elbow, brown corduroys, thick grey socks
+- night: blue flannel pajamas, navy robe one size too large
+- outside: mustard parka, knitted green hat, red mittens on a string
+
+Copy the matching line word for word. Paraphrasing it changes the clothes.

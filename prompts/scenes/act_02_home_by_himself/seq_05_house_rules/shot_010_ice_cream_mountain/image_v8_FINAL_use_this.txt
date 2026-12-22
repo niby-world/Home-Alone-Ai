@@ -1,0 +1,23 @@
+SHOT: 05-010
+STAGE: image
+VERSION: v8
+
+PROMPT
+KID on a sofa behind an absurdly tall bowl of ice cream, lit only by a television out of
+frame.
+35mm lens, cinematic live-action still, early-1990s 35mm film grain, 1.85:1 frame.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+
+SETTING
+@ref(prompts/environments/living_room.txt)
+@ref(reference/lighting/television_glow.txt)
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/35mm.txt)
+
+NEGATIVE
+@ref(prompts/negative/global.txt)
+@ref(prompts/negative/hands_and_faces.txt)

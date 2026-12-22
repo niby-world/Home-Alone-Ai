@@ -1,0 +1,12 @@
+SHOT: 04-010
+STAGE: takes log
+
+v1 to v4  REJECTED
+  Problem: House layout did not match the earlier shot.
+
+v5  KEPT
+  Fix: Used the last clean frame of seq_01 shot_020 as the start image.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

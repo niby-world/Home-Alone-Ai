@@ -1,0 +1,5 @@
+SHOT: 11-030
+
+Idea: grey 3D pendulum as motion reference, look added afterwards.
+Result: kept. See the takes log of the live shot.
+Lesson: fake the physics somewhere that has physics.

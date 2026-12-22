@@ -1,0 +1,10 @@
+SHOT: 09-040
+STAGE: sound
+
+LAYERS
+  1. clock striking
+  2. fork
+  3. silence
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

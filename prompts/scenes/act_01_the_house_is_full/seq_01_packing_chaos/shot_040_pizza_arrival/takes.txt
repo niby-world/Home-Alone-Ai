@@ -1,0 +1,12 @@
+SHOT: 01-040
+STAGE: takes log
+
+v1 to v4  REJECTED
+  Problem: Boxes gained unreadable brand lettering.
+
+v5  KEPT
+  Fix: Added plain unprinted cardboard to the prompt and lettering to the negative.
+
+IF YOU REOPEN THIS SHOT
+  Change one thing at a time. Composition first, then character, then light.
+  The seed only means anything while the prompt is identical.

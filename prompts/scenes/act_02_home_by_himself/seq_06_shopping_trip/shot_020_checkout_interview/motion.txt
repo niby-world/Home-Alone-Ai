@@ -1,0 +1,16 @@
+SHOT: 06-020
+STAGE: video (image to video, start frame = image_v11_FINAL_use_this)
+LENGTH: 6 seconds at 24 fps (144 frames)
+
+MOTION
+Slow push, items glide past in the foreground.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 06-010
+  next:     06-030
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

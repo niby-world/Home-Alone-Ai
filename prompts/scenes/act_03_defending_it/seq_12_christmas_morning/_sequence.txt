@@ -1,0 +1,17 @@
+========================================================================
+SEQ 12: Everyone comes back
+========================================================================
+
+LOCATION   prompts/environments/foyer.txt
+LIGHT      reference/lighting/soft_snow_morning.txt
+PALETTE    reference/color/deep_gold.txt
+RUNTIME    23 seconds before trimming
+
+INTENT
+Same foyer, third time. Full in seq_01, empty in seq_04, full enough here.
+
+SHOTS
+  shot_010   4s  35mm  police_lights
+  shot_020   5s  28mm  clean_house
+  shot_030   8s  50mm  mother_returns
+  shot_040   6s  85mm  window_wave

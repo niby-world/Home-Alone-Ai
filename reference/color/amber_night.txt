@@ -1,0 +1,2 @@
+Palette: #101A2B night, #31507A moon blue, #E39A3B window amber, #A83A2C string-light red.
+Rule: Amber belongs to KID. Blue belongs to the other two.

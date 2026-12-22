@@ -1,0 +1,10 @@
+SHOT: 01-010
+STAGE: sound
+
+LAYERS
+  1. wind
+  2. distant dog
+  3. muffled shouting from inside
+
+MIX
+See reference/sound/mix_rules.txt. No recognizable songs, no lines from the film.

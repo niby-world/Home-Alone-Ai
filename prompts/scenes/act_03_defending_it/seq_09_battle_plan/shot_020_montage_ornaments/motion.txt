@@ -1,0 +1,16 @@
+SHOT: 09-020
+STAGE: video (image to video, start frame = image_v7_FINAL_use_this)
+LENGTH: 3 seconds at 24 fps (72 frames)
+
+MOTION
+Dolly along the row, light catches each one.
+
+HOLD
+First 8 frames and last 8 frames stay calm so the edit has handles.
+
+CUTS WITH
+  previous: 09-010
+  next:     09-030
+
+NEGATIVE
+@ref(prompts/negative/motion.txt)

@@ -1,0 +1,2 @@
+Palette: #C98A2E candle, #5A3A1C oak, #F3E3C2 cream, #7A1F1C deep red.
+Rule: Lowest contrast in the film. Blacks lifted slightly.
