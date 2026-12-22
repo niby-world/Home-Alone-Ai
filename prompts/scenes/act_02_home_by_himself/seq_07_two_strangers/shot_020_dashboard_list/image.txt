@@ -1,0 +1,50 @@
+SHOT 07-020: dashboard list
+
+SUMMARY
+Inside the van, TALL holds a flashlight in his teeth, SHORT taps a hand-drawn map of the
+street.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A cracked dashboard, a paper cup, a screwdriver, the glow of an old radio
+dial.
+
+Middle ground: TALL on the left with a flashlight between his teeth and cap pushed back,
+SHORT on the right with a hand-drawn map across his knees, one gloved finger on it.
+
+Background: Fogged van windows, colored lights as soft dots outside.
+
+PERFORMANCE AND TEXTURE
+One of them has a plan and the other has a flashlight. TALL tries to agree without
+dropping it. Breath, wool, cracked vinyl, a thin line of frost on the window.
+
+CHARACTERS
+@ref(prompts/characters/tall_burglar/base.txt)
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, brown
+boots.
+
+@ref(prompts/characters/short_burglar/base.txt)
+Wearing: long black wool coat, dark flat cap, both black leather gloves.
+
+SETTING
+The set for this shot is fully described in COMPOSITION. The period is around 1990.
+
+LIGHT
+@ref(reference/lighting/blue_moonlight.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/40mm.txt)
+
+MUST BE TRUE
+- TALL holds the flashlight, never SHORT.
+- SHORT is a head shorter.
+- The map is boxes and lines without words.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

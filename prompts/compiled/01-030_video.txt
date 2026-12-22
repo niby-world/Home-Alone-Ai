@@ -1,0 +1,51 @@
+SHOT 01-030: suitcase question
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID holds up one sock and an empty suitcase in a bedroom doorway while MOTHER talks on
+the phone and does not look down.
+
+CAMERA AND MOVEMENT
+Gentle handheld sway, MOTHER turns away at second 3.
+
+BEAT BY BEAT
+- 0 to 1s: KID raises the sock.
+- 1 to 3s: MOTHER nods to the phone, not to him.
+- 3s: she turns to the dresser.
+- 3 to 5s: the sock slowly comes down.
+
+PHYSICS AND PERFORMANCE
+KID is asking a serious question. MOTHER is kind and completely elsewhere. Her eyes stay
+on the calendar, the phone cord stretches across the space between them like a barrier.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MOTHER: an original woman of about forty, average height, shoulder-length auburn hair
+pinned up badly with strands coming loose. Tired, kind brown eyes, strong eyebrows,
+faint lines beside the mouth, very little makeup. Hands always in the middle of a task.
+Warm by nature, distracted by circumstance. Not based on any real person or actor.
+Wearing: cream blouse, dark green cardigan, brown skirt.
+
+MUST BE TRUE THROUGHOUT
+- MOTHER never looks at KID or the lens.
+- One sock, one suitcase.
+- The phone has a cord.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

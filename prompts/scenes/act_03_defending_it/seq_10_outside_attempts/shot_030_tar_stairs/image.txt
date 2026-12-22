@@ -1,0 +1,47 @@
+SHOT 10-030: tar stairs
+
+SUMMARY
+TALL climbs basement stairs coated in black sticky goo, losing one boot and then the
+other.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A black glossy strand of goo stretching from a step to a boot sole.
+
+Middle ground: TALL seen from behind and below, climbing basement stairs with
+exaggerated effort, one sock already free.
+
+Background: A closed door at the top with a line of warm light under it, stone walls,
+one bare bulb.
+
+PERFORMANCE AND TEXTURE
+Stubbornness against chemistry. The goo is thick, slow and shiny. The first boot stays
+behind standing perfectly upright, as if it were waiting for a bus.
+
+CHARACTERS
+@ref(prompts/characters/tall_burglar/base.txt)
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, brown
+boots, coming off during the shot.
+
+SETTING
+The set for this shot is fully described in COMPOSITION. The period is around 1990.
+
+LIGHT
+@ref(reference/lighting/blue_moonlight.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/35mm.txt)
+
+MUST BE TRUE
+- Two boots left behind, upright.
+- Socks are grey.
+- The boots do not come back.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

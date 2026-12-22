@@ -1,0 +1,48 @@
+SHOT 08-030: handshake
+
+SUMMARY
+Close-up of a small hand shaking a large bandaged one, candles out of focus behind.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: One candle flame, huge and soft, at the lower edge.
+
+Middle ground: A small red mitten in a large bandaged hand, held above the pew.
+
+Background: Gold discs of candlelight, dark oak.
+
+PERFORMANCE AND TEXTURE
+An agreement. The bandage is clean and slightly frayed, the wool has snow melting in it,
+the grip is careful on one side and firm on the other.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: mustard parka, green knitted hat (in his lap when seated in church), red
+mittens, snow boots.
+
+@ref(prompts/characters/neighbor/base.txt)
+Wearing: long dark wool coat, open, clean shirt buttoned to the top, white bandage on
+the right hand.
+
+SETTING
+@ref(prompts/environments/church.txt)
+
+LIGHT
+@ref(reference/lighting/candlelight.txt)
+
+COLOR
+@ref(reference/color/deep_gold.txt)
+
+CAMERA
+@ref(prompts/camera/85mm.txt)
+
+MUST BE TRUE
+- KID's hand is in the mitten.
+- One shake only.
+- No visible bare fingers on the small hand.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

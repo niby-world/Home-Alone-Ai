@@ -1,12 +1,15 @@
-SHOT: 05-030
-STAGE: takes log
+SHOT 05-030: takes log
 
-v1 to v3  REJECTED
-  Problem: Hands sank into the cheeks.
+VERSIONS 1 TO 3, REJECTED
+Hands sank into the cheeks.
 
-v4  KEPT
-  Fix: Kept fingers together and palms flat, shortened the clip to four seconds.
+VERSION 4, KEPT
+Kept fingers together and palms flat, shortened the clip to four seconds.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Fingers together and fully outside the cheeks.
+- The pause is kept.
+- The staging is original and does not imitate any poster.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

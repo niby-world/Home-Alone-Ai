@@ -1,1 +1,4 @@
-morphing, sliding feet, reversed motion, jump in lighting, sudden zoom, objects appearing, objects vanishing
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

@@ -1,16 +1,37 @@
-SHOT: 10-030
-STAGE: video (image to video, start frame = image_v8_FINAL_use_this)
-LENGTH: 5 seconds at 24 fps (120 frames)
+SHOT 10-030: tar stairs
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+TALL climbs basement stairs coated in black sticky goo, losing one boot and then the
+other.
+
+CAMERA AND MOVEMENT
 Feet lift, boots stay, camera low behind him.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1.5s: first boot peels, stretches and stays.
+- 1.5 to 3s: a thoughtful pause on one leg.
+- 3 to 4s: second boot stays too.
+- 4 to 5s: he carries on in his socks.
 
-CUTS WITH
-  previous: 10-020
-  next:     10-040
+PHYSICS AND PERFORMANCE
+Stubbornness against chemistry. The goo is thick, slow and shiny. The first boot stays
+behind standing perfectly upright, as if it were waiting for a bus.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/tall_burglar/base.txt)
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, brown
+boots, coming off during the shot.
+
+MUST BE TRUE THROUGHOUT
+- Two boots left behind, upright.
+- Socks are grey.
+- The boots do not come back.
+
+AVOID
 @ref(prompts/negative/motion.txt)

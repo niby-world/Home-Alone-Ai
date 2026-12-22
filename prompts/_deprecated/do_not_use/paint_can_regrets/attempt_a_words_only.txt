@@ -1,5 +1,0 @@
-SHOT: 11-030 (dead branch)
-
-Idea: describe a pendulum in words.
-Result: the can floated downstairs like an elevator.
-Lesson: models know what a paint can looks like, not what a rope does.

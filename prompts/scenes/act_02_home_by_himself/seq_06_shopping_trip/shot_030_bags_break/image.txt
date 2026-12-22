@@ -1,0 +1,46 @@
+SHOT 06-030: bags break
+
+SUMMARY
+Snowy sidewalk, both paper bags give out at the same moment, groceries drop straight
+down, KID keeps holding the handles.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: Clean untouched snow at the edge of the pavement.
+
+Middle ground: KID centered on a shoveled sidewalk, arms straight down, holding two torn
+paper handles, groceries landing around his boots.
+
+Background: A quiet street of big houses, bare trees, low white sky.
+
+PERFORMANCE AND TEXTURE
+A tiny defeat, taken like an adult. Everything falls straight down at once, he looks
+ahead for one second before he looks at the damage.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: mustard parka, green knitted hat (in his lap when seated in church), red
+mittens, snow boots.
+
+SETTING
+The set for this shot is fully described in COMPOSITION. The period is around 1990.
+
+LIGHT
+@ref(reference/lighting/fluorescent_morning.txt)
+
+COLOR
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/35mm.txt)
+
+MUST BE TRUE
+- Both bags fail in the same frame.
+- Handles stay in his hands.
+- Composition is symmetrical.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

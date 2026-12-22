@@ -1,12 +1,15 @@
-SHOT: 07-030
-STAGE: takes log
+SHOT 07-030: takes log
 
-v1 to v9  REJECTED
-  Problem: Silhouettes became real dancers.
+VERSIONS 1 TO 9, REJECTED
+Silhouettes became real dancers.
 
-v10  KEPT
-  Fix: Said flat cardboard, hard edges, repeating movement.
+VERSION 10, KEPT
+Said flat cardboard, hard edges, repeating movement.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Silhouettes are flat cardboard, not people.
+- The loop is visible on a second look.
+- The mannequin is at camera right.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

@@ -1,16 +1,36 @@
-SHOT: 09-010
-STAGE: video (image to video, start frame = image_v4_final_final)
-LENGTH: 5 seconds at 24 fps (120 frames)
+SHOT 09-010: crayon map
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Top-down on a floor plan of the house drawn in crayon, KID's hand adding a big red X at
+the back door.
+
+CAMERA AND MOVEMENT
 Hand draws one stroke, camera rises.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: crayon touches the back door.
+- 1 to 2.5s: two hard strokes.
+- 2.5 to 5s: camera rises until the whole plan is visible.
 
-CUTS WITH
-  previous: none, opens the sequence
-  next:     09-020
+PHYSICS AND PERFORMANCE
+A child's drawing with a general's mind. Lines are wobbly but nothing is in the wrong
+place. Wax texture catches the light, eraser crumbs sit in the folds.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- The plan matches the house layout reference.
+- No written words, only shapes and arrows.
+- One red X.
+
+AVOID
 @ref(prompts/negative/motion.txt)

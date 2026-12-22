@@ -1,0 +1,51 @@
+SHOT 02-020: milk spill
+
+SUMMARY
+Milk glass tips, a white sheet of milk runs across the table toward the tickets,
+everyone rocks back in their chairs.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: The tipping glass, large and sharp, its rim already past the point of
+saving.
+
+Middle ground: A thin fast sheet of milk spreading right to left across the wood,
+splitting around a plate and reaching for the envelope of tickets.
+
+Background: FAMILY and KID rocking back as one, chairs lifting, mouths open, green tile
+wall out of focus.
+
+PERFORMANCE AND TEXTURE
+A small disaster at the scale of a flood. The milk is watery and quick with a lacy
+leading edge, wood grain shows through it, tiny droplets hang above the table.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+@ref(prompts/characters/family/base.txt)
+Wearing: chunky sweaters in clashing reds and greens.
+
+SETTING
+@ref(prompts/environments/kitchen.txt)
+
+LIGHT
+@ref(reference/lighting/tungsten_evening.txt)
+
+COLOR
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/40mm.txt)
+
+MUST BE TRUE
+- Milk moves only right to left.
+- It looks thinner than paint.
+- The spill does not swallow the glass.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

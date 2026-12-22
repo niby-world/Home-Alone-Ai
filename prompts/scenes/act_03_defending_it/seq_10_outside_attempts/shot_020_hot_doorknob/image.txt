@@ -1,0 +1,44 @@
+SHOT 10-020: hot doorknob
+
+SUMMARY
+A front doorknob glowing faint orange in the dark, SHORT's gloved hand approaching it.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A brass doorknob with a dull ember-orange center.
+
+Middle ground: SHORT's leather-gloved right hand stopping a finger's width away, his
+round face lit from below behind it.
+
+Background: A dark green front door with its wreath, snow on the porch, blue night.
+
+PERFORMANCE AND TEXTURE
+Suspicion arriving slightly too late. The glow is quiet and nothing around it burns. A
+single flake lands on the brass and is gone.
+
+CHARACTERS
+@ref(prompts/characters/short_burglar/base.txt)
+Wearing: long black wool coat, dark flat cap, both black leather gloves.
+
+SETTING
+@ref(prompts/environments/back_steps.txt)
+
+LIGHT
+@ref(reference/lighting/blue_moonlight.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/50mm.txt)
+
+MUST BE TRUE
+- Contact is never shown and nobody is burned.
+- The glow is at the center only.
+- The glove comes off, setting up later shots.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

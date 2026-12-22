@@ -1,0 +1,47 @@
+SHOT 04-030: realization
+
+SUMMARY
+KID in the kitchen, sitting very straight, the thought arriving on his face in stages:
+worry, calculation, delight.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A bowl of dry cereal and one spoon, untouched.
+
+Middle ground: KID upright on a wooden chair at the long table, hands flat, robe sleeves
+covering his knuckles.
+
+Background: The empty kitchen, six pushed-back chairs, last night's boxes stacked by the
+back stairs, grey window over the sink.
+
+PERFORMANCE AND TEXTURE
+Three thoughts in six seconds. Worry sits in the forehead, calculation in the eyes,
+delight arrives in one corner of the mouth first. Skin and hair stay natural, sleep
+crease on one cheek.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: navy robe one size too large over blue flannel pajamas, thick grey socks.
+
+SETTING
+@ref(prompts/environments/kitchen.txt)
+
+LIGHT
+@ref(reference/lighting/overcast_daylight.txt)
+
+COLOR
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/50mm.txt)
+
+MUST BE TRUE
+- No smile before second 5.
+- He is alone in the room.
+- Yesterday's boxes are still there.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

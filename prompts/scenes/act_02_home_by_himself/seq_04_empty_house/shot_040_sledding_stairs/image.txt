@@ -1,0 +1,46 @@
+SHOT 04-040: sledding stairs
+
+SUMMARY
+KID rides a wooden sled down the carpeted staircase and out through the open front door
+into snow.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: The bottom stair, huge and close, its carpet pile bending.
+
+Middle ground: KID on an old wooden sled with metal runners, leaning back, robe flying,
+mouth open in a shout.
+
+Background: The staircase rising behind him, front door open out of shot and throwing
+white daylight up the steps.
+
+PERFORMANCE AND TEXTURE
+Pure bad idea, perfectly executed. The sled hits every step, his hair and robe lag
+behind the motion, carpet compresses and springs back.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: navy robe one size too large over blue flannel pajamas, thick grey socks.
+
+SETTING
+@ref(prompts/environments/foyer.txt)
+
+LIGHT
+@ref(reference/lighting/overcast_daylight.txt)
+
+COLOR
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/24mm.txt)
+
+MUST BE TRUE
+- Runners touch the stairs.
+- Visible bounce on each step.
+- He is laughing and unhurt, landing in soft snow.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

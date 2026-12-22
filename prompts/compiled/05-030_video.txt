@@ -1,0 +1,44 @@
+SHOT 05-030: aftershave
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Bathroom mirror, KID pats aftershave on both cheeks and freezes, eyes wide, mouth open,
+hands on face.
+
+CAMERA AND MOVEMENT
+Half a beat of nothing, then the reaction, tiny camera jolt.
+
+BEAT BY BEAT
+- 0 to 1s: two confident pats.
+- 1 to 1.5s: nothing at all.
+- 1.5 to 3s: eyes, then mouth, then the yell.
+- 3 to 4s: hands still stuck to his face.
+
+PHYSICS AND PERFORMANCE
+Half a second of dignity, then regret. Eyes go wide before the mouth opens. Wet comb
+lines in the hair, fine droplets on the glass.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: navy robe one size too large over blue flannel pajamas, thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- Fingers together and fully outside the cheeks.
+- The pause is kept.
+- The staging is original and does not imitate any poster.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

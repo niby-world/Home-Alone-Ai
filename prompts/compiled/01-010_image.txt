@@ -1,0 +1,61 @@
+SHOT 01-010: house exterior dusk
+
+SUMMARY
+Wide on a big red-brick suburban house at dusk, snow on the hedges, every window
+glowing, two vans parked crooked in the drive.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: Crusted snow on a low clipped hedge, one forgotten sled half buried beside
+the front walk, tire tracks curving out of the bottom of the frame.
+
+Middle ground: A broad two-story red-brick house with white trim, a half-moon window
+over a dark green front door, a wreath with a plain red bow, two vans parked at careless
+angles with their side doors open.
+
+Background: Bare black trees, a deep blue sky with the last band of orange low on the
+left, two neighboring houses strung with small warm lights.
+
+PERFORMANCE AND TEXTURE
+No people outdoors, but shapes pass behind at least three curtains. Every window burns a
+slightly different warmth, as if each room has its own argument going on.
+
+CHARACTERS
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+SETTING
+The set for this shot is fully described in COMPOSITION. The period is around 1990.
+
+LIGHT
+Warm household light around 3000K from lamps that belong in the picture: chandelier,
+table lamps, a hallway bulb. At least two sources. Soft overlapping shadows, amber
+highlights on wood and skin, gentle haze that gives the lamps a small bloom. Windows
+stay deep blue for contrast. Faces are lit from slightly above and to the side, with the
+far cheek allowed to fall two stops darker.
+
+COLOR
+Color palette: brick red #8E2A22, pine green #2F5D43, lamp amber #E2B66B, dark wood
+#3B2A20. Red and green both appear in every frame but are always separated by wood,
+cream or shadow. Skin stays natural. Amber carries the highlights. Avoid neon versions
+of the holiday colors.
+
+CAMERA
+24mm lens at about f/4. A clear wide view that holds a full body, the space around it
+and the whole joke in one frame. Natural perspective in the middle, light stretch at the
+edges. Staging reads from foreground to background without cutting.
+
+MUST BE TRUE
+- Exactly two floors plus an attic.
+- The half-moon window is above the door.
+- Nothing readable on the vans.
+
+AVOID
+extra floors, changed architecture, warped walls, bent door frames, floating objects,
+duplicated furniture, plastic skin, airbrushed faces, doll-like eyes, oversharpened
+edges, heavy vignette, extreme teal and orange grading, HDR look, video game look,
+cartoon rendering, modern phones, flat screens, LED strips, modern cars, watermark,
+signature, border, collage, split screen, film poster layout,
+lettering, numbers, brand names, logos, readable signs, readable labels, captions,
+subtitles, license plate text, house numbers, posters with words, printed packaging,
+airline markings, police markings

@@ -1,12 +1,15 @@
-SHOT: 11-030
-STAGE: takes log
+SHOT 11-030: takes log
 
-v1 to v2  REJECTED
-  Problem: Can flew in a straight line.
+VERSIONS 1 TO 2, REJECTED
+Can flew in a straight line.
 
-v3  KEPT
-  Fix: Rendered a grey pendulum in 3D and used it as motion reference.
+VERSION 3, KEPT
+Rendered a grey pendulum in 3D and used it as motion reference.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- A true pendulum arc.
+- Cut before any contact.
+- SHORT has no right glove and TALL has no boots.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

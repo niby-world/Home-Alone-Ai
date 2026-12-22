@@ -1,12 +1,15 @@
-SHOT: 08-030
-STAGE: takes log
+SHOT 08-030: takes log
 
-v1 to v10  REJECTED
-  Problem: Eleven fingers total.
+VERSIONS 1 TO 10, REJECTED
+Eleven fingers total.
 
-v11  KEPT
-  Fix: Gave up on fingers and used a mitten.
+VERSION 11, KEPT
+Gave up on fingers and used a mitten.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- KID's hand is in the mitten.
+- One shake only.
+- No visible bare fingers on the small hand.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

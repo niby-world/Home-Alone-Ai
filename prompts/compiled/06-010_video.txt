@@ -1,0 +1,43 @@
+SHOT 06-010: cart too big
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID pushes a full-size shopping cart he can barely see over down a bright grocery aisle.
+
+CAMERA AND MOVEMENT
+Camera leads the cart backward, one wheel wobbles.
+
+BEAT BY BEAT
+- 0 to 1s: wheel squeaks into frame.
+- 1 to 3s: camera leads him backward down the aisle.
+- 3 to 4s: he takes one item without slowing.
+
+PHYSICS AND PERFORMANCE
+A professional at work. He checks the list, frowns, and moves on. Melted snow drips from
+his boots, one front wheel shivers.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: mustard parka, green knitted hat (in his lap when seated in church), red
+mittens, snow boots.
+
+MUST BE TRUE THROUGHOUT
+- Shelves are only color, never words.
+- The cart is adult size.
+- One wheel wobbles.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

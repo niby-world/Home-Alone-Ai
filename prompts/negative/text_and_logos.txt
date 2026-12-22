@@ -1,1 +1,3 @@
-lettering, brand names, logos, signage, captions, license plate text
+lettering, numbers, brand names, logos, readable signs, readable labels, captions,
+subtitles, license plate text, house numbers, posters with words, printed packaging,
+airline markings, police markings

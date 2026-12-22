@@ -1,16 +1,41 @@
-SHOT: 11-020
-STAGE: video (image to video, start frame = image_v6_FINAL_use_this)
-LENGTH: 4 seconds at 24 fps (96 frames)
+SHOT 11-020: toy car slide
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Hallway floor covered in toy cars, both men slide in opposite directions and out of
+frame.
+
+CAMERA AND MOVEMENT
 Floor-level locked camera, cars scatter toward lens.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: two pairs of feet enter together.
+- 1 to 2.5s: cars shoot out from under them.
+- 2.5 to 3.5s: they leave the frame on opposite sides.
+- 3.5 to 4s: one car rolls gently to the lens and stops.
 
-CUTS WITH
-  previous: 11-010
-  next:     11-030
+PHYSICS AND PERFORMANCE
+Ballet for people who have never seen ballet. Dozens of little cars scatter in all
+directions, coats swing, feathers come off SHORT and drift.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/tall_burglar/base.txt)
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, grey
+socks and NO boots, dried black goo to the knee.
+
+@ref(prompts/characters/short_burglar/base.txt)
+Wearing: long black wool coat, dark flat cap, left leather glove only, right hand
+wrapped in a scarf, a few feathers still clinging.
+
+MUST BE TRUE THROUGHOUT
+- Toys are clearly toys.
+- TALL is in socks.
+- They exit in opposite directions.
+
+AVOID
 @ref(prompts/negative/motion.txt)

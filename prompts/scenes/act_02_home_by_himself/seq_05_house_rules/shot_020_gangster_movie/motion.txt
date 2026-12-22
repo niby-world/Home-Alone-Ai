@@ -1,16 +1,35 @@
-SHOT: 05-020
-STAGE: video (image to video, start frame = image_v4_FINAL_use_this)
-LENGTH: 6 seconds at 24 fps (144 frames)
+SHOT 05-020: gangster movie
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+A small television playing an invented black-and-white gangster film: a man in a hat
+behind a desk, venetian blind shadows.
+
+CAMERA AND MOVEMENT
 Locked on the set, picture rolls once.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 2s: man in the hat leans back.
+- 2 to 3s: the picture rolls once.
+- 3 to 5s: visitor edges toward the door.
+- 5 to 6s: smoke covers the lens.
 
-CUTS WITH
-  previous: 05-010
-  next:     05-030
+PHYSICS AND PERFORMANCE
+Old movie menace. Hard key light, crushed blacks, dirt and scratches on the film, slight
+gate weave. It should look like a film nobody remembers.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+MUST BE TRUE THROUGHOUT
+- Strictly black and white inside the screen.
+- An invented scene with invented faces.
+- No weapon visible.
+
+AVOID
 @ref(prompts/negative/motion.txt)

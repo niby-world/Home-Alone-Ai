@@ -1,0 +1,53 @@
+SHOT 02-030: everyone stares
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID alone on one side of the frame, a wall of relatives on the other, all staring at
+him.
+
+CAMERA AND MOVEMENT
+Slow push to KID, relatives stay soft.
+
+BEAT BY BEAT
+- 0 to 2s: nobody moves.
+- 2 to 4s: camera eases toward KID, relatives lose focus.
+- 4s: the drip falls.
+- 4 to 5s: he swallows.
+
+PHYSICS AND PERFORMANCE
+Total silence with a face on it. KID's expression goes from certain he was right to
+certain nobody cares. The relatives vary: angry, tired, embarrassed, one trying not to
+laugh.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+FAMILY: an original group of up to seven relatives with clearly different ages and
+looks: a bald uncle of fifty-five, an aunt of fifty with a grey bob, a grandfather of
+seventy with round glasses, a tall blond cousin of nineteen, a teenager with black
+curls, a girl of twelve with braids and a red-haired girl of five. Different heights,
+builds and postures. No two faces alike. Not based on any real person or actor.
+Wearing: chunky sweaters in clashing reds and greens.
+
+MUST BE TRUE THROUGHOUT
+- Six visibly different relatives.
+- A clear gap between them and KID.
+- The refrigerator carries no readable text.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

@@ -1,0 +1,47 @@
+SHOT 03-040: terminal sprint
+
+SUMMARY
+A family in winter coats sprints down a long airport corridor toward camera, coats
+flying, bags bouncing.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A chrome trolley handle flashing through the bottom of the frame.
+
+Middle ground: FAMILY running straight at camera in winter coats, MOTHER in front with a
+camel coat and flying cream scarf, bags bouncing off hips, one shoe untied.
+
+Background: A long carpeted concourse with tall windows, grey morning, blank blue sign
+panels, rows of empty seats streaking past.
+
+PERFORMANCE AND TEXTURE
+Panic with a holiday on the other side. Every runner has a different rhythm, one always
+stumbles, one always looks at a ticket, coats lift and flap late.
+
+CHARACTERS
+@ref(prompts/characters/family/base.txt)
+Wearing: heavy winter coats in dark colors, scarves, one bright yellow knitted hat;
+MOTHER at the front in a camel coat and cream scarf.
+
+SETTING
+@ref(prompts/environments/airport.txt)
+
+LIGHT
+@ref(reference/lighting/fluorescent_morning.txt)
+
+COLOR
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/24mm.txt)
+
+MUST BE TRUE
+- No two runners share a stride.
+- Signs are blank.
+- MOTHER wears the scarf.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

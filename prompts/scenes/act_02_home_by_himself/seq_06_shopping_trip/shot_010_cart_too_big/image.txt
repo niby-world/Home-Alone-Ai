@@ -1,0 +1,46 @@
+SHOT 06-010: cart too big
+
+SUMMARY
+KID pushes a full-size shopping cart he can barely see over down a bright grocery aisle.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: Out-of-focus colored tins sweeping past on camera left.
+
+Middle ground: KID on tiptoe behind a full-size metal cart, chin at handle height, green
+knitted hat and mustard parka, a paper list in one mitten.
+
+Background: A narrow aisle of soft color, cream floor tiles, humming white tubes, one
+distant shopper.
+
+PERFORMANCE AND TEXTURE
+A professional at work. He checks the list, frowns, and moves on. Melted snow drips from
+his boots, one front wheel shivers.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: mustard parka, green knitted hat (in his lap when seated in church), red
+mittens, snow boots.
+
+SETTING
+@ref(prompts/environments/grocery_store.txt)
+
+LIGHT
+@ref(reference/lighting/fluorescent_morning.txt)
+
+COLOR
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/28mm.txt)
+
+MUST BE TRUE
+- Shelves are only color, never words.
+- The cart is adult size.
+- One wheel wobbles.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

@@ -1,12 +1,15 @@
-SHOT: 10-030
-STAGE: takes log
+SHOT 10-030: takes log
 
-v1 to v7  REJECTED
-  Problem: Boots grew back.
+VERSIONS 1 TO 7, REJECTED
+Boots grew back.
 
-v8  KEPT
-  Fix: Split at each boot and changed the wardrobe line between clips.
+VERSION 8, KEPT
+Split at each boot and changed the wardrobe line between clips.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Two boots left behind, upright.
+- Socks are grey.
+- The boots do not come back.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

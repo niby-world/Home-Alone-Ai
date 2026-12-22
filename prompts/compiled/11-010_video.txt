@@ -1,0 +1,44 @@
+SHOT 11-010: ornament floor
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+TALL climbs through a window in socks and stops, eyes wide, one foot already down among
+the ornaments.
+
+CAMERA AND MOVEMENT
+Reaction first, then tilt to the floor.
+
+BEAT BY BEAT
+- 0 to 1s: the leg comes in.
+- 1 to 2s: a delicate crunch off screen, and he stops.
+- 2 to 3s: eyes widen.
+- 3 to 4s: tilt to the ornaments, cut.
+
+PHYSICS AND PERFORMANCE
+All the information arrives in the eyes. He looks up, he looks down, he looks up again.
+Goo to the knee, wool cap crooked.
+
+CHARACTERS STAY IDENTICAL
+TALL: an original lanky man in his late thirties, very long neck, narrow shoulders, big
+hands. Curly dark hair escapes from under a brown knitted cap. Patchy beard, long nose
+red from the cold, pale brown eyes and permanently surprised eyebrows. Moves as if his
+limbs got the instructions at different times. Optimistic at all the wrong moments. Not
+based on any real person or actor.
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, grey
+socks and NO boots, dried black goo to the knee.
+
+MUST BE TRUE THROUGHOUT
+- His foot is never seen touching glass.
+- No injury.
+- Grey socks and no boots.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

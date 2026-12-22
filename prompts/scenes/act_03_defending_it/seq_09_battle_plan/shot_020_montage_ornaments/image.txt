@@ -1,0 +1,46 @@
+SHOT 09-020: montage ornaments
+
+SUMMARY
+KID lays round glass ornaments in a neat grid under a window.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A round red glass ornament, very close, reflecting the entire window.
+
+Middle ground: KID on his knees setting ornaments in a neat grid under the sill, tongue
+in the corner of his mouth.
+
+Background: A low window with snow outside, a half-empty box, the stripped lower
+branches of the tree.
+
+PERFORMANCE AND TEXTURE
+Gentle, almost sweet. Each ornament gets its own small highlight and its own contact
+shadow. He moves one of them two centimeters to the left and approves.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+SETTING
+@ref(prompts/environments/living_room.txt)
+
+LIGHT
+@ref(reference/lighting/tungsten_evening.txt)
+
+COLOR
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/35mm.txt)
+
+MUST BE TRUE
+- Every ornament touches the floor.
+- The grid is regular.
+- The box shows where they came from.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

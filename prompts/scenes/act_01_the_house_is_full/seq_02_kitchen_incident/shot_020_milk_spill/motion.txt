@@ -1,16 +1,40 @@
-SHOT: 02-020
-STAGE: video (image to video, start frame = image_v3_final_for_real)
-LENGTH: 4 seconds at 24 fps (96 frames)
+SHOT 02-020: milk spill
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Milk glass tips, a white sheet of milk runs across the table toward the tickets,
+everyone rocks back in their chairs.
+
+CAMERA AND MOVEMENT
 High-speed look, spill travels right to left, stops at the edge of a ticket.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: glass passes its balance point.
+- 1 to 2s: the pour, in slow motion.
+- 2 to 3.5s: the sheet races right to left.
+- 3.5 to 4s: it touches the first ticket and stops.
 
-CUTS WITH
-  previous: 02-010
-  next:     02-030
+PHYSICS AND PERFORMANCE
+A small disaster at the scale of a flood. The milk is watery and quick with a lacy
+leading edge, wood grain shows through it, tiny droplets hang above the table.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+@ref(prompts/characters/family/base.txt)
+Wearing: chunky sweaters in clashing reds and greens.
+
+MUST BE TRUE THROUGHOUT
+- Milk moves only right to left.
+- It looks thinner than paint.
+- The spill does not swallow the glass.
+
+AVOID
 @ref(prompts/negative/motion.txt)

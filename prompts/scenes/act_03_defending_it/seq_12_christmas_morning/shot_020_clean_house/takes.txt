@@ -1,12 +1,15 @@
-SHOT: 12-020
-STAGE: takes log
+SHOT 12-020: takes log
 
-v1 to v3  REJECTED
-  Problem: Tree blocked the window.
+VERSIONS 1 TO 3, REJECTED
+Tree blocked the window.
 
-v4  KEPT
-  Fix: Moved the tree to camera left, now in the house layout file.
+VERSION 4, KEPT
+Moved the tree to camera left, now in the house layout file.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Tree on camera left.
+- The room is spotless except one feather.
+- The ornament matches 09-020.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

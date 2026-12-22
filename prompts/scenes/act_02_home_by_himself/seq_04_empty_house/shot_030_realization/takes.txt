@@ -1,12 +1,15 @@
-SHOT: 04-030
-STAGE: takes log
+SHOT 04-030: takes log
 
-v1 to v10  REJECTED
-  Problem: Smile arrived at frame one.
+VERSIONS 1 TO 10, REJECTED
+Smile arrived at frame one.
 
-v11  KEPT
-  Fix: Put the three expressions on a timeline by second.
+VERSION 11, KEPT
+Put the three expressions on a timeline by second.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- No smile before second 5.
+- He is alone in the room.
+- Yesterday's boxes are still there.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

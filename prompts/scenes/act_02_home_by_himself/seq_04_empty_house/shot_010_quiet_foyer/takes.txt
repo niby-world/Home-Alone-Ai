@@ -1,12 +1,15 @@
-SHOT: 04-010
-STAGE: takes log
+SHOT 04-010: takes log
 
-v1 to v4  REJECTED
-  Problem: House layout did not match the earlier shot.
+VERSIONS 1 TO 4, REJECTED
+House layout did not match the earlier shot.
 
-v5  KEPT
-  Fix: Used the last clean frame of seq_01 shot_020 as the start image.
+VERSION 5, KEPT
+Used the last clean frame of seq_01 shot_020 as the start image.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Architecture matches 01-020 exactly.
+- The landing is empty apart from KID.
+- The light is cool and no lamp is on.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

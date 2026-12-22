@@ -1,17 +1,36 @@
-SHOT: 01-010
-STAGE: video (image to video, start frame = image_v9_locked)
-LENGTH: 6 seconds at 24 fps (144 frames)
+SHOT 01-010: house exterior dusk
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Wide on a big red-brick suburban house at dusk, snow on the hedges, every window
+glowing, two vans parked crooked in the drive.
+
+CAMERA AND MOVEMENT
 Slow push toward the front door, snow drifting left to right, one upstairs light flicks
 on at second 4.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 2s: house still, snow drifting left to right.
+- 2 to 4s: slow push begins, a shadow crosses the upstairs hall.
+- 4s: one upstairs light snaps on.
+- 4 to 6s: push settles with the front door centered.
 
-CUTS WITH
-  previous: none, opens the sequence
-  next:     01-020
+PHYSICS AND PERFORMANCE
+No people outdoors, but shapes pass behind at least three curtains. Every window burns a
+slightly different warmth, as if each room has its own argument going on.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+MUST BE TRUE THROUGHOUT
+- Exactly two floors plus an attic.
+- The half-moon window is above the door.
+- Nothing readable on the vans.
+
+AVOID
 @ref(prompts/negative/motion.txt)

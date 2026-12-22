@@ -1,12 +1,15 @@
-SHOT: 05-040
-STAGE: takes log
+SHOT 05-040: takes log
 
-v1 to v4  REJECTED
-  Problem: Furnace grew an actual face.
+VERSIONS 1 TO 4, REJECTED
+Furnace grew an actual face.
 
-v5  KEPT
-  Fix: Two round vents and one slot, described only as hardware.
+VERSION 5, KEPT
+Two round vents and one slot, described only as hardware.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Two vents, one slot, hardware only.
+- No drawn face.
+- KID stays on the stairs.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

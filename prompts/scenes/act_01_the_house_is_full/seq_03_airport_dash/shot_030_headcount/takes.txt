@@ -1,12 +1,15 @@
-SHOT: 03-030
-STAGE: takes log
+SHOT 03-030: takes log
 
-v1 to v9  REJECTED
-  Problem: Head count changed mid-clip.
+VERSIONS 1 TO 9, REJECTED
+Head count changed mid-clip.
 
-v10  KEPT
-  Fix: Hid half the group behind the van and counted hats.
+VERSION 10, KEPT
+Hid half the group behind the van and counted hats.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- The extra child's face is never shown.
+- The yellow hat stays third from left.
+- KID is not in this shot.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

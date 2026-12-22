@@ -1,0 +1,44 @@
+SHOT 12-020: clean house
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Morning, KID places the last ornament on the tree in a spotless living room, stockings
+on the mantel.
+
+CAMERA AND MOVEMENT
+Slow half circle around the tree.
+
+BEAT BY BEAT
+- 0 to 2s: camera begins a slow half circle.
+- 2 to 3s: the ornament goes on its hook and swings.
+- 3 to 5s: KID steps back, looks at the tree, then at the front door.
+
+PHYSICS AND PERFORMANCE
+Pride and a little loneliness. You could never guess what happened here. Glass, pine
+needles, polished wood, one single white feather under the sofa.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- Tree on camera left.
+- The room is spotless except one feather.
+- The ornament matches 09-020.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

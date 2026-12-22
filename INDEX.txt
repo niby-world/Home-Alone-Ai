@@ -1,0 +1,103 @@
+========================================================================
+INDEX
+========================================================================
+
+prompts/compiled/         full prompts, ready to paste: one image and one video file per shot
+prompts/scenes/           the source of every shot: image, motion, sound, takes
+prompts/characters/       looks, wardrobe, expressions, continuity
+prompts/environments/     sets
+prompts/camera/           one description per lens
+prompts/negative/         what to keep out of the picture
+reference/lighting/       light setups
+reference/color/          palettes
+reference/house_layout/   floor plans that every interior has to match
+reference/booby_traps/    each gag: where it is planted and where it pays off
+reference/continuity/     what changes and when, plus the full timeline
+reference/sound/          mix rules
+reference/lens_usage.txt  which shots use which lens
+docs/guides/              workflow, naming, troubleshooting
+docs/lessons/             experiments that failed and what they taught
+src/                      scripts: compile, compose, whereis, check
+
+SEQ 01: The night before the flight
+prompts/scenes/act_01_the_house_is_full/seq_01_packing_chaos/
+  01-010   6s  house_exterior_dusk
+  01-020   7s  staircase_traffic
+  01-030   5s  suitcase_question
+  01-040   5s  pizza_arrival
+
+SEQ 02: Milk everywhere
+prompts/scenes/act_01_the_house_is_full/seq_02_kitchen_incident/
+  02-010   5s  crowded_table
+  02-020   4s  milk_spill
+  02-030   5s  everyone_stares
+  02-040   6s  attic_stairs
+
+SEQ 03: Late for the plane
+prompts/scenes/act_01_the_house_is_full/seq_03_airport_dash/
+  03-010   4s  power_line_down
+  03-020   3s  clock_blinking
+  03-030   5s  headcount
+  03-040   6s  terminal_sprint
+
+SEQ 04: Nobody is here
+prompts/scenes/act_02_home_by_himself/seq_04_empty_house/
+  04-010   6s  quiet_foyer
+  04-020   4s  garage_check
+  04-030   6s  realization
+  04-040   5s  sledding_stairs
+
+SEQ 05: Living like a king
+prompts/scenes/act_02_home_by_himself/seq_05_house_rules/
+  05-010   4s  ice_cream_mountain
+  05-020   6s  gangster_movie
+  05-030   4s  aftershave
+  05-040   5s  basement_furnace
+
+SEQ 06: One small grocery order
+prompts/scenes/act_02_home_by_himself/seq_06_shopping_trip/
+  06-010   4s  cart_too_big
+  06-020   6s  checkout_interview
+  06-030   4s  bags_break
+
+SEQ 07: The van on the street
+prompts/scenes/act_02_home_by_himself/seq_07_two_strangers/
+  07-010   6s  van_crawl
+  07-020   5s  dashboard_list
+  07-030   7s  party_silhouettes
+  07-040   5s  strings_and_pulleys
+
+SEQ 08: The neighbor
+prompts/scenes/act_02_home_by_himself/seq_08_church_talk/
+  08-010   6s  choir_wide
+  08-020   6s  neighbor_sits
+  08-030   4s  handshake
+
+SEQ 09: The plan
+prompts/scenes/act_03_defending_it/seq_09_battle_plan/
+  09-010   5s  crayon_map
+  09-020   3s  montage_ornaments
+  09-030   3s  montage_paint_cans
+  09-040   5s  clock_nine
+
+SEQ 10: Getting in
+prompts/scenes/act_03_defending_it/seq_10_outside_attempts/
+  10-010   4s  icy_steps
+  10-020   4s  hot_doorknob
+  10-030   5s  tar_stairs
+  10-040   5s  feathers
+
+SEQ 11: Getting through
+prompts/scenes/act_03_defending_it/seq_11_inside_attempts/
+  11-010   4s  ornament_floor
+  11-020   4s  toy_car_slide
+  11-030   5s  paint_can_swing
+  11-040   4s  spider
+  11-050   6s  zip_line
+
+SEQ 12: Everyone comes back
+prompts/scenes/act_03_defending_it/seq_12_christmas_morning/
+  12-010   4s  police_lights
+  12-020   5s  clean_house
+  12-030   8s  mother_returns
+  12-040   6s  window_wave

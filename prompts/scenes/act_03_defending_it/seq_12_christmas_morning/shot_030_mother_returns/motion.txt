@@ -1,16 +1,42 @@
-SHOT: 12-030
-STAGE: video (image to video, start frame = image_v9_final_for_real)
-LENGTH: 8 seconds at 24 fps (192 frames)
+SHOT 12-030: mother returns
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+8 seconds at 24 fps, 192 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+MOTHER stands in the open front door, snow behind her, KID at the far side of the foyer,
+a long pause before he runs.
+
+CAMERA AND MOVEMENT
 Nothing for three seconds, then the run, camera lets it happen.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 3s: nobody moves, clock ticking.
+- 3 to 4s: she breathes out and the smile follows.
+- 4 to 5s: his chin wobbles.
+- 5 to 7s: he runs.
+- 7 to 8s: she is already kneeling.
 
-CUTS WITH
-  previous: 12-020
-  next:     12-040
+PHYSICS AND PERFORMANCE
+For the first time in the film she looks straight at him. He makes her wait, because he
+is eight and it matters. Then his face gives up before his feet do.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+@ref(prompts/characters/mother/base.txt)
+Wearing: long camel coat, badly creased, brown gloves in one hand, NO scarf.
+
+MUST BE TRUE THROUGHOUT
+- MOTHER looks at KID.
+- No scarf.
+- The three-second pause survives.
+- The set matches 01-020 and 04-010.
+
+AVOID
 @ref(prompts/negative/motion.txt)

@@ -1,0 +1,45 @@
+SHOT 06-030: bags break
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Snowy sidewalk, both paper bags give out at the same moment, groceries drop straight
+down, KID keeps holding the handles.
+
+CAMERA AND MOVEMENT
+Locked wide, everything falls except the handles.
+
+BEAT BY BEAT
+- 0 to 1s: he walks into the center.
+- 1 to 1.5s: both bags open.
+- 1.5 to 2.5s: tins bounce and roll.
+- 2.5 to 4s: he stands there with the handles.
+
+PHYSICS AND PERFORMANCE
+A tiny defeat, taken like an adult. Everything falls straight down at once, he looks
+ahead for one second before he looks at the damage.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: mustard parka, green knitted hat (in his lap when seated in church), red
+mittens, snow boots.
+
+MUST BE TRUE THROUGHOUT
+- Both bags fail in the same frame.
+- Handles stay in his hands.
+- Composition is symmetrical.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

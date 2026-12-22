@@ -1,0 +1,45 @@
+SHOT 11-050: zip line
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID rides a bicycle handlebar down a cable from the attic window to a treehouse, snow
+below, house lit behind him.
+
+CAMERA AND MOVEMENT
+Camera travels alongside, breath trails behind.
+
+BEAT BY BEAT
+- 0 to 1s: he pushes off the attic sill.
+- 1 to 4s: camera travels beside him.
+- 4 to 5s: the treehouse fills the frame.
+- 5 to 6s: boots on boards, he looks back.
+
+PHYSICS AND PERFORMANCE
+The best ten meters of his life. Breath trails behind him in a ribbon. The cable dips
+under his weight and rises toward the treehouse.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+snow boots.
+
+MUST BE TRUE THROUGHOUT
+- The cable runs from the attic window down to the treehouse, attached at both ends.
+- He lands safely.
+- The house has two floors and an attic.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

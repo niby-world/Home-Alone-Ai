@@ -1,0 +1,43 @@
+SHOT 05-040: basement furnace
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Dark basement, an old iron furnace glows orange like a face, KID on the bottom step
+holding a laundry basket.
+
+CAMERA AND MOVEMENT
+Slow push to the furnace, glow pulses like breathing.
+
+BEAT BY BEAT
+- 0 to 2s: low glow, camera begins to move.
+- 2 to 3s: glow swells and the basket creaks.
+- 3 to 5s: glow fades, KID takes one careful step back up.
+
+PHYSICS AND PERFORMANCE
+He knows it is a machine. He would like it to know that too. Rust, soot, heat shimmer
+and hanging cobwebs, orange light reaching only his knees.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: navy robe one size too large over blue flannel pajamas, thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- Two vents, one slot, hardware only.
+- No drawn face.
+- KID stays on the stairs.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

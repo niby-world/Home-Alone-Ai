@@ -8,8 +8,8 @@ PALETTE    reference/color/amber_night.txt
 RUNTIME    23 seconds before trimming
 
 INTENT
-Most expensive sequence in the project. 030 alone has its own folder of regrets in
-prompts/_deprecated/.
+Most expensive sequence in the project. Read docs/lessons/paint_can_physics.txt before
+touching 030.
 
 SHOTS
   shot_010   4s  28mm  ornament_floor

@@ -1,2 +1,4 @@
-Palette: #8E2A22 brick red, #2F5D43 pine, #E2B66B lamp amber, #3B2A20 dark wood.
-Rule: Something red and something green in every frame, never side by side.
+Color palette: brick red #8E2A22, pine green #2F5D43, lamp amber #E2B66B, dark wood
+#3B2A20. Red and green both appear in every frame but are always separated by wood,
+cream or shadow. Skin stays natural. Amber carries the highlights. Avoid neon versions
+of the holiday colors.

@@ -1,0 +1,47 @@
+SHOT 03-030: headcount
+
+SUMMARY
+Morning driveway, a teenager counts heads beside two vans, a neighbor's child rummages
+in the luggage with his back to camera.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: The open rear door of a van, luggage straps hanging, breath fogging past the
+lens.
+
+Middle ground: A teenager with a clipboard pointing along a line of bundled relatives,
+one bright yellow knitted hat third from the left.
+
+Background: A neighbor's child in a dark parka, seen from behind, head down in an open
+bag, the brick house with its lights off behind everyone.
+
+PERFORMANCE AND TEXTURE
+Wrong with confidence. The counting hand moves faster than the eyes. Everyone stamps
+their feet, exhaust drifts, nobody looks at the extra child.
+
+CHARACTERS
+@ref(prompts/characters/family/base.txt)
+Wearing: heavy winter coats in dark colors, scarves, one bright yellow knitted hat.
+
+SETTING
+The set for this shot is fully described in COMPOSITION. The period is around 1990.
+
+LIGHT
+@ref(reference/lighting/fluorescent_morning.txt)
+
+COLOR
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/28mm.txt)
+
+MUST BE TRUE
+- The extra child's face is never shown.
+- The yellow hat stays third from left.
+- KID is not in this shot.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

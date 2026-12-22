@@ -1,16 +1,34 @@
-SHOT: 08-010
-STAGE: video (image to video, start frame = image_v11_FINAL_use_this)
-LENGTH: 6 seconds at 24 fps (144 frames)
+SHOT 08-010: choir wide
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+A small stone church at night, children's choir in plain robes, hundreds of candles, KID
+alone in a far pew.
+
+CAMERA AND MOVEMENT
 Very slow crane down the aisle.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 3s: camera glides down the aisle.
+- 3 to 5s: it passes KID without stopping.
+- 5 to 6s: it rests on the choir.
 
-CUTS WITH
-  previous: none, opens the sequence
-  next:     08-020
+PHYSICS AND PERFORMANCE
+Relief from a noisy week. Stone, breath, wax and wool. The flames sway together very
+slightly whenever a door opens somewhere out of sight.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+MUST BE TRUE THROUGHOUT
+- Twelve singers.
+- KID in the seventh row, right side.
+- No bright electric light.
+
+AVOID
 @ref(prompts/negative/motion.txt)

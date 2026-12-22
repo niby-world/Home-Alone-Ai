@@ -1,16 +1,36 @@
-SHOT: 10-040
-STAGE: video (image to video, start frame = image_v7_final_final)
-LENGTH: 5 seconds at 24 fps (120 frames)
+SHOT 10-040: feathers
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+SHORT walks into a sheet of plastic wrap, then a desk fan covers him in white feathers.
+
+CAMERA AND MOVEMENT
 Hold on him while feathers settle, one stays on his nose.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: he walks into the plastic wrap and it tears away.
+- 1 to 2s: fan starts, feathers arrive in a cloud.
+- 2 to 4s: they settle.
+- 4 to 5s: one last feather lands on his nose.
 
-CUTS WITH
-  previous: 10-030
-  next:     none, closes the sequence
+PHYSICS AND PERFORMANCE
+Dignity in ruins. He does not wipe his face. He stares at the middle distance and
+breathes through his nose, and a feather on it rises and falls.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/short_burglar/base.txt)
+Wearing: long black wool coat, dark flat cap, left leather glove only, right hand
+wrapped in a scarf, covered in white feathers.
+
+MUST BE TRUE THROUGHOUT
+- Feathers curl and are clearly not snow.
+- His right glove is missing.
+- His nose and mouth stay uncovered.
+
+AVOID
 @ref(prompts/negative/motion.txt)

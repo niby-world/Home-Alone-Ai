@@ -1,16 +1,40 @@
-SHOT: 07-020
-STAGE: video (image to video, start frame = image_v5_FINAL_use_this)
-LENGTH: 5 seconds at 24 fps (120 frames)
+SHOT 07-020: dashboard list
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Inside the van, TALL holds a flashlight in his teeth, SHORT taps a hand-drawn map of the
+street.
+
+CAMERA AND MOVEMENT
 Two-shot, flashlight beam swings with TALL's head.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: beam wanders off the map.
+- 1 to 2s: SHORT stops talking and waits.
+- 2 to 3s: the beam comes back.
+- 3 to 5s: a finger taps one square twice.
 
-CUTS WITH
-  previous: 07-010
-  next:     07-030
+PHYSICS AND PERFORMANCE
+One of them has a plan and the other has a flashlight. TALL tries to agree without
+dropping it. Breath, wool, cracked vinyl, a thin line of frost on the window.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/tall_burglar/base.txt)
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, brown
+boots.
+
+@ref(prompts/characters/short_burglar/base.txt)
+Wearing: long black wool coat, dark flat cap, both black leather gloves.
+
+MUST BE TRUE THROUGHOUT
+- TALL holds the flashlight, never SHORT.
+- SHORT is a head shorter.
+- The map is boxes and lines without words.
+
+AVOID
 @ref(prompts/negative/motion.txt)

@@ -1,12 +1,16 @@
-SHOT: 12-030
-STAGE: takes log
+SHOT 12-030: takes log
 
-v1 to v8  REJECTED
-  Problem: He ran immediately.
+VERSIONS 1 TO 8, REJECTED
+He ran immediately.
 
-v9  KEPT
-  Fix: Generated the pause as its own clip.
+VERSION 9, KEPT
+Generated the pause as its own clip.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- MOTHER looks at KID.
+- No scarf.
+- The three-second pause survives.
+- The set matches 01-020 and 04-010.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

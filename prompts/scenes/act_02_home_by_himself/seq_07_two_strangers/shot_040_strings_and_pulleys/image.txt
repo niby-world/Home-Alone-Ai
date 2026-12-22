@@ -1,0 +1,48 @@
+SHOT 07-040: strings and pulleys
+
+SUMMARY
+Inside the same window, KID on his back pulling six strings at once to keep the party
+moving.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: KID's two hands wrapped in six taut strings, wool cuffs pushed up, knuckles
+tight with concentration.
+
+Middle ground: KID on his back on the rug, one foot working a pulley, the strings
+fanning upward.
+
+Background: Cardboard cutouts jerking above him against amber lamps, the mannequin
+turning, a toy train circling the tree.
+
+PERFORMANCE AND TEXTURE
+A one-boy orchestra. Tongue between his teeth, eyes moving from string to string. Tape,
+clothes pegs, broom handles and thread spools should all be visible as engineering.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+SETTING
+@ref(prompts/environments/living_room.txt)
+
+LIGHT
+@ref(reference/lighting/blue_moonlight.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/28mm.txt)
+
+MUST BE TRUE
+- Six strings, each ending on something.
+- Mannequin position mirrors 07-030.
+- The rhythm matches 07-030.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

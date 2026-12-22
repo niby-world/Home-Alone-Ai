@@ -1,16 +1,40 @@
-SHOT: 01-030
-STAGE: video (image to video, start frame = image_v5_final_final)
-LENGTH: 5 seconds at 24 fps (120 frames)
+SHOT 01-030: suitcase question
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID holds up one sock and an empty suitcase in a bedroom doorway while MOTHER talks on
+the phone and does not look down.
+
+CAMERA AND MOVEMENT
 Gentle handheld sway, MOTHER turns away at second 3.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: KID raises the sock.
+- 1 to 3s: MOTHER nods to the phone, not to him.
+- 3s: she turns to the dresser.
+- 3 to 5s: the sock slowly comes down.
 
-CUTS WITH
-  previous: 01-020
-  next:     01-040
+PHYSICS AND PERFORMANCE
+KID is asking a serious question. MOTHER is kind and completely elsewhere. Her eyes stay
+on the calendar, the phone cord stretches across the space between them like a barrier.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+@ref(prompts/characters/mother/base.txt)
+Wearing: cream blouse, dark green cardigan, brown skirt.
+
+MUST BE TRUE THROUGHOUT
+- MOTHER never looks at KID or the lens.
+- One sock, one suitcase.
+- The phone has a cord.
+
+AVOID
 @ref(prompts/negative/motion.txt)

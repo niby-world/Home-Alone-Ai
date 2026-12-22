@@ -1,12 +1,15 @@
-SHOT: 12-010
-STAGE: takes log
+SHOT 12-010: takes log
 
-v1 to v3  REJECTED
-  Problem: Lights strobed too fast.
+VERSIONS 1 TO 3, REJECTED
+Lights strobed too fast.
 
-v4  KEPT
-  Fix: Slowed to one sweep per second, also kinder on the eyes.
+VERSION 4, KEPT
+Slowed to one sweep per second, also kinder on the eyes.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- One light sweep per second, no strobing.
+- No readable markings.
+- TALL has no boots if his feet are visible.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

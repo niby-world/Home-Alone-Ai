@@ -1,16 +1,36 @@
-SHOT: 03-040
-STAGE: video (image to video, start frame = image_v7_locked)
-LENGTH: 6 seconds at 24 fps (144 frames)
+SHOT 03-040: terminal sprint
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+A family in winter coats sprints down a long airport corridor toward camera, coats
+flying, bags bouncing.
+
+CAMERA AND MOVEMENT
 Camera retreats at running speed, feet leave the ground.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: they round the corner in a pack.
+- 1 to 4s: camera retreats just slower than they run.
+- 4 to 6s: MOTHER passes the lens and the frame fills with coats.
 
-CUTS WITH
-  previous: 03-030
-  next:     none, closes the sequence
+PHYSICS AND PERFORMANCE
+Panic with a holiday on the other side. Every runner has a different rhythm, one always
+stumbles, one always looks at a ticket, coats lift and flap late.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/family/base.txt)
+Wearing: heavy winter coats in dark colors, scarves, one bright yellow knitted hat;
+MOTHER at the front in a camel coat and cream scarf.
+
+MUST BE TRUE THROUGHOUT
+- No two runners share a stride.
+- Signs are blank.
+- MOTHER wears the scarf.
+
+AVOID
 @ref(prompts/negative/motion.txt)

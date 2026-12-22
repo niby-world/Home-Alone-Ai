@@ -1,2 +1,3 @@
-Palette: #C98A2E candle, #5A3A1C oak, #F3E3C2 cream, #7A1F1C deep red.
-Rule: Lowest contrast in the film. Blacks lifted slightly.
+Color palette: candle gold #C98A2E, oak brown #5A3A1C, cream #F3E3C2, deep red #7A1F1C.
+Low contrast with lifted, brownish blacks. Highlights roll off softly. The palette used
+when the film stops joking.

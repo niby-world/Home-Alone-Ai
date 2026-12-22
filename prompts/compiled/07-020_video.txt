@@ -1,0 +1,51 @@
+SHOT 07-020: dashboard list
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Inside the van, TALL holds a flashlight in his teeth, SHORT taps a hand-drawn map of the
+street.
+
+CAMERA AND MOVEMENT
+Two-shot, flashlight beam swings with TALL's head.
+
+BEAT BY BEAT
+- 0 to 1s: beam wanders off the map.
+- 1 to 2s: SHORT stops talking and waits.
+- 2 to 3s: the beam comes back.
+- 3 to 5s: a finger taps one square twice.
+
+PHYSICS AND PERFORMANCE
+One of them has a plan and the other has a flashlight. TALL tries to agree without
+dropping it. Breath, wool, cracked vinyl, a thin line of frost on the window.
+
+CHARACTERS STAY IDENTICAL
+TALL: an original lanky man in his late thirties, very long neck, narrow shoulders, big
+hands. Curly dark hair escapes from under a brown knitted cap. Patchy beard, long nose
+red from the cold, pale brown eyes and permanently surprised eyebrows. Moves as if his
+limbs got the instructions at different times. Optimistic at all the wrong moments. Not
+based on any real person or actor.
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, brown
+boots.
+
+SHORT: an original stocky man in his late forties, a full head shorter than TALL, with a
+round face, flat nose, heavy eyelids and a thin dark moustache. One gold-colored upper
+tooth on his right side, visible only when he talks. Thick neck, short careful steps,
+chin raised. Believes he is the clever one and is very tired of proving it. Not based on
+any real person or actor.
+Wearing: long black wool coat, dark flat cap, both black leather gloves.
+
+MUST BE TRUE THROUGHOUT
+- TALL holds the flashlight, never SHORT.
+- SHORT is a head shorter.
+- The map is boxes and lines without words.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

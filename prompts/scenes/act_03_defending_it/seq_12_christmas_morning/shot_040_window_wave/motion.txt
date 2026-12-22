@@ -1,16 +1,40 @@
-SHOT: 12-040
-STAGE: video (image to video, start frame = image_v11_final_for_real)
-LENGTH: 6 seconds at 24 fps (144 frames)
+SHOT 12-040: window wave
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Through a frosted window, NEIGHBOR hugs his family across the street, sees KID and
+raises a hand.
+
+CAMERA AND MOVEMENT
 Rack focus from frost to street to KID's reflection.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 2s: focus on the frost.
+- 2 to 4s: focus finds the family across the street.
+- 4 to 5s: the hand goes up.
+- 5 to 6s: focus returns to KID's reflection.
 
-CUTS WITH
-  previous: 12-030
-  next:     none, closes the sequence
+PHYSICS AND PERFORMANCE
+Everybody got what they asked for. NEIGHBOR looks up over the girl's shoulder and lifts
+his right hand, and the bandage is gone. KID's reflection smiles first.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+@ref(prompts/characters/neighbor/base.txt)
+Wearing: long dark coat, rubber boots, NO bandage.
+
+MUST BE TRUE THROUGHOUT
+- Right hand has no bandage.
+- The reflection faces the correct way.
+- The scene is seen through glass.
+
+AVOID
 @ref(prompts/negative/motion.txt)

@@ -1,12 +1,15 @@
-SHOT: 10-010
-STAGE: takes log
+SHOT 10-010: takes log
 
-v1 to v6  REJECTED
-  Problem: He landed upright.
+VERSIONS 1 TO 6, REJECTED
+He landed upright.
 
-v7  KEPT
-  Fix: Prompted the landing pose as the end frame.
+VERSION 7, KEPT
+Prompted the landing pose as the end frame.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- He lands on snow, not concrete.
+- He blinks and is fine.
+- TALL still has both boots.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

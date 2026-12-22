@@ -1,12 +1,15 @@
-SHOT: 07-010
-STAGE: takes log
+SHOT 07-010: takes log
 
-v1 to v9  REJECTED
-  Problem: Van had writing on the side in every take.
+VERSIONS 1 TO 9, REJECTED
+Van had writing on the side in every take.
 
-v10  KEPT
-  Fix: Asked for plain matte panels with rust.
+VERSION 10, KEPT
+Asked for plain matte panels with rust.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Van enters camera left.
+- No lettering, no plate text.
+- The dark house is the red-brick one.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

@@ -1,0 +1,52 @@
+SHOT 01-030: suitcase question
+
+SUMMARY
+KID holds up one sock and an empty suitcase in a bedroom doorway while MOTHER talks on
+the phone and does not look down.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: An open, empty tan suitcase on a quilted bedspread, its lining slightly
+torn.
+
+Middle ground: KID in the bedroom doorway holding up a single grey sock at arm's length.
+MOTHER beside the bed with a corded beige telephone against her shoulder, folding a
+shirt without watching her hands.
+
+Background: A wall calendar with blank squares, a dresser covered in folded clothes, a
+frosted window with cold blue outside.
+
+PERFORMANCE AND TEXTURE
+KID is asking a serious question. MOTHER is kind and completely elsewhere. Her eyes stay
+on the calendar, the phone cord stretches across the space between them like a barrier.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+@ref(prompts/characters/mother/base.txt)
+Wearing: cream blouse, dark green cardigan, brown skirt.
+
+SETTING
+The set for this shot is fully described in COMPOSITION. The period is around 1990.
+
+LIGHT
+@ref(reference/lighting/tungsten_evening.txt)
+
+COLOR
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/35mm.txt)
+
+MUST BE TRUE
+- MOTHER never looks at KID or the lens.
+- One sock, one suitcase.
+- The phone has a cord.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

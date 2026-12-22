@@ -1,0 +1,53 @@
+SHOT 11-030: paint can swing
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+View from the top of the stairs, a paint can swings away from camera on a rope toward
+two men who duck, and then a second one comes.
+
+CAMERA AND MOVEMENT
+Rope arc must be a true pendulum, cut before contact.
+
+BEAT BY BEAT
+- 0 to 1.5s: first can sweeps down and away.
+- 1.5 to 2.5s: both duck and it passes over.
+- 2.5 to 4s: they stand up and congratulate each other.
+- 4 to 5s: the second can enters the frame, cut to black, clang.
+
+PHYSICS AND PERFORMANCE
+They have solved it. They are so pleased. The can has real weight, it accelerates
+through the low point and slows at the top of the arc. The second rope is just starting
+to move.
+
+CHARACTERS STAY IDENTICAL
+TALL: an original lanky man in his late thirties, very long neck, narrow shoulders, big
+hands. Curly dark hair escapes from under a brown knitted cap. Patchy beard, long nose
+red from the cold, pale brown eyes and permanently surprised eyebrows. Moves as if his
+limbs got the instructions at different times. Optimistic at all the wrong moments. Not
+based on any real person or actor.
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, grey
+socks and NO boots, dried black goo to the knee.
+
+SHORT: an original stocky man in his late forties, a full head shorter than TALL, with a
+round face, flat nose, heavy eyelids and a thin dark moustache. One gold-colored upper
+tooth on his right side, visible only when he talks. Thick neck, short careful steps,
+chin raised. Believes he is the clever one and is very tired of proving it. Not based on
+any real person or actor.
+Wearing: long black wool coat, dark flat cap, left leather glove only, right hand
+wrapped in a scarf, a few feathers still clinging.
+
+MUST BE TRUE THROUGHOUT
+- A true pendulum arc.
+- Cut before any contact.
+- SHORT has no right glove and TALL has no boots.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

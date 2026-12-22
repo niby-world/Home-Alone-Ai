@@ -1,0 +1,47 @@
+SHOT 11-010: ornament floor
+
+SUMMARY
+TALL climbs through a window in socks and stops, eyes wide, one foot already down among
+the ornaments.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A blurred line of round red and gold ornaments along the bottom of the
+frame.
+
+Middle ground: TALL halfway through a low window, one leg inside, grey sock hovering,
+face frozen.
+
+Background: Blue night, curtain lifting in the wind, snow on the sill.
+
+PERFORMANCE AND TEXTURE
+All the information arrives in the eyes. He looks up, he looks down, he looks up again.
+Goo to the knee, wool cap crooked.
+
+CHARACTERS
+@ref(prompts/characters/tall_burglar/base.txt)
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, grey
+socks and NO boots, dried black goo to the knee.
+
+SETTING
+@ref(prompts/environments/living_room.txt)
+
+LIGHT
+@ref(reference/lighting/mixed_warm_cold.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/28mm.txt)
+
+MUST BE TRUE
+- His foot is never seen touching glass.
+- No injury.
+- Grey socks and no boots.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

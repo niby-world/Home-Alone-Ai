@@ -1,0 +1,51 @@
+SHOT 07-010: van crawl
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+A battered dark van rolls slowly past decorated houses at night, headlights off, two
+shapes behind the windshield.
+
+CAMERA AND MOVEMENT
+Car moves left to right, reflections of holiday lights slide over the glass.
+
+BEAT BY BEAT
+- 0 to 2s: van enters from the left edge.
+- 2 to 4s: it slows in front of the dark brick house.
+- 4 to 5s: one silhouette points.
+- 5 to 6s: it rolls on.
+
+PHYSICS AND PERFORMANCE
+Window shopping. The holiday lights slide across the windshield and briefly show TALL's
+knitted cap and SHORT's flat cap. Packed snow, frozen slush, exhaust hanging low.
+
+CHARACTERS STAY IDENTICAL
+TALL: an original lanky man in his late thirties, very long neck, narrow shoulders, big
+hands. Curly dark hair escapes from under a brown knitted cap. Patchy beard, long nose
+red from the cold, pale brown eyes and permanently surprised eyebrows. Moves as if his
+limbs got the instructions at different times. Optimistic at all the wrong moments. Not
+based on any real person or actor.
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, brown
+boots.
+
+SHORT: an original stocky man in his late forties, a full head shorter than TALL, with a
+round face, flat nose, heavy eyelids and a thin dark moustache. One gold-colored upper
+tooth on his right side, visible only when he talks. Thick neck, short careful steps,
+chin raised. Believes he is the clever one and is very tired of proving it. Not based on
+any real person or actor.
+Wearing: long black wool coat, dark flat cap, both black leather gloves.
+
+MUST BE TRUE THROUGHOUT
+- Van enters camera left.
+- No lettering, no plate text.
+- The dark house is the red-brick one.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

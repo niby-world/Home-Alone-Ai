@@ -1,1 +1,4 @@
-NEIGHBOR: An original man of about seventy, tall and slightly stooped, full white beard, deep-set pale eyes, heavy hands. Natural skin texture, ordinary proportions, not based on any real actor.
+NEIGHBOR: an original man of about seventy, tall and slightly stooped, with a full white
+beard, thick white hair combed back and deep-set pale blue eyes. Broad, heavy, weathered
+hands. Moves slowly to avoid startling anyone. From far away he looks like a rumor, up
+close he looks like somebody's grandfather. Not based on any real person or actor.

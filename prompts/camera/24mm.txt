@@ -1,2 +1,3 @@
-24mm: Default wide. Whole body, whole gag, one frame.
-Used in: 01-010, 02-040, 03-040, 04-040, 07-030, 08-010, 09-030, 10-010, 11-030
+24mm lens at about f/4. A clear wide view that holds a full body, the space around it
+and the whole joke in one frame. Natural perspective in the middle, light stretch at the
+edges. Staging reads from foreground to background without cutting.

@@ -1,16 +1,37 @@
-SHOT: 10-010
-STAGE: video (image to video, start frame = image_v7_final_for_real)
-LENGTH: 4 seconds at 24 fps (96 frames)
+SHOT 10-010: icy steps
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+TALL steps onto iced basement stairs and both feet leave the ground, arms out, hat still
+in the air.
+
+CAMERA AND MOVEMENT
 Locked wide, slapstick timing, lands on soft snow.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: one confident step.
+- 1 to 2s: both feet leave.
+- 2 to 3s: he lands in the deep snow with a whump.
+- 3 to 4s: the cap lands on his chest.
 
-CUTS WITH
-  previous: none, opens the sequence
-  next:     10-020
+PHYSICS AND PERFORMANCE
+The moment before gravity remembers. Surprise rather than fear. Ice shines on every
+step, his scarf draws a question mark in the air.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/tall_burglar/base.txt)
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, brown
+boots.
+
+MUST BE TRUE THROUGHOUT
+- He lands on snow, not concrete.
+- He blinks and is fine.
+- TALL still has both boots.
+
+AVOID
 @ref(prompts/negative/motion.txt)

@@ -1,0 +1,45 @@
+SHOT 09-040: clock nine
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID eats one last forkful of dinner at a perfectly laid table, candle lit, listens, puts
+the fork down.
+
+CAMERA AND MOVEMENT
+Locked, candle flickers at second 4.
+
+BEAT BY BEAT
+- 0 to 2s: he eats one forkful.
+- 2 to 3s: he stops chewing.
+- 4s: the candle flickers, the clock strikes.
+- 4 to 5s: the fork goes down without a sound.
+
+PHYSICS AND PERFORMANCE
+The last quiet minute. One bite, then the first stroke of the clock, and he is somebody
+else.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- Mouth is still by second 3.
+- The clock has no readable numbers.
+- He is calm, not scared.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

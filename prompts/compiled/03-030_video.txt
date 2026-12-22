@@ -1,0 +1,43 @@
+SHOT 03-030: headcount
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Morning driveway, a teenager counts heads beside two vans, a neighbor's child rummages
+in the luggage with his back to camera.
+
+CAMERA AND MOVEMENT
+Whip pan along the line of heads.
+
+BEAT BY BEAT
+- 0 to 1s: finger starts at the left.
+- 1 to 3s: camera whips along the hats.
+- 3 to 4s: it lands on the back of the neighbor's child.
+- 4 to 5s: teenager nods, satisfied.
+
+PHYSICS AND PERFORMANCE
+Wrong with confidence. The counting hand moves faster than the eyes. Everyone stamps
+their feet, exhaust drifts, nobody looks at the extra child.
+
+CHARACTERS STAY IDENTICAL
+FAMILY: an original group of up to seven relatives with clearly different ages and
+looks: a bald uncle of fifty-five, an aunt of fifty with a grey bob, a grandfather of
+seventy with round glasses, a tall blond cousin of nineteen, a teenager with black
+curls, a girl of twelve with braids and a red-haired girl of five. Different heights,
+builds and postures. No two faces alike. Not based on any real person or actor.
+Wearing: heavy winter coats in dark colors, scarves, one bright yellow knitted hat.
+
+MUST BE TRUE THROUGHOUT
+- The extra child's face is never shown.
+- The yellow hat stays third from left.
+- KID is not in this shot.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

@@ -1,0 +1,53 @@
+SHOT 08-020: neighbor sits
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+NEIGHBOR, an old man with a white beard and heavy coat, lowers himself into the pew
+beside KID, leaving a polite gap.
+
+CAMERA AND MOVEMENT
+Locked two-shot, both look forward.
+
+BEAT BY BEAT
+- 0 to 2s: NEIGHBOR sits, wood creaks.
+- 2 to 4s: both face forward.
+- 4 to 5s: KID looks sideways.
+- 5 to 6s: NEIGHBOR nods once.
+
+PHYSICS AND PERFORMANCE
+Two shy people pretending to look at the choir. NEIGHBOR's eyes are wet and kind, his
+beard is combed, his collar is buttoned to the top. KID is frightened for two seconds
+and then curious.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: mustard parka, green knitted hat (in his lap when seated in church), red
+mittens, snow boots.
+
+NEIGHBOR: an original man of about seventy, tall and slightly stooped, with a full white
+beard, thick white hair combed back and deep-set pale blue eyes. Broad, heavy, weathered
+hands. Moves slowly to avoid startling anyone. From far away he looks like a rumor, up
+close he looks like somebody's grandfather. Not based on any real person or actor.
+Wearing: long dark wool coat, open, clean shirt buttoned to the top, white bandage on
+the right hand.
+
+MUST BE TRUE THROUGHOUT
+- Bandage on the right hand.
+- The key light is at eye level and warm.
+- The gap between them stays.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

@@ -1,0 +1,46 @@
+SHOT 05-040: basement furnace
+
+SUMMARY
+Dark basement, an old iron furnace glows orange like a face, KID on the bottom step
+holding a laundry basket.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A wooden stair rail and the wicker rim of a laundry basket.
+
+Middle ground: KID on the last step, basket held like a shield, one sock foot above the
+concrete.
+
+Background: A squat black iron furnace with two round vents and one wide slot, orange
+inside, pipes spreading across the ceiling, everything else dark.
+
+PERFORMANCE AND TEXTURE
+He knows it is a machine. He would like it to know that too. Rust, soot, heat shimmer
+and hanging cobwebs, orange light reaching only his knees.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: navy robe one size too large over blue flannel pajamas, thick grey socks.
+
+SETTING
+The set for this shot is fully described in COMPOSITION. The period is around 1990.
+
+LIGHT
+@ref(reference/lighting/television_glow.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/21mm.txt)
+
+MUST BE TRUE
+- Two vents, one slot, hardware only.
+- No drawn face.
+- KID stays on the stairs.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

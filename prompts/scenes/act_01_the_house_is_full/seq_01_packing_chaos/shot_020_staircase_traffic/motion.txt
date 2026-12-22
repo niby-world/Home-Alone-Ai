@@ -1,16 +1,40 @@
-SHOT: 01-020
-STAGE: video (image to video, start frame = image_v5_final_final)
-LENGTH: 7 seconds at 24 fps (168 frames)
+SHOT 01-020: staircase traffic
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+7 seconds at 24 fps, 168 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Low angle at the foot of the staircase, relatives crossing with suitcases in both
+directions, KID small and still in the middle, looking up.
+
+CAMERA AND MOVEMENT
 Locked camera, crossing bodies wipe the frame three times, KID never moves his feet.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: first body wipes left to right.
+- 1 to 3s: two streams cross, KID revealed between them.
+- 3 to 5s: second wipe, KID's eyes follow one suitcase.
+- 5 to 7s: third wipe, he has still not moved his feet.
 
-CUTS WITH
-  previous: 01-010
-  next:     01-030
+PHYSICS AND PERFORMANCE
+Nobody touches him and nobody sees him. Adults are cropped at the chest so they read as
+traffic. Wool, scuffed leather, corduroy and polished wood should all be legible.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/family/base.txt)
+Wearing: chunky sweaters in clashing reds and greens.
+
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- KID is sharp and everyone else is slightly motion-blurred.
+- Six different suitcases, none fused to a coat.
+- Camera height is KID's knee.
+
+AVOID
 @ref(prompts/negative/motion.txt)

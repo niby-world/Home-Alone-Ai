@@ -1,12 +1,15 @@
-SHOT: 04-020
-STAGE: takes log
+SHOT 04-020: takes log
 
-v1 to v6  REJECTED
-  Problem: Garage came back as a parking structure.
+VERSIONS 1 TO 6, REJECTED
+Garage came back as a parking structure.
 
-v7  KEPT
-  Fix: Said two-car garage with shelves and a snow shovel.
+VERSION 7, KEPT
+Said two-car garage with shelves and a snow shovel.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- A domestic two-car garage, not a parking structure.
+- Both cars present.
+- Paint tins on the shelf, because they matter later.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

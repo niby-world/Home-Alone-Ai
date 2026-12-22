@@ -1,16 +1,37 @@
-SHOT: 09-040
-STAGE: video (image to video, start frame = image_v9_final_final)
-LENGTH: 5 seconds at 24 fps (120 frames)
+SHOT 09-040: clock nine
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID eats one last forkful of dinner at a perfectly laid table, candle lit, listens, puts
+the fork down.
+
+CAMERA AND MOVEMENT
 Locked, candle flickers at second 4.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 2s: he eats one forkful.
+- 2 to 3s: he stops chewing.
+- 4s: the candle flickers, the clock strikes.
+- 4 to 5s: the fork goes down without a sound.
 
-CUTS WITH
-  previous: 09-030
-  next:     none, closes the sequence
+PHYSICS AND PERFORMANCE
+The last quiet minute. One bite, then the first stroke of the clock, and he is somebody
+else.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- Mouth is still by second 3.
+- The clock has no readable numbers.
+- He is calm, not scared.
+
+AVOID
 @ref(prompts/negative/motion.txt)

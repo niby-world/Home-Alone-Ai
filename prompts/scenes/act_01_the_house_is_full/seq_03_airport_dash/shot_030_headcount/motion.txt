@@ -1,16 +1,36 @@
-SHOT: 03-030
-STAGE: video (image to video, start frame = image_v10_final)
-LENGTH: 5 seconds at 24 fps (120 frames)
+SHOT 03-030: headcount
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Morning driveway, a teenager counts heads beside two vans, a neighbor's child rummages
+in the luggage with his back to camera.
+
+CAMERA AND MOVEMENT
 Whip pan along the line of heads.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: finger starts at the left.
+- 1 to 3s: camera whips along the hats.
+- 3 to 4s: it lands on the back of the neighbor's child.
+- 4 to 5s: teenager nods, satisfied.
 
-CUTS WITH
-  previous: 03-020
-  next:     03-040
+PHYSICS AND PERFORMANCE
+Wrong with confidence. The counting hand moves faster than the eyes. Everyone stamps
+their feet, exhaust drifts, nobody looks at the extra child.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/family/base.txt)
+Wearing: heavy winter coats in dark colors, scarves, one bright yellow knitted hat.
+
+MUST BE TRUE THROUGHOUT
+- The extra child's face is never shown.
+- The yellow hat stays third from left.
+- KID is not in this shot.
+
+AVOID
 @ref(prompts/negative/motion.txt)

@@ -1,0 +1,46 @@
+SHOT 10-040: feathers
+
+SUMMARY
+SHORT walks into a sheet of plastic wrap, then a desk fan covers him in white feathers.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: One white feather spinning slowly, close to the lens.
+
+Middle ground: SHORT upright in a kitchen doorway, sticky from a sheet of plastic wrap,
+coated from cap to shoes in white feathers.
+
+Background: A desk fan still turning on a chair, an empty striped pillowcase, green
+tiles.
+
+PERFORMANCE AND TEXTURE
+Dignity in ruins. He does not wipe his face. He stares at the middle distance and
+breathes through his nose, and a feather on it rises and falls.
+
+CHARACTERS
+@ref(prompts/characters/short_burglar/base.txt)
+Wearing: long black wool coat, dark flat cap, left leather glove only, right hand
+wrapped in a scarf, covered in white feathers.
+
+SETTING
+@ref(prompts/environments/kitchen.txt)
+
+LIGHT
+@ref(reference/lighting/blue_moonlight.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/40mm.txt)
+
+MUST BE TRUE
+- Feathers curl and are clearly not snow.
+- His right glove is missing.
+- His nose and mouth stay uncovered.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

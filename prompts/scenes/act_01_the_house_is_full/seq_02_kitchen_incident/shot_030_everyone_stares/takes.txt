@@ -1,12 +1,15 @@
-SHOT: 02-030
-STAGE: takes log
+SHOT 02-030: takes log
 
-v1 to v9  REJECTED
-  Problem: Relatives were all the same person.
+VERSIONS 1 TO 9, REJECTED
+Relatives were all the same person.
 
-v10  KEPT
-  Fix: Listed five ages and five hair colors in one line.
+VERSION 10, KEPT
+Listed five ages and five hair colors in one line.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Six visibly different relatives.
+- A clear gap between them and KID.
+- The refrigerator carries no readable text.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

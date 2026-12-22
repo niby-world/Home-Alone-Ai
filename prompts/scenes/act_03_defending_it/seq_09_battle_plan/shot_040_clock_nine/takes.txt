@@ -1,12 +1,15 @@
-SHOT: 09-040
-STAGE: takes log
+SHOT 09-040: takes log
 
-v1 to v8  REJECTED
-  Problem: He never stopped chewing.
+VERSIONS 1 TO 8, REJECTED
+He never stopped chewing.
 
-v9  KEPT
-  Fix: Ended the prompt with a still mouth and a turned head.
+VERSION 9, KEPT
+Ended the prompt with a still mouth and a turned head.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Mouth is still by second 3.
+- The clock has no readable numbers.
+- He is calm, not scared.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

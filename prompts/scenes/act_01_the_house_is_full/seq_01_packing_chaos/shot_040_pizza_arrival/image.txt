@@ -1,0 +1,47 @@
+SHOT 01-040: pizza arrival
+
+SUMMARY
+A stack of ten plain white pizza boxes comes through the front door at chest height,
+delivery driver hidden behind it.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: The dark wooden edge of the open front door, with snow blown over the
+threshold.
+
+Middle ground: A stack of ten square, plain, unprinted cardboard boxes at chest height,
+carried by a delivery driver of whom only gloved hands, legs and wet boots can be seen.
+
+Background: FAMILY pouring in from the kitchen side, arms already out, chandelier glow
+above them, blue night through the doorway behind the driver.
+
+PERFORMANCE AND TEXTURE
+Greedy happiness. The bottom boxes sag, the top box sits a little crooked, steam slips
+from its corner and catches the lamp light.
+
+CHARACTERS
+@ref(prompts/characters/family/base.txt)
+Wearing: chunky sweaters in clashing reds and greens.
+
+SETTING
+@ref(prompts/environments/foyer.txt)
+
+LIGHT
+@ref(reference/lighting/tungsten_evening.txt)
+
+COLOR
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/28mm.txt)
+
+MUST BE TRUE
+- Ten boxes, no print or lettering.
+- The driver's face stays hidden.
+- The stack leans but never falls.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

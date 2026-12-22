@@ -1,0 +1,44 @@
+SHOT 05-020: gangster movie
+
+SUMMARY
+A small television playing an invented black-and-white gangster film: a man in a hat
+behind a desk, venetian blind shadows.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: The curved glass of an old wooden television, a fingerprint and dust on it.
+
+Middle ground: On screen: an invented black-and-white gangster scene, a heavy man in a
+pale hat behind a desk, cigar smoke, a nervous visitor with his back to us.
+
+Background: On screen: venetian blind shadows across a bare wall. Off screen: the dark
+room and the reflection of a small lamp.
+
+PERFORMANCE AND TEXTURE
+Old movie menace. Hard key light, crushed blacks, dirt and scratches on the film, slight
+gate weave. It should look like a film nobody remembers.
+
+CHARACTERS
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+SETTING
+@ref(prompts/environments/living_room.txt)
+
+LIGHT
+@ref(reference/lighting/television_glow.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/50mm.txt)
+
+MUST BE TRUE
+- Strictly black and white inside the screen.
+- An invented scene with invented faces.
+- No weapon visible.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/text_and_logos.txt)

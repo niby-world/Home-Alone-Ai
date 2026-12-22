@@ -1,0 +1,46 @@
+SHOT 09-010: crayon map
+
+SUMMARY
+Top-down on a floor plan of the house drawn in crayon, KID's hand adding a big red X at
+the back door.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: Loose crayons, a ruler, a cookie with one bite missing.
+
+Middle ground: A crayon floor plan on brown paper: front stairs, back stairs, kitchen,
+living room window, basement steps. KID's hand pressing a red X on the back door.
+
+Background: Dark floorboards, the edge of a rug, lamp light falling from the upper left.
+
+PERFORMANCE AND TEXTURE
+A child's drawing with a general's mind. Lines are wobbly but nothing is in the wrong
+place. Wax texture catches the light, eraser crumbs sit in the folds.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+SETTING
+@ref(prompts/environments/living_room.txt)
+
+LIGHT
+@ref(reference/lighting/tungsten_evening.txt)
+
+COLOR
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/50mm.txt)
+
+MUST BE TRUE
+- The plan matches the house layout reference.
+- No written words, only shapes and arrows.
+- One red X.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

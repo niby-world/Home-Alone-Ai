@@ -1,0 +1,37 @@
+SHOT 03-020: clock blinking
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+3 seconds at 24 fps, 72 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Extreme close-up of a bedside digital clock, red digits blinking, frost on the window
+behind it.
+
+CAMERA AND MOVEMENT
+Locked, only the digits move.
+
+BEAT BY BEAT
+- 0 to 1s: dark, then the first pulse.
+- 1 to 2s: second pulse.
+- 2 to 3s: third pulse, window a shade lighter.
+
+PHYSICS AND PERFORMANCE
+A quiet problem. The red pulse is the only movement in the room, each glow picks out
+dust on the plastic and the curve of the glass.
+
+CHARACTERS STAY IDENTICAL
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+MUST BE TRUE THROUGHOUT
+- The display is empty so the digits can be added in the edit.
+- Three even pulses.
+- Nothing else in the room moves.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

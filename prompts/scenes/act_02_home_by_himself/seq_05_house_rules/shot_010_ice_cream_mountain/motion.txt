@@ -1,16 +1,35 @@
-SHOT: 05-010
-STAGE: video (image to video, start frame = image_v8_FINAL_use_this)
-LENGTH: 4 seconds at 24 fps (96 frames)
+SHOT 05-010: ice cream mountain
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID on a sofa behind an absurdly tall bowl of ice cream, lit only by a television out of
+frame.
+
+CAMERA AND MOVEMENT
 Flickering light, one scoop slides off.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: spoon goes in.
+- 1 to 3s: flicker changes, his eyes never leave the screen.
+- 3 to 4s: the top scoop slides off and he catches it with the spoon.
 
-CUTS WITH
-  previous: none, opens the sequence
-  next:     05-020
+PHYSICS AND PERFORMANCE
+A king at a banquet for one. Television light flickers blue-white over the glass and his
+eyes, the ice cream shines at the edges where it is melting.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: navy robe one size too large over blue flannel pajamas, thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- Nine scoops and not one more.
+- The light comes from below eye level.
+- The television itself is out of frame.
+
+AVOID
 @ref(prompts/negative/motion.txt)

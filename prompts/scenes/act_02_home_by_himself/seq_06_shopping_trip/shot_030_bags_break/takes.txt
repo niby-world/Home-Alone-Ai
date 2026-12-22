@@ -1,12 +1,15 @@
-SHOT: 06-030
-STAGE: takes log
+SHOT 06-030: takes log
 
-v1 to v5  REJECTED
-  Problem: Only one bag ever broke.
+VERSIONS 1 TO 5, REJECTED
+Only one bag ever broke.
 
-v6  KEPT
-  Fix: Generated one bag, mirrored it, joined at the center line.
+VERSION 6, KEPT
+Generated one bag, mirrored it, joined at the center line.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Both bags fail in the same frame.
+- Handles stay in his hands.
+- Composition is symmetrical.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

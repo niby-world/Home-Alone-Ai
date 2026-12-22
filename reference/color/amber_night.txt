@@ -1,2 +1,3 @@
-Palette: #101A2B night, #31507A moon blue, #E39A3B window amber, #A83A2C string-light red.
-Rule: Amber belongs to KID. Blue belongs to the other two.
+Color palette: night navy #101A2B, moon blue #31507A, window amber #E39A3B, string-light
+red #A83A2C. Amber belongs to KID and the inside of the house. Blue belongs to the
+intruders and the outside. Red is a small accent, never a wash.

@@ -7,4 +7,4 @@ CLIP MORPHS AFTER 5 SECONDS  Make two shorter clips and cut on a movement or a s
 HANDS                        Give them something to hold. Then try a mitten.
 TEXT IN FRAME                Generate it blank, add the text in the edit.
 PHYSICS LOOKS WRONG          Use a rough 3D or phone-shot motion reference.
-CANNOT FIND A FILE           Yes.
+CANNOT FIND A SHOT           Open INDEX.txt or run: python src/whereis.py feathers

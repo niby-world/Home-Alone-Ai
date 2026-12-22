@@ -1,12 +1,15 @@
-SHOT: 03-040
-STAGE: takes log
+SHOT 03-040: takes log
 
-v1 to v6  REJECTED
-  Problem: Everyone ran in perfect sync.
+VERSIONS 1 TO 6, REJECTED
+Everyone ran in perfect sync.
 
-v7  KEPT
-  Fix: Asked for staggered strides, someone always mid-stumble.
+VERSION 7, KEPT
+Asked for staggered strides, someone always mid-stumble.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- No two runners share a stride.
+- Signs are blank.
+- MOTHER wears the scarf.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

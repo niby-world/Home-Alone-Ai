@@ -1,12 +1,15 @@
-SHOT: 01-040
-STAGE: takes log
+SHOT 01-040: takes log
 
-v1 to v4  REJECTED
-  Problem: Boxes gained unreadable brand lettering.
+VERSIONS 1 TO 4, REJECTED
+Boxes gained unreadable brand lettering.
 
-v5  KEPT
-  Fix: Added plain unprinted cardboard to the prompt and lettering to the negative.
+VERSION 5, KEPT
+Added plain unprinted cardboard to the prompt and lettering to the negative.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Ten boxes, no print or lettering.
+- The driver's face stays hidden.
+- The stack leans but never falls.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

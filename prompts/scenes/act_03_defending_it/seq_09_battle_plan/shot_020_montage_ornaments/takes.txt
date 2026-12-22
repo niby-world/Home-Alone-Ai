@@ -1,12 +1,15 @@
-SHOT: 09-020
-STAGE: takes log
+SHOT 09-020: takes log
 
-v1 to v6  REJECTED
-  Problem: Ornaments clipped into the floor.
+VERSIONS 1 TO 6, REJECTED
+Ornaments clipped into the floor.
 
-v7  KEPT
-  Fix: Added a contact shadow under each ball.
+VERSION 7, KEPT
+Added a contact shadow under each ball.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Every ornament touches the floor.
+- The grid is regular.
+- The box shows where they came from.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

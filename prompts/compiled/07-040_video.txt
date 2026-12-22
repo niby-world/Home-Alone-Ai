@@ -1,0 +1,44 @@
+SHOT 07-040: strings and pulleys
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Inside the same window, KID on his back pulling six strings at once to keep the party
+moving.
+
+CAMERA AND MOVEMENT
+Camera cranes up from his hands to the cutouts.
+
+BEAT BY BEAT
+- 0 to 1s: hands pull in rhythm.
+- 1 to 3s: camera cranes up along the strings.
+- 3 to 5s: the cutouts dance, the party is seen from the wrong side.
+
+PHYSICS AND PERFORMANCE
+A one-boy orchestra. Tongue between his teeth, eyes moving from string to string. Tape,
+clothes pegs, broom handles and thread spools should all be visible as engineering.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- Six strings, each ending on something.
+- Mannequin position mirrors 07-030.
+- The rhythm matches 07-030.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

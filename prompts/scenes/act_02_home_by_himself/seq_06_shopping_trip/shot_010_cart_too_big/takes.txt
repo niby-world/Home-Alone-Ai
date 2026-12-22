@@ -1,12 +1,15 @@
-SHOT: 06-010
-STAGE: takes log
+SHOT 06-010: takes log
 
-v1 to v6  REJECTED
-  Problem: Labels turned to soup.
+VERSIONS 1 TO 6, REJECTED
+Labels turned to soup.
 
-v7  KEPT
-  Fix: Shallow focus so the shelves are only color.
+VERSION 7, KEPT
+Shallow focus so the shelves are only color.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Shelves are only color, never words.
+- The cart is adult size.
+- One wheel wobbles.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

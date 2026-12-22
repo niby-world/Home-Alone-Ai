@@ -1,16 +1,36 @@
-SHOT: 06-020
-STAGE: video (image to video, start frame = image_v11_FINAL_use_this)
-LENGTH: 6 seconds at 24 fps (144 frames)
+SHOT 06-020: checkout interview
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID at the checkout, chin level with the belt, answering an unseen cashier with total
+confidence.
+
+CAMERA AND MOVEMENT
 Slow push, items glide past in the foreground.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 2s: groceries glide past.
+- 2 to 4s: a question, a tiny pause, a confident answer.
+- 4 to 6s: he slides one coupon across the counter.
 
-CUTS WITH
-  previous: 06-010
-  next:     06-030
+PHYSICS AND PERFORMANCE
+He has rehearsed every answer. Eyebrows do most of the lying. Tube light is flat and
+unflattering, his cheeks are red from the cold.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: mustard parka, green knitted hat (in his lap when seated in church), red
+mittens, snow boots.
+
+MUST BE TRUE THROUGHOUT
+- The belt runs left to right only.
+- The cashier is unseen.
+- No readable packaging.
+
+AVOID
 @ref(prompts/negative/motion.txt)

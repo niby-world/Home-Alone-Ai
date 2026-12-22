@@ -1,0 +1,51 @@
+SHOT 11-040: spider
+
+SUMMARY
+A pet tarantula sits calmly on TALL's face while his eyes cross to look at it, KID
+backing out of frame.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A bannister rail, soft, crossing the bottom corner.
+
+Middle ground: TALL flat on his back on the hall carpet with a large brown tarantula
+resting calmly on one cheek, seen in profile.
+
+Background: KID on the stairs behind, backing upward one step at a time, warm lamp above
+him.
+
+PERFORMANCE AND TEXTURE
+A meeting of two gentle creatures, only one of whom is upset. Fine hairs on the spider,
+crossed eyes, a breath held so long his ears turn red.
+
+CHARACTERS
+@ref(prompts/characters/tall_burglar/base.txt)
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, grey
+socks and NO boots, dried black goo to the knee.
+
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+SETTING
+@ref(prompts/environments/staircase.txt)
+
+LIGHT
+@ref(reference/lighting/mixed_warm_cold.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/50mm.txt)
+
+MUST BE TRUE
+- The spider is calm and unharmed.
+- Side view with half the legs hidden.
+- KID is never within reach.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

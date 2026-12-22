@@ -1,6 +1,0 @@
-REAL INDEX
-
-Real, but out of date. The one that is kept up to date is filed under
-docs/archive/old/unsorted/misc/INDEX_v3_use_this_one.txt.
-
-Nobody remembers why.

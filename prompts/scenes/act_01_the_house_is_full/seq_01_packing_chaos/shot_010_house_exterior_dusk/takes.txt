@@ -1,12 +1,15 @@
-SHOT: 01-010
-STAGE: takes log
+SHOT 01-010: takes log
 
-v1 to v8  REJECTED
-  Problem: Model kept adding a third floor and a clock tower.
+VERSIONS 1 TO 8, REJECTED
+Model kept adding a third floor and a clock tower.
 
-v9  KEPT
-  Fix: Pinned the floor count in the first ten words and moved the snow to the end.
+VERSION 9, KEPT
+Pinned the floor count in the first ten words and moved the snow to the end.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Exactly two floors plus an attic.
+- The half-moon window is above the door.
+- Nothing readable on the vans.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

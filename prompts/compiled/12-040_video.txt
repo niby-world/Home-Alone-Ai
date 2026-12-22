@@ -1,0 +1,51 @@
+SHOT 12-040: window wave
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Through a frosted window, NEIGHBOR hugs his family across the street, sees KID and
+raises a hand.
+
+CAMERA AND MOVEMENT
+Rack focus from frost to street to KID's reflection.
+
+BEAT BY BEAT
+- 0 to 2s: focus on the frost.
+- 2 to 4s: focus finds the family across the street.
+- 4 to 5s: the hand goes up.
+- 5 to 6s: focus returns to KID's reflection.
+
+PHYSICS AND PERFORMANCE
+Everybody got what they asked for. NEIGHBOR looks up over the girl's shoulder and lifts
+his right hand, and the bandage is gone. KID's reflection smiles first.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+NEIGHBOR: an original man of about seventy, tall and slightly stooped, with a full white
+beard, thick white hair combed back and deep-set pale blue eyes. Broad, heavy, weathered
+hands. Moves slowly to avoid startling anyone. From far away he looks like a rumor, up
+close he looks like somebody's grandfather. Not based on any real person or actor.
+Wearing: long dark coat, rubber boots, NO bandage.
+
+MUST BE TRUE THROUGHOUT
+- Right hand has no bandage.
+- The reflection faces the correct way.
+- The scene is seen through glass.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

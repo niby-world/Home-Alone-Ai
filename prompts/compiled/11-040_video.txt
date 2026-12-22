@@ -1,0 +1,52 @@
+SHOT 11-040: spider
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+A pet tarantula sits calmly on TALL's face while his eyes cross to look at it, KID
+backing out of frame.
+
+CAMERA AND MOVEMENT
+Nobody moves for two seconds, then the yell.
+
+BEAT BY BEAT
+- 0 to 2s: absolute stillness.
+- 2 to 2.5s: one spider leg lifts and settles.
+- 2.5 to 4s: the yell, KID gone from frame.
+
+PHYSICS AND PERFORMANCE
+A meeting of two gentle creatures, only one of whom is upset. Fine hairs on the spider,
+crossed eyes, a breath held so long his ears turn red.
+
+CHARACTERS STAY IDENTICAL
+TALL: an original lanky man in his late thirties, very long neck, narrow shoulders, big
+hands. Curly dark hair escapes from under a brown knitted cap. Patchy beard, long nose
+red from the cold, pale brown eyes and permanently surprised eyebrows. Moves as if his
+limbs got the instructions at different times. Optimistic at all the wrong moments. Not
+based on any real person or actor.
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, grey
+socks and NO boots, dried black goo to the knee.
+
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- The spider is calm and unharmed.
+- Side view with half the legs hidden.
+- KID is never within reach.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

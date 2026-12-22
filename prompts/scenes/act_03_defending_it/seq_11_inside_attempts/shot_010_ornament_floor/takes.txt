@@ -1,12 +1,15 @@
-SHOT: 11-010
-STAGE: takes log
+SHOT 11-010: takes log
 
-v1 to v8  REJECTED
-  Problem: Showed too much.
+VERSIONS 1 TO 8, REJECTED
+Showed too much.
 
-v9  KEPT
-  Fix: Stayed on the face and let sound do it.
+VERSION 9, KEPT
+Stayed on the face and let sound do it.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- His foot is never seen touching glass.
+- No injury.
+- Grey socks and no boots.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

@@ -1,0 +1,47 @@
+SHOT 06-020: checkout interview
+
+SUMMARY
+KID at the checkout, chin level with the belt, answering an unseen cashier with total
+confidence.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A dark rubber belt carrying milk, bread, a frozen dinner tray and a
+toothbrush, all in plain packaging.
+
+Middle ground: KID with his chin level with the counter, coupons fanned in one hand,
+looking up at someone out of frame.
+
+Background: Stacked brown paper bags, a frosty shop window, blurred holiday lights.
+
+PERFORMANCE AND TEXTURE
+He has rehearsed every answer. Eyebrows do most of the lying. Tube light is flat and
+unflattering, his cheeks are red from the cold.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: mustard parka, green knitted hat (in his lap when seated in church), red
+mittens, snow boots.
+
+SETTING
+@ref(prompts/environments/grocery_store.txt)
+
+LIGHT
+@ref(reference/lighting/fluorescent_morning.txt)
+
+COLOR
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/50mm.txt)
+
+MUST BE TRUE
+- The belt runs left to right only.
+- The cashier is unseen.
+- No readable packaging.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

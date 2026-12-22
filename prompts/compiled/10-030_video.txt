@@ -1,0 +1,44 @@
+SHOT 10-030: tar stairs
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+TALL climbs basement stairs coated in black sticky goo, losing one boot and then the
+other.
+
+CAMERA AND MOVEMENT
+Feet lift, boots stay, camera low behind him.
+
+BEAT BY BEAT
+- 0 to 1.5s: first boot peels, stretches and stays.
+- 1.5 to 3s: a thoughtful pause on one leg.
+- 3 to 4s: second boot stays too.
+- 4 to 5s: he carries on in his socks.
+
+PHYSICS AND PERFORMANCE
+Stubbornness against chemistry. The goo is thick, slow and shiny. The first boot stays
+behind standing perfectly upright, as if it were waiting for a bus.
+
+CHARACTERS STAY IDENTICAL
+TALL: an original lanky man in his late thirties, very long neck, narrow shoulders, big
+hands. Curly dark hair escapes from under a brown knitted cap. Patchy beard, long nose
+red from the cold, pale brown eyes and permanently surprised eyebrows. Moves as if his
+limbs got the instructions at different times. Optimistic at all the wrong moments. Not
+based on any real person or actor.
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, brown
+boots, coming off during the shot.
+
+MUST BE TRUE THROUGHOUT
+- Two boots left behind, upright.
+- Socks are grey.
+- The boots do not come back.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

@@ -1,0 +1,16 @@
+========================================================================
+LESSON: THE PAINT CAN (SHOT 11-030)
+========================================================================
+
+ATTEMPT A: describe the pendulum in words
+The can floated downstairs like an elevator. Models know what a paint can looks like,
+not what a rope does.
+
+ATTEMPT B: generate the can coming back and play it in reverse
+Good arc, but both men un-ducked. Reversing works on objects, not on people.
+
+ATTEMPT C: grey 3D pendulum as motion reference, look added afterwards
+Kept. The weight is right because it was calculated somewhere that has physics.
+
+RULE
+If a gag depends on gravity, make a rough motion reference first.

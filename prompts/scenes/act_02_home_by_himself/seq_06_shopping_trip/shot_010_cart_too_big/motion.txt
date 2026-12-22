@@ -1,16 +1,35 @@
-SHOT: 06-010
-STAGE: video (image to video, start frame = image_v7_FINAL_use_this)
-LENGTH: 4 seconds at 24 fps (96 frames)
+SHOT 06-010: cart too big
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID pushes a full-size shopping cart he can barely see over down a bright grocery aisle.
+
+CAMERA AND MOVEMENT
 Camera leads the cart backward, one wheel wobbles.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: wheel squeaks into frame.
+- 1 to 3s: camera leads him backward down the aisle.
+- 3 to 4s: he takes one item without slowing.
 
-CUTS WITH
-  previous: none, opens the sequence
-  next:     06-020
+PHYSICS AND PERFORMANCE
+A professional at work. He checks the list, frowns, and moves on. Melted snow drips from
+his boots, one front wheel shivers.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: mustard parka, green knitted hat (in his lap when seated in church), red
+mittens, snow boots.
+
+MUST BE TRUE THROUGHOUT
+- Shelves are only color, never words.
+- The cart is adult size.
+- One wheel wobbles.
+
+AVOID
 @ref(prompts/negative/motion.txt)

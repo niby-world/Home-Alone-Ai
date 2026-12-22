@@ -1,0 +1,52 @@
+SHOT 01-020: staircase traffic
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+7 seconds at 24 fps, 168 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Low angle at the foot of the staircase, relatives crossing with suitcases in both
+directions, KID small and still in the middle, looking up.
+
+CAMERA AND MOVEMENT
+Locked camera, crossing bodies wipe the frame three times, KID never moves his feet.
+
+BEAT BY BEAT
+- 0 to 1s: first body wipes left to right.
+- 1 to 3s: two streams cross, KID revealed between them.
+- 3 to 5s: second wipe, KID's eyes follow one suitcase.
+- 5 to 7s: third wipe, he has still not moved his feet.
+
+PHYSICS AND PERFORMANCE
+Nobody touches him and nobody sees him. Adults are cropped at the chest so they read as
+traffic. Wool, scuffed leather, corduroy and polished wood should all be legible.
+
+CHARACTERS STAY IDENTICAL
+FAMILY: an original group of up to seven relatives with clearly different ages and
+looks: a bald uncle of fifty-five, an aunt of fifty with a grey bob, a grandfather of
+seventy with round glasses, a tall blond cousin of nineteen, a teenager with black
+curls, a girl of twelve with braids and a red-haired girl of five. Different heights,
+builds and postures. No two faces alike. Not based on any real person or actor.
+Wearing: chunky sweaters in clashing reds and greens.
+
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- KID is sharp and everyone else is slightly motion-blurred.
+- Six different suitcases, none fused to a coat.
+- Camera height is KID's knee.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

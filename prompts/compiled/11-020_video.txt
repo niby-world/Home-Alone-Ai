@@ -1,0 +1,52 @@
+SHOT 11-020: toy car slide
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Hallway floor covered in toy cars, both men slide in opposite directions and out of
+frame.
+
+CAMERA AND MOVEMENT
+Floor-level locked camera, cars scatter toward lens.
+
+BEAT BY BEAT
+- 0 to 1s: two pairs of feet enter together.
+- 1 to 2.5s: cars shoot out from under them.
+- 2.5 to 3.5s: they leave the frame on opposite sides.
+- 3.5 to 4s: one car rolls gently to the lens and stops.
+
+PHYSICS AND PERFORMANCE
+Ballet for people who have never seen ballet. Dozens of little cars scatter in all
+directions, coats swing, feathers come off SHORT and drift.
+
+CHARACTERS STAY IDENTICAL
+TALL: an original lanky man in his late thirties, very long neck, narrow shoulders, big
+hands. Curly dark hair escapes from under a brown knitted cap. Patchy beard, long nose
+red from the cold, pale brown eyes and permanently surprised eyebrows. Moves as if his
+limbs got the instructions at different times. Optimistic at all the wrong moments. Not
+based on any real person or actor.
+Wearing: olive work jacket, striped scarf, fingerless gloves, brown knitted cap, grey
+socks and NO boots, dried black goo to the knee.
+
+SHORT: an original stocky man in his late forties, a full head shorter than TALL, with a
+round face, flat nose, heavy eyelids and a thin dark moustache. One gold-colored upper
+tooth on his right side, visible only when he talks. Thick neck, short careful steps,
+chin raised. Believes he is the clever one and is very tired of proving it. Not based on
+any real person or actor.
+Wearing: long black wool coat, dark flat cap, left leather glove only, right hand
+wrapped in a scarf, a few feathers still clinging.
+
+MUST BE TRUE THROUGHOUT
+- Toys are clearly toys.
+- TALL is in socks.
+- They exit in opposite directions.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

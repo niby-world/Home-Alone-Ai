@@ -1,0 +1,47 @@
+SHOT 07-030: party silhouettes
+
+SUMMARY
+From the street, a house window full of dancing silhouettes made of cardboard cutouts
+and a mannequin on a turntable.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: Dark hedge tops with snow, and the backs of two shapes watching from the
+street.
+
+Middle ground: A tall front window glowing amber, crossed by flat black party guests: a
+dancer, a man with a glass, a mannequin turning on a record player.
+
+Background: Brick wall, snow on the sill, the rest of the house dark.
+
+PERFORMANCE AND TEXTURE
+A great party with nobody at it. The figures have hard cut edges and repeat the same two
+seconds of joy. One glides sideways far too smoothly, because it is riding a toy train.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+SETTING
+@ref(prompts/environments/street_night.txt)
+
+LIGHT
+@ref(reference/lighting/blue_moonlight.txt)
+
+COLOR
+@ref(reference/color/amber_night.txt)
+
+CAMERA
+@ref(prompts/camera/24mm.txt)
+
+MUST BE TRUE
+- Silhouettes are flat cardboard, not people.
+- The loop is visible on a second look.
+- The mannequin is at camera right.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

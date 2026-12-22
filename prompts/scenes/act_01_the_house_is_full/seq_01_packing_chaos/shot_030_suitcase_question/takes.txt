@@ -1,12 +1,15 @@
-SHOT: 01-030
-STAGE: takes log
+SHOT 01-030: takes log
 
-v1 to v4  REJECTED
-  Problem: MOTHER looked straight at camera in every take.
+VERSIONS 1 TO 4, REJECTED
+MOTHER looked straight at camera in every take.
 
-v5  KEPT
-  Fix: Wrote her eyeline as an object: the wall calendar.
+VERSION 5, KEPT
+Wrote her eyeline as an object: the wall calendar.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- MOTHER never looks at KID or the lens.
+- One sock, one suitcase.
+- The phone has a cord.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

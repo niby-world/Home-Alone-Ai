@@ -1,12 +1,15 @@
-SHOT: 03-020
-STAGE: takes log
+SHOT 03-020: takes log
 
-v1 to v9  REJECTED
-  Problem: Digits were not numbers.
+VERSIONS 1 TO 9, REJECTED
+Digits were not numbers.
 
-v10  KEPT
-  Fix: Generated a blank display and added the digits in the edit.
+VERSION 10, KEPT
+Generated a blank display and added the digits in the edit.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- The display is empty so the digits can be added in the edit.
+- Three even pulses.
+- Nothing else in the room moves.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

@@ -1,0 +1,50 @@
+SHOT 02-040: attic stairs
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID climbs narrow attic stairs in shadow, MOTHER a silhouette in the doorway below.
+
+CAMERA AND MOVEMENT
+Camera above KID looking down, door closes and the warm wedge of light disappears.
+
+BEAT BY BEAT
+- 0 to 2s: three slow steps up.
+- 2 to 3s: KID stops and half turns.
+- 3 to 5s: the door closes and the wedge narrows across his face.
+- 5 to 6s: latch, only cold light remains.
+
+PHYSICS AND PERFORMANCE
+A sulk with a real hurt inside it. KID has just said something he will want back later.
+Dust floats through the light, cold blue leaks from the attic above.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MOTHER: an original woman of about forty, average height, shoulder-length auburn hair
+pinned up badly with strands coming loose. Tired, kind brown eyes, strong eyebrows,
+faint lines beside the mouth, very little makeup. Hands always in the middle of a task.
+Warm by nature, distracted by circumstance. Not based on any real person or actor.
+Wearing: cream blouse, dark green cardigan, brown skirt.
+
+MUST BE TRUE THROUGHOUT
+- Warm light disappears completely with the door.
+- MOTHER's face is never visible.
+- These are the narrow back stairs, not the foyer staircase.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

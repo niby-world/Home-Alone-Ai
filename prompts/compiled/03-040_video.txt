@@ -1,0 +1,43 @@
+SHOT 03-040: terminal sprint
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+A family in winter coats sprints down a long airport corridor toward camera, coats
+flying, bags bouncing.
+
+CAMERA AND MOVEMENT
+Camera retreats at running speed, feet leave the ground.
+
+BEAT BY BEAT
+- 0 to 1s: they round the corner in a pack.
+- 1 to 4s: camera retreats just slower than they run.
+- 4 to 6s: MOTHER passes the lens and the frame fills with coats.
+
+PHYSICS AND PERFORMANCE
+Panic with a holiday on the other side. Every runner has a different rhythm, one always
+stumbles, one always looks at a ticket, coats lift and flap late.
+
+CHARACTERS STAY IDENTICAL
+FAMILY: an original group of up to seven relatives with clearly different ages and
+looks: a bald uncle of fifty-five, an aunt of fifty with a grey bob, a grandfather of
+seventy with round glasses, a tall blond cousin of nineteen, a teenager with black
+curls, a girl of twelve with braids and a red-haired girl of five. Different heights,
+builds and postures. No two faces alike. Not based on any real person or actor.
+Wearing: heavy winter coats in dark colors, scarves, one bright yellow knitted hat;
+MOTHER at the front in a camel coat and cream scarf.
+
+MUST BE TRUE THROUGHOUT
+- No two runners share a stride.
+- Signs are blank.
+- MOTHER wears the scarf.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

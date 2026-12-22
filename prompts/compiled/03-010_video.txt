@@ -1,0 +1,37 @@
+SHOT 03-010: power line down
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Snowy street at night, a branch falls across a power line, one blue-white flash, houses
+go dark in a row.
+
+CAMERA AND MOVEMENT
+Static wide, darkness travels away from camera.
+
+BEAT BY BEAT
+- 0 to 1s: gust, branch bends.
+- 1 to 2s: it drops on the line, one flash.
+- 2 to 4s: houses go out in order, near to far.
+
+PHYSICS AND PERFORMANCE
+An accident nobody sees. The spark is small and mean rather than spectacular, flakes
+near it freeze for an instant, afterwards the street belongs to the moon.
+
+CHARACTERS STAY IDENTICAL
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+MUST BE TRUE THROUGHOUT
+- One flash only, on one pole.
+- The sky never lights up.
+- The darkness travels away from camera.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

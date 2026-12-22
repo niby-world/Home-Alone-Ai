@@ -1,0 +1,43 @@
+SHOT 09-020: montage ornaments
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+3 seconds at 24 fps, 72 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID lays round glass ornaments in a neat grid under a window.
+
+CAMERA AND MOVEMENT
+Dolly along the row, light catches each one.
+
+BEAT BY BEAT
+- 0 to 1s: camera slides along the row.
+- 1 to 2s: highlights light in sequence.
+- 2 to 3s: the last ornament goes down with a tap.
+
+PHYSICS AND PERFORMANCE
+Gentle, almost sweet. Each ornament gets its own small highlight and its own contact
+shadow. He moves one of them two centimeters to the left and approves.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- Every ornament touches the floor.
+- The grid is regular.
+- The box shows where they came from.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

@@ -1,12 +1,15 @@
-SHOT: 02-020
-STAGE: takes log
+SHOT 02-020: takes log
 
-v1 to v2  REJECTED
-  Problem: Milk behaved like paint.
+VERSIONS 1 TO 2, REJECTED
+Milk behaved like paint.
 
-v3  KEPT
-  Fix: Asked for thin, watery and fast rather than for milk.
+VERSION 3, KEPT
+Asked for thin, watery and fast rather than for milk.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Milk moves only right to left.
+- It looks thinner than paint.
+- The spill does not swallow the glass.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

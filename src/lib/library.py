@@ -4,6 +4,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SCENES = ROOT / "prompts" / "scenes"
+COMPILED = ROOT / "prompts" / "compiled"
+STAGES = {"image": "image.txt", "video": "motion.txt"}
 REF = re.compile(r"@ref\(([^)]+)\)")
 
 
@@ -16,13 +18,10 @@ def shots():
     return found
 
 
-def image_file(folder):
-    files = list(folder.glob("image_v*.txt"))
-    if len(files) != 1:
-        raise ValueError(f"{folder}: expected one image prompt, found {len(files)}")
-    return files[0]
-
-
 def expand(text):
     """Replace every @ref(path) with the contents of that file."""
     return REF.sub(lambda m: (ROOT / m.group(1)).read_text(encoding="utf-8").strip(), text)
+
+
+def compose(folder, stage):
+    return expand((folder / STAGES[stage]).read_text(encoding="utf-8"))

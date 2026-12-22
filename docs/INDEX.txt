@@ -1,3 +1,0 @@
-INDEX
-
-Moved. The current index is reference/_index/index_of_indexes.txt.

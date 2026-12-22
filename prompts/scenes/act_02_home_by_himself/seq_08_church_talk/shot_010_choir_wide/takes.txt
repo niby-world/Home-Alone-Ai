@@ -1,12 +1,15 @@
-SHOT: 08-010
-STAGE: takes log
+SHOT 08-010: takes log
 
-v1 to v10  REJECTED
-  Problem: Choir multiplied to the horizon.
+VERSIONS 1 TO 10, REJECTED
+Choir multiplied to the horizon.
 
-v11  KEPT
-  Fix: Fixed at twelve singers in two rows.
+VERSION 11, KEPT
+Fixed at twelve singers in two rows.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Twelve singers.
+- KID in the seventh row, right side.
+- No bright electric light.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

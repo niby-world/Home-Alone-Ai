@@ -1,16 +1,35 @@
-SHOT: 01-040
-STAGE: video (image to video, start frame = image_v5_final)
-LENGTH: 5 seconds at 24 fps (120 frames)
+SHOT 01-040: pizza arrival
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+A stack of ten plain white pizza boxes comes through the front door at chest height,
+delivery driver hidden behind it.
+
+CAMERA AND MOVEMENT
 Boxes wobble, steam curls from the top box, camera tracks back.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: door swings, cold air and flakes enter.
+- 1 to 3s: stack crosses the threshold and sways.
+- 3 to 5s: camera backs away as hands close in from both sides.
 
-CUTS WITH
-  previous: 01-030
-  next:     none, closes the sequence
+PHYSICS AND PERFORMANCE
+Greedy happiness. The bottom boxes sag, the top box sits a little crooked, steam slips
+from its corner and catches the lamp light.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/family/base.txt)
+Wearing: chunky sweaters in clashing reds and greens.
+
+MUST BE TRUE THROUGHOUT
+- Ten boxes, no print or lettering.
+- The driver's face stays hidden.
+- The stack leans but never falls.
+
+AVOID
 @ref(prompts/negative/motion.txt)

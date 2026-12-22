@@ -1,0 +1,45 @@
+SHOT 04-030: realization
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID in the kitchen, sitting very straight, the thought arriving on his face in stages:
+worry, calculation, delight.
+
+CAMERA AND MOVEMENT
+Imperceptible push, eyes move before the smile does.
+
+BEAT BY BEAT
+- 0 to 2s: worry, eyes on the empty chairs.
+- 2 to 4s: calculation, eyes go up and left.
+- 4 to 5s: eyebrows lift.
+- 5 to 6s: the smile.
+
+PHYSICS AND PERFORMANCE
+Three thoughts in six seconds. Worry sits in the forehead, calculation in the eyes,
+delight arrives in one corner of the mouth first. Skin and hair stay natural, sleep
+crease on one cheek.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: navy robe one size too large over blue flannel pajamas, thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- No smile before second 5.
+- He is alone in the room.
+- Yesterday's boxes are still there.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

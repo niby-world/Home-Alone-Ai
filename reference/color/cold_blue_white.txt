@@ -1,2 +1,3 @@
-Palette: #DDE6EC paper white, #8CA3B5 grey blue, #46586A slate, #D9B23C counting-hat yellow.
-Rule: One warm object per frame, no more.
+Color palette: paper white #DDE6EC, grey blue #8CA3B5, slate #46586A, and one accent of
+mustard yellow #D9B23C. The picture is close to colorless and very few warm objects are
+allowed to stand out. Whites are slightly blue, blacks slightly lifted.

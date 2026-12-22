@@ -1,12 +1,15 @@
-SHOT: 09-030
-STAGE: takes log
+SHOT 09-030: takes log
 
-v1 to v10  REJECTED
-  Problem: Rope went through the banister.
+VERSIONS 1 TO 10, REJECTED
+Rope went through the banister.
 
-v11  KEPT
-  Fix: Moved the rope to the open side of the stairs.
+VERSION 11, KEPT
+Moved the rope to the open side of the stairs.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Two cans, two ropes.
+- Ropes on the open side, never through the rails.
+- The cans hang still.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

@@ -1,0 +1,37 @@
+SHOT 08-010: choir wide
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+6 seconds at 24 fps, 144 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+A small stone church at night, children's choir in plain robes, hundreds of candles, KID
+alone in a far pew.
+
+CAMERA AND MOVEMENT
+Very slow crane down the aisle.
+
+BEAT BY BEAT
+- 0 to 3s: camera glides down the aisle.
+- 3 to 5s: it passes KID without stopping.
+- 5 to 6s: it rests on the choir.
+
+PHYSICS AND PERFORMANCE
+Relief from a noisy week. Stone, breath, wax and wool. The flames sway together very
+slightly whenever a door opens somewhere out of sight.
+
+CHARACTERS STAY IDENTICAL
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+MUST BE TRUE THROUGHOUT
+- Twelve singers.
+- KID in the seventh row, right side.
+- No bright electric light.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

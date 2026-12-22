@@ -1,0 +1,44 @@
+SHOT 03-010: power line down
+
+SUMMARY
+Snowy street at night, a branch falls across a power line, one blue-white flash, houses
+go dark in a row.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A snow-loaded branch, black against the sky, close to the lens at top left.
+
+Middle ground: A leaning wooden utility pole with one drooping line, a single blue-white
+spark where the branch has struck it, light reaching only a few meters.
+
+Background: A row of decorated houses going dark one after another toward a vanishing
+point, heavy snow under a moonlit sky.
+
+PERFORMANCE AND TEXTURE
+An accident nobody sees. The spark is small and mean rather than spectacular, flakes
+near it freeze for an instant, afterwards the street belongs to the moon.
+
+CHARACTERS
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+SETTING
+@ref(prompts/environments/street_night.txt)
+
+LIGHT
+@ref(reference/lighting/fluorescent_morning.txt)
+
+COLOR
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/35mm.txt)
+
+MUST BE TRUE
+- One flash only, on one pole.
+- The sky never lights up.
+- The darkness travels away from camera.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/text_and_logos.txt)

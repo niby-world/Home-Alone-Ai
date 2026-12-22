@@ -1,12 +1,15 @@
-SHOT: 06-020
-STAGE: takes log
+SHOT 06-020: takes log
 
-v1 to v10  REJECTED
-  Problem: Belt ran in two directions.
+VERSIONS 1 TO 10, REJECTED
+Belt ran in two directions.
 
-v11  KEPT
-  Fix: Stated the direction of travel twice.
+VERSION 11, KEPT
+Stated the direction of travel twice.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- The belt runs left to right only.
+- The cashier is unseen.
+- No readable packaging.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

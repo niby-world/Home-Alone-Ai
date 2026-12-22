@@ -1,0 +1,47 @@
+SHOT 09-030: montage paint cans
+
+SUMMARY
+KID ties rope to two paint cans at the top of the staircase, looks down, nods.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: A thick rope knotted around the handle of a dented metal paint can, dried
+white drips on its side.
+
+Middle ground: KID crouched on the landing with the second can beside him, pulling the
+knot tight with both hands.
+
+Background: Fourteen steps falling away to the dark foyer, ropes hanging on the open
+side of the stairs.
+
+PERFORMANCE AND TEXTURE
+Workmanship. Rope fibers, scuffed varnish, the dull weight of the can. He looks down the
+stairs, does some arithmetic, and nods.
+
+CHARACTERS
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+SETTING
+@ref(prompts/environments/staircase.txt)
+
+LIGHT
+@ref(reference/lighting/tungsten_evening.txt)
+
+COLOR
+@ref(reference/color/warm_red_green.txt)
+
+CAMERA
+@ref(prompts/camera/24mm.txt)
+
+MUST BE TRUE
+- Two cans, two ropes.
+- Ropes on the open side, never through the rails.
+- The cans hang still.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/hands_and_faces.txt),
+@ref(prompts/negative/text_and_logos.txt)

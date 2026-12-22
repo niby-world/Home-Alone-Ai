@@ -1,0 +1,44 @@
+SHOT 09-010: crayon map
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+5 seconds at 24 fps, 120 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+Top-down on a floor plan of the house drawn in crayon, KID's hand adding a big red X at
+the back door.
+
+CAMERA AND MOVEMENT
+Hand draws one stroke, camera rises.
+
+BEAT BY BEAT
+- 0 to 1s: crayon touches the back door.
+- 1 to 2.5s: two hard strokes.
+- 2.5 to 5s: camera rises until the whole plan is visible.
+
+PHYSICS AND PERFORMANCE
+A child's drawing with a general's mind. Lines are wobbly but nothing is in the wrong
+place. Wax texture catches the light, eraser crumbs sit in the folds.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- The plan matches the house layout reference.
+- No written words, only shapes and arrows.
+- One red X.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

@@ -2,8 +2,8 @@
 NAMING
 ========================================================================
 
-04-010                  sequence 04, shot 010. Numbers go up in tens to leave gaps.
-image_v7_final_final    the version that was kept. "final" means nothing. v7 does.
-_sequence.txt           the leading underscore keeps it at the top of the folder.
-_deprecated             dead ideas, kept because the reasons are useful.
-KID, TALL, SHORT        code names. Film names pull a model toward the real actors.
+04-010             sequence 04, shot 010. Numbers go up in tens to leave gaps.
+image.txt          the current image prompt for a shot. Older versions are in git history.
+_sequence.txt      the overview of a sequence; the underscore sorts it first.
+KID, TALL, SHORT   code names. Film names pull a model toward the real actors.
+@ref(path)         replaced by the contents of that file when prompts are compiled.

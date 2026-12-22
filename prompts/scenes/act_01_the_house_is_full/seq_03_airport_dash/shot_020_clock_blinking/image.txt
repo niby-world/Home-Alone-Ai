@@ -1,0 +1,43 @@
+SHOT 03-020: clock blinking
+
+SUMMARY
+Extreme close-up of a bedside digital clock, red digits blinking, frost on the window
+behind it.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: The rounded plastic corner of a bedside clock, dusty, with a tiny scratch.
+
+Middle ground: A blank red display lighting and going out in an even rhythm, red glow
+spilling on a lace mat and a half-empty water glass.
+
+Background: Frost ferns on a dark window that is just beginning to turn grey.
+
+PERFORMANCE AND TEXTURE
+A quiet problem. The red pulse is the only movement in the room, each glow picks out
+dust on the plastic and the curve of the glass.
+
+CHARACTERS
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+SETTING
+The set for this shot is fully described in COMPOSITION. The period is around 1990.
+
+LIGHT
+@ref(reference/lighting/fluorescent_morning.txt)
+
+COLOR
+@ref(reference/color/cold_blue_white.txt)
+
+CAMERA
+@ref(prompts/camera/85mm.txt)
+
+MUST BE TRUE
+- The display is empty so the digits can be added in the edit.
+- Three even pulses.
+- Nothing else in the room moves.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/text_and_logos.txt)

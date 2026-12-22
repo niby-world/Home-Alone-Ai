@@ -1,16 +1,35 @@
-SHOT: 10-020
-STAGE: video (image to video, start frame = image_v4_final_for_real)
-LENGTH: 4 seconds at 24 fps (96 frames)
+SHOT 10-020: hot doorknob
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+4 seconds at 24 fps, 96 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+A front doorknob glowing faint orange in the dark, SHORT's gloved hand approaching it.
+
+CAMERA AND MOVEMENT
 Push to the knob, hand jerks back, steam from the snow he shoves it in.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1.5s: the hand approaches.
+- 1.5 to 2s: he pauses.
+- 2 to 3s: he snatches it back before contact, the glove smoking.
+- 3 to 4s: glove goes into the snow, big hiss, wounded pride.
 
-CUTS WITH
-  previous: 10-010
-  next:     10-030
+PHYSICS AND PERFORMANCE
+Suspicion arriving slightly too late. The glow is quiet and nothing around it burns. A
+single flake lands on the brass and is gone.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/short_burglar/base.txt)
+Wearing: long black wool coat, dark flat cap, both black leather gloves.
+
+MUST BE TRUE THROUGHOUT
+- Contact is never shown and nobody is burned.
+- The glow is at the center only.
+- The glove comes off, setting up later shots.
+
+AVOID
 @ref(prompts/negative/motion.txt)

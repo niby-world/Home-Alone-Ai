@@ -1,0 +1,44 @@
+SHOT 08-010: choir wide
+
+SUMMARY
+A small stone church at night, children's choir in plain robes, hundreds of candles, KID
+alone in a far pew.
+Cinematic live-action still from an early-1990s family comedy, shot on 35mm film with
+fine natural grain, 1.85:1 frame, practical sets, realistic textures.
+
+COMPOSITION
+Foreground: The rounded end of a dark oak pew, wax dripped on it long ago.
+
+Middle ground: Two rows of six children in plain cream robes near the altar step, open
+folders in hand, candle stands on both sides.
+
+Background: Tall plain windows full of night, a stone arch, hundreds of small flames on
+every ledge. KID alone in the seventh row on the right.
+
+PERFORMANCE AND TEXTURE
+Relief from a noisy week. Stone, breath, wax and wool. The flames sway together very
+slightly whenever a door opens somewhere out of sight.
+
+CHARACTERS
+No main characters. Any figures in this shot are described in COMPOSITION.
+
+SETTING
+@ref(prompts/environments/church.txt)
+
+LIGHT
+@ref(reference/lighting/candlelight.txt)
+
+COLOR
+@ref(reference/color/deep_gold.txt)
+
+CAMERA
+@ref(prompts/camera/24mm.txt)
+
+MUST BE TRUE
+- Twelve singers.
+- KID in the seventh row, right side.
+- No bright electric light.
+
+AVOID
+@ref(prompts/negative/global.txt),
+@ref(prompts/negative/text_and_logos.txt)

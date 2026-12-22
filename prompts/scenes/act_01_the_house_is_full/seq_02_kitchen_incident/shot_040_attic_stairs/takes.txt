@@ -1,12 +1,15 @@
-SHOT: 02-040
-STAGE: takes log
+SHOT 02-040: takes log
 
-v1 to v2  REJECTED
-  Problem: Door closed with the light still on.
+VERSIONS 1 TO 2, REJECTED
+Door closed with the light still on.
 
-v3  KEPT
-  Fix: Split into two clips and cut on the latch.
+VERSION 3, KEPT
+Split into two clips and cut on the latch.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Warm light disappears completely with the door.
+- MOTHER's face is never visible.
+- These are the narrow back stairs, not the foyer staircase.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

@@ -1,0 +1,53 @@
+SHOT 12-030: mother returns
+
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+8 seconds at 24 fps, 192 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+MOTHER stands in the open front door, snow behind her, KID at the far side of the foyer,
+a long pause before he runs.
+
+CAMERA AND MOVEMENT
+Nothing for three seconds, then the run, camera lets it happen.
+
+BEAT BY BEAT
+- 0 to 3s: nobody moves, clock ticking.
+- 3 to 4s: she breathes out and the smile follows.
+- 4 to 5s: his chin wobbles.
+- 5 to 7s: he runs.
+- 7 to 8s: she is already kneeling.
+
+PHYSICS AND PERFORMANCE
+For the first time in the film she looks straight at him. He makes her wait, because he
+is eight and it matters. Then his face gives up before his feet do.
+
+CHARACTERS STAY IDENTICAL
+KID: an original eight-year-old boy, small for his age, slim, with straight sandy-brown
+hair cut unevenly over the ears and a cowlick at the crown. Oval face, alert grey-green
+eyes, light eyebrows, freckles only across the nose, a small gap between the front
+teeth. Ordinary child proportions, natural skin, slightly chapped lips from winter.
+Precise, thoughtful movements, like someone pretending to be forty. Not based on any
+real person or actor.
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MOTHER: an original woman of about forty, average height, shoulder-length auburn hair
+pinned up badly with strands coming loose. Tired, kind brown eyes, strong eyebrows,
+faint lines beside the mouth, very little makeup. Hands always in the middle of a task.
+Warm by nature, distracted by circumstance. Not based on any real person or actor.
+Wearing: long camel coat, badly creased, brown gloves in one hand, NO scarf.
+
+MUST BE TRUE THROUGHOUT
+- MOTHER looks at KID.
+- No scarf.
+- The three-second pause survives.
+- The set matches 01-020 and 04-010.
+
+AVOID
+morphing faces, changing clothes, changing hair length, sliding feet, floating walk,
+reversed motion, rubber limbs, objects appearing, objects vanishing, sudden zoom, sudden
+change of light, camera shake unless requested, looping artifacts, flicker, strobing,
+speed ramps, crossfade inside the clip

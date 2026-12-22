@@ -1,0 +1,13 @@
+========================================================================
+LESSON: ONE GIANT PROMPT
+========================================================================
+
+TRIED
+A whole sequence in a single prompt: the boy, the house, both burglars, all the traps.
+
+RESULT
+Everything happened at once in one room. The feathers were on the boy.
+
+RULE
+One shot, one folder, one main action. Long prompts work when every line describes the
+SAME moment. They fail when they describe several.

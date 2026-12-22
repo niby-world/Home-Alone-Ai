@@ -1,2 +1,4 @@
-1900K, many tiny sources, deep falloff.
-Direction: front and low, dark ceiling.
+Hundreds of small flames around 1900K. Light comes from low, from the front and from
+both sides, wraps softly around faces and dies quickly with distance. Highlights are
+gold, shadows are brown rather than black, flames keep their shape and do not burn out
+to white. A slow common flicker, as if the whole room is breathing.

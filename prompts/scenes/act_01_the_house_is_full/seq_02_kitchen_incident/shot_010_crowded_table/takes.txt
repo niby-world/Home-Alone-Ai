@@ -1,12 +1,14 @@
-SHOT: 02-010
-STAGE: takes log
+SHOT 02-010: takes log
 
-v1 to v4  REJECTED
-  Problem: Hands had between four and nine fingers.
+VERSIONS 1 TO 4, REJECTED
+Hands had between four and nine fingers.
 
-v5  KEPT
-  Fix: Framed most hands as fists or holding something and let motion blur take the rest.
+VERSION 5, KEPT
+Framed most hands as fists or holding something and let motion blur take the rest.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Milk carton and tickets are in the same frame and close together.
+- No bare empty hands facing camera.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

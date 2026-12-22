@@ -1,12 +1,15 @@
-SHOT: 11-020
-STAGE: takes log
+SHOT 11-020: takes log
 
-v1 to v5  REJECTED
-  Problem: Toy cars became real cars.
+VERSIONS 1 TO 5, REJECTED
+Toy cars became real cars.
 
-v6  KEPT
-  Fix: Said palm-sized plastic toys twice.
+VERSION 6, KEPT
+Said palm-sized plastic toys twice.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Toys are clearly toys.
+- TALL is in socks.
+- They exit in opposite directions.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

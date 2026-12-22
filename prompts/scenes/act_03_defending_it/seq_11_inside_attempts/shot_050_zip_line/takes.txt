@@ -1,12 +1,15 @@
-SHOT: 11-050
-STAGE: takes log
+SHOT 11-050: takes log
 
-v1 to v9  REJECTED
-  Problem: Cable ended in the sky.
+VERSIONS 1 TO 9, REJECTED
+Cable ended in the sky.
 
-v10  KEPT
-  Fix: Placed the treehouse first and the cable second.
+VERSION 10, KEPT
+Placed the treehouse first and the cable second.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- The cable runs from the attic window down to the treehouse, attached at both ends.
+- He lands safely.
+- The house has two floors and an attic.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

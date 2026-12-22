@@ -1,12 +1,15 @@
-SHOT: 12-040
-STAGE: takes log
+SHOT 12-040: takes log
 
-v1 to v10  REJECTED
-  Problem: Reflection faced the wrong way.
+VERSIONS 1 TO 10, REJECTED
+Reflection faced the wrong way.
 
-v11  KEPT
-  Fix: Added the reflection as a flipped overlay at 20 percent.
+VERSION 11, KEPT
+Added the reflection as a flipped overlay at 20 percent.
 
-IF YOU REOPEN THIS SHOT
-  Change one thing at a time. Composition first, then character, then light.
-  The seed only means anything while the prompt is identical.
+ACCEPTANCE CHECKLIST
+- Right hand has no bandage.
+- The reflection faces the correct way.
+- The scene is seen through glass.
+
+IF THIS SHOT IS REOPENED
+Change one thing at a time: composition first, then character, then light.

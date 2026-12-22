@@ -1,16 +1,35 @@
-SHOT: 09-030
-STAGE: video (image to video, start frame = image_v11_final_final)
-LENGTH: 3 seconds at 24 fps (72 frames)
+SHOT 09-030: montage paint cans
 
-MOTION
+START FRAME
+The approved still made from image.txt. Keep its faces, clothes, set and light unchanged.
+
+LENGTH
+3 seconds at 24 fps, 72 frames. One continuous take with no cuts inside the clip.
+
+ACTION
+KID ties rope to two paint cans at the top of the staircase, looks down, nods.
+
+CAMERA AND MOVEMENT
 Tilt from knot to staircase.
 
-HOLD
-First 8 frames and last 8 frames stay calm so the edit has handles.
+BEAT BY BEAT
+- 0 to 1s: the knot pulls tight.
+- 1 to 2s: camera tilts from the knot to the stairs.
+- 2 to 3s: the nod.
 
-CUTS WITH
-  previous: 09-020
-  next:     09-040
+PHYSICS AND PERFORMANCE
+Workmanship. Rope fibers, scuffed varnish, the dull weight of the can. He looks down the
+stairs, does some arithmetic, and nods.
 
-NEGATIVE
+CHARACTERS STAY IDENTICAL
+@ref(prompts/characters/kid/base.txt)
+Wearing: rust-red wool sweater with a darned patch on his left elbow, brown corduroys,
+thick grey socks.
+
+MUST BE TRUE THROUGHOUT
+- Two cans, two ropes.
+- Ropes on the open side, never through the rails.
+- The cans hang still.
+
+AVOID
 @ref(prompts/negative/motion.txt)

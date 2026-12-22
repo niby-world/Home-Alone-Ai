@@ -1,5 +1,0 @@
-SHOT: 11-030 (dead branch)
-
-Idea: generate the can coming back and play it backwards.
-Result: good arc, but both men un-ducked.
-Lesson: reverse works on objects, not on people.
