@@ -1,6 +1,6 @@
 # Home Alone, but AI
 
-An AI recreation of a certain Christmas movie by nipy.world, broken down into 47 shots across 12 sequences.
+An AI recreation of a certain Christmas movie by [nibys.world](https://nibys.world), broken down into 47 shots across 12 sequences.
 
 Every shot has its own folder with an image prompt, a motion prompt, a sound list and a log of what went wrong.
 
